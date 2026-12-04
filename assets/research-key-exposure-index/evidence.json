@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:27:30+00:00",
+ "generated_at": "2026-12-04T07:19:58+00:00",
  "module": "key-exposure-index/1",
  "edition": 1,
  "blocks": {
@@ -7,8 +7,8 @@
    "ethereum": 26554298,
    "bsc": 137314328
   },
-  "LINK": 26554457,
-  "AAVE": 26554447
+  "LINK": 26554973,
+  "AAVE": 26554960
  },
  "sources": {
   "posture": {
@@ -17,14 +17,14 @@
    "generated_at": "2026-12-04T04:08:17+00:00"
   },
   "LINK": {
-   "file": "evidence-LINK-2026-12-04T0441Z.json",
-   "sha256": "7777ac33a2d11979665a81b0a3cd4429c3670ec9c4eccd2968ef61e86fbeb3a8",
-   "generated_at": "2026-12-04T04:40:22+00:00"
+   "file": "evidence-LINK-2026-12-04T0625Z.json",
+   "sha256": "0c0cdc0a919c29a7a471da7f3958dd7cbba9ce3e215442886255660c4a3de22d",
+   "generated_at": "2026-12-04T06:24:00+00:00"
   },
   "AAVE": {
-   "file": "evidence-AAVE-2026-12-04T0440Z.json",
-   "sha256": "fe83c9c7491daa7ed84963fb3c879948b81d726417374358c15eebdbe1ea7a35",
-   "generated_at": "2026-12-04T04:38:01+00:00"
+   "file": "evidence-AAVE-2026-12-04T0623Z.json",
+   "sha256": "70b3df8a7bb9e8df80ce2bd5bcfbe5c117dddb7824e40bf102eef0d18b85209d",
+   "generated_at": "2026-12-04T06:21:27+00:00"
   }
  },
  "definitions": {
@@ -410,58 +410,58 @@
  },
  "overhang": {
   "LINK": {
-   "block": 26554457,
-   "holders_read_at": "2026-12-04T04:41:55+00:00",
+   "block": 26554973,
+   "holders_read_at": "2026-12-04T06:25:34+00:00",
    "top_n": 100,
    "dormant_days": 730,
    "exposed_active_addresses": 34,
-   "exposed_eoa_tokens": 189217856.3706442,
-   "exposed_eoa_usd": 1614782130.3986974,
-   "exposed_share_of_supply": 0.1892178563706442,
+   "exposed_eoa_tokens": 189207348.66715595,
+   "exposed_eoa_usd": 1598674965.9278247,
+   "exposed_share_of_supply": 0.18920734866715594,
    "dormant_addresses": 1,
    "dormant_tokens": 2655100.75235003,
-   "dormant_usd": 22658586.940678008,
-   "depth_2_usd": 14375214.327141944,
+   "dormant_usd": 22433817.368611243,
+   "depth_2_usd": 14149253.981237082,
    "depth_books": 43,
    "depth_venues": 23,
    "depth_period": {
-    "start": "2026-11-27T04:00:00+00:00",
-    "end": "2026-12-04T04:00:00+00:00"
+    "start": "2026-11-27T06:00:00+00:00",
+    "end": "2026-12-04T06:00:00+00:00"
    },
-   "dormant_vs_depth": 1.5762260252284495,
-   "price_usd": 8.53398385,
-   "aave_supplied_usd": 64207395.09834378,
-   "aave_supplied_vs_depth": 4.466534803388172,
-   "stressed_depth_2_usd": 8316458.66297012,
+   "dormant_vs_depth": 1.5855123809608678,
+   "price_usd": 8.44932809,
+   "aave_supplied_usd": 63569966.74908272,
+   "aave_supplied_vs_depth": 4.492814026335313,
+   "stressed_depth_2_usd": 8194007.927441913,
    "cascades": 3,
    "depth_from": "2026-12-02",
    "depth_to": "2026-12-04",
    "floored_books": 3
   },
   "AAVE": {
-   "block": 26554447,
-   "holders_read_at": "2026-12-04T04:40:19+00:00",
+   "block": 26554960,
+   "holders_read_at": "2026-12-04T06:23:52+00:00",
    "top_n": 100,
    "dormant_days": 730,
    "exposed_active_addresses": 62,
-   "exposed_eoa_tokens": 5617477.39926972,
-   "exposed_eoa_usd": 509622349.7400118,
-   "exposed_share_of_supply": 0.3510923374543575,
+   "exposed_eoa_tokens": 5616970.118849052,
+   "exposed_eoa_usd": 498925461.0369266,
+   "exposed_share_of_supply": 0.35106063242806573,
    "dormant_addresses": 0,
    "dormant_tokens": 0.0,
    "dormant_usd": 0.0,
-   "depth_2_usd": 9430017.911160061,
+   "depth_2_usd": 9420506.483871704,
    "depth_books": 33,
    "depth_venues": 23,
    "depth_period": {
-    "start": "2026-11-27T04:00:00+00:00",
-    "end": "2026-12-04T04:00:00+00:00"
+    "start": "2026-11-27T06:00:00+00:00",
+    "end": "2026-12-04T06:00:00+00:00"
    },
    "dormant_vs_depth": 0.0,
-   "price_usd": 90.72085449,
-   "aave_supplied_usd": 71633105.64098479,
-   "aave_supplied_vs_depth": 7.596285215557203,
-   "stressed_depth_2_usd": 5939383.283860844,
+   "price_usd": 88.82466,
+   "aave_supplied_usd": 70135819.23723133,
+   "aave_supplied_vs_depth": 7.445015759747817,
+   "stressed_depth_2_usd": 5934972.336152302,
    "cascades": 3,
    "depth_from": "2026-11-27",
    "depth_to": "2026-12-04",
