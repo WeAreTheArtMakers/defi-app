@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-04T21:04:46Z",
+ "generated_at": "2026-12-04T21:09:43Z",
  "coverage": {
   "blocks": [
    0,
-   100409
+   100425
   ],
-  "last_block_hash": "00000000000076f095a312ad50f5b856250c1c0407b837831539f5641353a784",
-  "last_block_time": "2010-12-31T23:54:50Z",
-  "full_blocks": 100410,
+  "last_block_hash": "000000000002bfe3b9033253e17d9165aebfdfba8a8a12f3ed47bf5206788b09",
+  "last_block_time": "2011-01-01T02:12:07Z",
+  "full_blocks": 100426,
   "first_page_blocks": 0,
   "first_page_note": null
  },
  "chain_tip_at_export": {
   "height": 978792,
   "hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
-  "read_at": "2026-12-04T21:04:47Z",
+  "read_at": "2026-12-04T21:09:44Z",
   "source": "mempool.space"
  },
  "methods": {
   "ledger": "p2pk-ledger/2.0",
   "time_machine": "time-machine/1.0",
-  "cai": "cai/1.0"
+  "cai": "cai/1.1"
  },
- "source": "third-party indexers: mempool.space (Esplora API) for blocks, transactions and spends; independent check against blockchain.info. Not verified by a WATAM-run Bitcoin node.",
+ "source": "blocks: WATAM-run Bitcoin Core node (raw blocks parsed and checked locally: header hash, proof of work, prev-hash link, merkle root); blocks 0-3,719 first read through mempool.space and re-checked; current spent/unspent status: public Electrum servers (ElectrumX/Fulcrum), counted only when two independent servers agree; spot checks against blockchain.info",
  "module": "watam-btc-observatory/1",
  "scan_progress": {
-  "published_to_block": 100409,
-  "blocks_scanned": 100410,
-  "blocks_planned": 100410,
-  "target_block": 100409,
-  "in_progress": false
+  "published_to_block": 100425,
+  "blocks_scanned": 184410,
+  "blocks_planned": 278000,
+  "target_block": 277999,
+  "in_progress": true
  },
  "status_counts": {
   "spent": {
-   "outputs": 69985,
-   "sats": 385451393393228
+   "outputs": 70001,
+   "sats": 385531394393228
   },
   "unspendable": {
    "outputs": 3,
@@ -133,6 +133,15 @@
    "http429": 0,
    "errors": 0,
    "note": "{\"linkage_checked\": 100409, \"hash_sample\": 20, \"skipped\": [], \"reset\": []}"
+  },
+  {
+   "started": "2026-12-04T21:04:16Z",
+   "ended": "2026-12-04T21:09:12Z",
+   "cmd": "crosscheck 60",
+   "calls": 60,
+   "http429": 0,
+   "errors": 0,
+   "note": "{\"sample\": 60, \"mismatch\": []}"
   }
  ],
  "scan_runs": [
@@ -170,6 +179,13 @@
     "reference_unspent_sats": 58481863173759,
     "ratio": 0.987859,
     "year_fully_in_coverage": true
+   },
+   {
+    "year": 2011,
+    "watam_unspent_sats": 0,
+    "reference_unspent_sats": 4461623742600,
+    "ratio": 0.0,
+    "year_fully_in_coverage": false
    }
   ]
  },
@@ -244,13 +260,13 @@
   "idx/t-*.json"
  ],
  "cai_top_day": {
-  "day": "2009-11-11",
-  "btc_moved_sats": 7450000000000,
-  "outputs": 56,
-  "coin_years": 36.21,
-  "oldest_days": 8,
-  "z365": 13.14,
-  "z30": 13.14,
+  "day": "2026-12-04",
+  "btc_moved_sats": 485000000000,
+  "outputs": 97,
+  "coin_years": 82075.23,
+  "oldest_days": 6208,
+  "z365": 6.63,
+  "z30": 6.63,
   "pct_all_prior": 1.0
  }
 }
