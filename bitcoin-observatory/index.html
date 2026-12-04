@@ -301,7 +301,10 @@ main.ob{padding-top:0}
   /* ---------- Identity resolution ---------- */
   function outsTable(rows){return '<div class="ob-tbl"><table><thead><tr><th>Block</th><th>Output</th><th>BTC</th><th>Status</th><th>Spent in block</th></tr></thead><tbody>'+
     rows.map(function(r){return "<tr><td>"+n(r[0])+(r[7]?" (reward)":"")+'</td><td><a href="https://mempool.space/tx/'+r[1]+'" rel="noopener">'+short(r[1])+":"+r[2]+"</a></td><td>"+btc(r[3],8)+'</td><td><span class="ob-pill '+(r[4]==="unspent"?"un":"sp")+'">'+r[4]+"</span></td><td>"+(r[5]?n(r[5]):"")+"</td></tr>"}).join("")+"</tbody></table></div>"}
-  function sum(rows){var u=rows.filter(function(r){return r[4]==="unspent"});return {n:rows.length,un:u.length,sats:u.reduce(function(s,r){return s+r[3]},0),first:rows.reduce(function(m,r){return Math.min(m,r[0])},1e9)}}
+  function sum(e){if(!Array.isArray(e))return {n:e.n,un:e.unspent_n,sats:e.unspent_sats,first:e.first_block,trunc:e.truncated};var rows=e,u=rows.filter(function(r){return r[4]==="unspent"});return {n:rows.length,un:u.length,sats:u.reduce(function(s,r){return s+r[3]},0),first:rows.reduce(function(m,r){return Math.min(m,r[0])},1e9)}}
+  function rowsOf(e){return Array.isArray(e)?e:e.rows}
+  function aShard(a){return fetch(D+"idx/a-"+a.slice(1,3).replace(/[A-Z]/g,function(c){return "_"+c.toLowerCase()})+".json").then(function(r){return r.ok?r.json():{}})}
+  function truncNote(e,s){return s.trunc?'<p class="ob-note">Showing '+rowsOf(e).length+' of '+n(s.n)+' outputs: every unspent one and the first 10. Totals count all '+n(s.n)+'.</p>':''}
   function covNote(){return EV?'<p class="ob-note">Searched the WATAM P2PK Ledger, blocks 0–'+n(EV.coverage.blocks[1])+' (hash '+short(EV.coverage.last_block_hash)+'), method '+EV.methods.ledger+'. Outside that range nothing is claimed.</p>':""}
   async function byKey(hexk){
     var b=K.unhex(hexk), enc=[];
@@ -310,16 +313,16 @@ main.ob{padding-top:0}
     else return '<div class="ob-card"><h3>Not a public key</h3><p>Expected 33 bytes (02/03…) or 65 bytes (04…).</p></div>';
     var h='<div class="ob-card"><h3>One key, two encodings</h3><p>Each encoding is a different identifier on chain; their balances are shown separately and never added.</p>';
     for(var i=0;i<enc.length;i++){var e=enc[i],hh=K.hex(await K.hash160(e[1])),a=await K.p2pkh(e[1]),w=e[0]==="compressed"?await K.p2wpkh(e[1]):null;
-      var sh=await fetch(D+"idx/k-"+hh.slice(0,2)+".json").then(function(r){return r.ok?r.json():{}}),rec=sh[hh];
+      var sh=await fetch(D+"idx/k-"+hh.slice(0,2)+".json").then(function(r){return r.ok?r.json():{}}),ptr=sh[hh],rec=ptr?(await aShard(ptr))[ptr]:null;
       h+='<h4 style="margin:16px 0 4px">'+e[0]+(i===0?" (as entered)":"")+'</h4><dl class="ob-kv"><dt>Key</dt><dd>'+K.hex(e[1])+'</dd><dt>hash160</dt><dd>'+hh+'</dd><dt>P2PKH identifier</dt><dd>'+a+'</dd>'+(w?'<dt>P2WPKH identifier</dt><dd>'+w+'</dd>':'')+'</dl>';
-      if(rec){var s=sum(rec.outs);h+='<p><b>Public key on chain since block '+n(s.first)+'</b> through '+s.n+' P2PK output'+(s.n>1?'s':'')+'; '+(s.un?btc(s.sats,8)+' BTC still unspent in '+s.un:'none unspent')+'.</p>'+outsTable(rec.outs)}
+      if(rec){var s=sum(rec);h+='<p><b>Public key on chain since block '+n(s.first)+'</b> through '+n(s.n)+' P2PK output'+(s.n>1?'s':'')+'; '+(s.un?btc(s.sats,8)+' BTC still unspent in '+n(s.un):'none unspent')+'.</p>'+outsTable(rowsOf(rec))+truncNote(rec,s)}
       else h+='<p class="ob-note">No P2PK output of this encoding in the covered blocks.</p>'}
     return h+covNote()+'<p class="ob-note">Spends from its P2PKH'+(enc.some(function(e){return e[0]==="compressed"})?' or P2WPKH':'')+' identifiers also reveal the key: check them live with the <a href="/quantum-check/">Quantum Exposure Check</a>.</p></div>';
   }
   async function byAddr(a){
-    var sh=await fetch(D+"idx/a-"+a.slice(1,3).replace(/[A-Z]/g,function(c){return "_"+c.toLowerCase()})+".json").then(function(r){return r.ok?r.json():{}}),rows=sh[a];
+    var sh=await aShard(a),rows=sh[a];
     if(!rows)return '<div class="ob-card"><h3>No P2PK output for this identifier</h3><p>No pay-to-public-key output in the covered blocks has a key whose P2PKH identifier is '+esc(a)+'. Coins sent to the address itself are a different script type: <a href="/quantum-check/">check them here</a>.</p>'+covNote()+'</div>';
-    var s=sum(rows);return '<div class="ob-card"><h3>Public key on chain since block '+n(s.first)+'</h3><p>'+s.n+' P2PK output'+(s.n>1?'s':'')+' paid the key behind '+esc(a)+'; '+(s.un?'<b>'+btc(s.sats,8)+' BTC</b> still unspent in '+s.un:'none unspent')+'. These coins are not part of the address\'s own balance on explorers.</p>'+outsTable(rows)+covNote()+'</div>';
+    var s=sum(rows);return '<div class="ob-card"><h3>Public key on chain since block '+n(s.first)+'</h3><p>'+n(s.n)+' P2PK output'+(s.n>1?'s':'')+' paid the key behind '+esc(a)+'; '+(s.un?'<b>'+btc(s.sats,8)+' BTC</b> still unspent in '+n(s.un):'none unspent')+'. These coins are not part of the address\'s own balance on explorers.</p>'+outsTable(rowsOf(rows))+truncNote(rows,s)+covNote()+'</div>';
   }
   async function byTx(t){
     var sh=await fetch(D+"idx/t-"+t.slice(0,2)+".json").then(function(r){return r.ok?r.json():{}}),rows=sh[t];
