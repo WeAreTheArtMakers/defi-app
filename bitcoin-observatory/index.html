@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bitcoin Cryptographic Observatory: P2PK ledger, Time Machine and anomaly index | WATAM Intelligence</title>
+<meta name="description" content="Every pay-to-public-key output in Bitcoin's early blocks, indexed by key: look up a public key, address or txid, rebuild the state on any date since Genesis, and see how unusual each day's movement of these coins is. Block hash, method version and verification on every number.">
+<link rel="canonical" href="https://defi.wearetheartmakers.com/bitcoin-observatory/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WATAM DeFi Intelligence">
+<meta property="og:url" content="https://defi.wearetheartmakers.com/bitcoin-observatory/">
+<meta property="og:title" content="Bitcoin Cryptographic Observatory: from Genesis to the post-quantum era">
+<meta property="og:description" content="Every pay-to-public-key output in Bitcoin's early blocks, indexed by key: look up a public key, address or txid, rebuild the state on any date since Genesis, and see how unusual each day's movement of these coins is. Block hash, method version and verification on every number.">
+<meta property="og:image" content="https://defi.wearetheartmakers.com/bitcoin-observatory/og-bitcoin-observatory.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://defi.wearetheartmakers.com/bitcoin-observatory/og-bitcoin-observatory.png">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "WATAM Bitcoin P2PK Ledger", "url": "https://defi.wearetheartmakers.com/bitcoin-observatory/", "description": "Every pay-to-public-key output in Bitcoin's early blocks, indexed by key: look up a public key, address or txid, rebuild the state on any date since Genesis, and see how unusual each day's movement of these coins is. Block hash, method version and verification on every number.", "creator": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://defi.wearetheartmakers.com/bitcoin-observatory/data/evidence.json"}]}</script>
+<style>
+.ob{--c1:#1f9fc4;--c2:#c4862a}
+@media (prefers-color-scheme:light){.ob{--c1:#0b84a8;--c2:#b45309}}
+main.ob{padding-top:0}
+.ob-hero{background:radial-gradient(1100px 520px at 85% -20%,rgba(31,159,196,.20),transparent 60%),#0b0d12;color:#e8ebf2;border-bottom:1px solid #1a1e29}
+.ob-hero .wrap{padding-top:52px;padding-bottom:40px}
+.ob-k{color:#e0a040;font-weight:700;letter-spacing:.16em;font-size:12.5px;text-transform:uppercase;margin:0 0 14px}
+.ob-hero h1{font:800 clamp(34px,5.6vw,70px)/1.02 var(--display);letter-spacing:-.02em;margin:0 0 14px;max-width:18ch;color:#fff}
+.ob-hero .sub{font-size:clamp(16px,1.5vw,19px);color:#b5bccb;max-width:66ch;margin:0 0 26px}
+.ob-tiles{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:900px){.ob-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ob-tile{border:1px solid #2b3142;border-radius:14px;padding:14px 16px;background:rgba(18,21,29,.8)}
+.ob-tile b{display:block;font:800 clamp(24px,3vw,34px)/1.05 var(--display);color:#fff;font-variant-numeric:tabular-nums}
+.ob-tile small{display:block;color:#8b93a6;font-size:13px;margin-top:6px;line-height:1.35}
+.ob-ev{margin:16px 0 0;font:12.5px/1.6 var(--mono,ui-monospace,monospace);color:#8b93a6;word-break:break-all}
+.ob-ev b{color:#c5cbd8;font-weight:600}
+.ob-sec{padding:56px 0;border-bottom:1px solid var(--line-soft)}.ob-sec.alt{background:var(--bg-2)}.ob-sec h2{margin-top:0}
+.ob-num{display:inline-block;font:700 12px var(--display);letter-spacing:.12em;color:var(--c2);margin:0 0 6px;text-transform:uppercase}
+.ob-in{width:100%;min-height:54px;font:600 15px var(--mono,ui-monospace,monospace);padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.ob-in:focus{outline:2px solid var(--c1);outline-offset:2px}
+.ob-row{display:flex;gap:10px;flex-wrap:wrap}.ob-row .ob-in{flex:1 1 420px;min-width:0}
+.ob-go{min-height:54px;padding:0 22px;border-radius:12px;border:0;background:var(--c1);color:#fff;font:800 16px var(--display);cursor:pointer}
+.ob-ex{font-size:13.5px;color:var(--ink-3);margin:8px 0 0}.ob-ex button{font:inherit;background:none;border:0;color:var(--c1);cursor:pointer;padding:0;text-decoration:underline}
+.ob-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface);margin-top:14px}
+.ob-card h3{margin:0 0 8px}.ob-card p{color:var(--ink-2);margin:0 0 8px}
+.ob-kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:14px;margin:8px 0}.ob-kv dt{color:var(--ink-3)}.ob-kv dd{margin:0;word-break:break-all;font-family:var(--mono,ui-monospace,monospace);font-size:13px}
+@media(max-width:560px){.ob-kv{grid-template-columns:1fr}.ob-kv dd{margin-bottom:6px}}
+.ob-tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-top:12px}
+.ob-tbl table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.ob-tbl th,.ob-tbl td{padding:9px 12px;border-bottom:1px solid var(--line-soft);text-align:right;white-space:nowrap}
+.ob-tbl th:first-child,.ob-tbl td:first-child{text-align:left}.ob-tbl th{color:var(--ink-3);font-weight:600;font-size:12.5px}
+.ob-pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid var(--line);color:var(--ink-2)}
+.ob-pill.u{border-color:var(--c2);color:var(--ink)}.ob-pill.x{background:var(--c2);border-color:var(--c2);color:#fff}
+.ob-pill.sp{color:var(--ink-3)}.ob-pill.un{border-color:var(--c1);color:var(--ink)}
+.ob-chart{position:relative;margin-top:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:10px 10px 4px}
+.ob-chart svg{display:block;width:100%;height:300px}
+.ob-chart .tip{position:absolute;pointer-events:none;background:var(--raised);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;color:var(--ink);box-shadow:0 6px 20px rgba(0,0,0,.25);display:none;white-space:nowrap}
+.ob-chart .tip small{display:block;color:var(--ink-3)}
+.ob-tm{display:flex;gap:12px;align-items:end;flex-wrap:wrap;margin-top:10px}
+.ob-tm label{font-size:13px;color:var(--ink-3)}.ob-tm input{min-height:44px;font:600 15px var(--display);padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.ob-tm .out{font-size:15px;color:var(--ink-2)}.ob-tm .out b{color:var(--ink);font-size:18px}
+.ob-note{font-size:13.5px;color:var(--ink-3);max-width:90ch}
+.ob-hero{position:relative;overflow:hidden;min-height:min(780px,calc(100svh - 64px));display:flex;align-items:center}
+.ob-hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ob-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,18,.94) 0%,rgba(11,13,18,.74) 48%,rgba(11,13,18,.2) 100%);pointer-events:none}
+.ob-hero .wrap{position:relative;z-index:1;width:100%}
+.ob-clock{font:700 13px var(--mono,ui-monospace,monospace);color:#8fd8ee;letter-spacing:.06em;margin:0 0 10px;min-height:18px}
+.ob-ctas{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
+.ob-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border-radius:12px;border:1px solid #2b3142;background:rgba(11,13,18,.6);color:#e8ebf2;font:700 15px var(--display);cursor:pointer;text-decoration:none}
+.ob-btn.primary{background:#1f9fc4;border-color:#1f9fc4;color:#fff}.ob-btn[aria-pressed="true"]{border-color:#c4862a;color:#ffd9a0}
+.ob-btn:focus-visible{outline:2px solid #8fd8ee;outline-offset:2px}
+.ob-snd{position:fixed;right:16px;bottom:16px;z-index:40;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.ob-jr{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}@media(min-width:980px){.ob-jr{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ob-ch{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface);cursor:pointer;text-align:left;font:inherit;color:inherit;transition:border-color .2s,transform .2s}
+.ob-ch:hover{border-color:var(--c1)}.ob-ch.on{border-color:var(--c2);transform:translateY(-2px)}
+.ob-ch .d{font:700 12px var(--mono,ui-monospace,monospace);color:var(--c2);letter-spacing:.06em}.ob-ch h3{margin:6px 0 6px;font-size:18px}.ob-ch p{margin:0;color:var(--ink-2);font-size:14.5px}
+.ob-ch .bar{height:3px;border-radius:2px;background:var(--line-soft);margin-top:12px;overflow:hidden}.ob-ch .bar i{display:block;height:100%;width:0;background:var(--c2)}
+.ob-chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 0;padding:0;list-style:none}
+.ob-chips button{font:600 13.5px var(--display);padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
+.ob-chips button:hover{border-color:var(--c1);color:var(--ink)}
+.ob-gauge{height:10px;border-radius:6px;background:var(--line-soft);overflow:hidden;min-width:120px}.ob-gauge i{display:block;height:100%;background:var(--c1)}
+.ob-play{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:700 14px var(--display);cursor:pointer}
+@media(prefers-reduced-motion:reduce){.ob-ch{transition:none}}
+@media(max-width:760px){.ob-hero::after{background:linear-gradient(180deg,rgba(11,13,18,.88),rgba(11,13,18,.82))}}
+.ob-grid2{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}@media(min-width:980px){.ob-grid2{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="top"><div class="in"><a class="brand" href="/" aria-label="WATAM DeFi Intelligence"><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg1)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg></a><nav class="main dk" aria-label="Main"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/" aria-current="page">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav><details class="menu"><summary>Menu</summary><nav class="main" aria-label="Menu"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/" aria-current="page">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav></details><a class="btn primary signin" href="https://app.wearetheartmakers.com/login">Sign in</a></div></header>
+<main id="main" class="ob">
+  <section class="ob-hero" aria-labelledby="ob-h">
+    <canvas id="obSky" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <p class="ob-k">WATAM Intelligence · Bitcoin Cryptographic Observatory</p>
+      <h1 id="ob-h">From Genesis to the post-quantum era.</h1>
+      <p class="sub">Historical cryptography, verifiable evidence. Every pay-to-public-key (P2PK) output in Bitcoin's early blocks, indexed by its key: look one up, rebuild the network's state on any date since 3 January 2009, and see how unusual each day's movement of these coins is.</p>
+      <p class="ob-clock" id="obClock" aria-hidden="true"></p>
+      <p id="obProg" role="status" style="display:none;margin:0 0 14px;padding:8px 12px;border:1px solid rgba(224,160,64,.5);border-radius:10px;background:rgba(224,160,64,.08);color:#f3d6a6;font-size:14px;max-width:760px"></p>
+      <div class="ob-ctas"><button class="ob-btn primary" id="jrStart" type="button">▶ Start the journey</button><a class="ob-btn" href="#lookup">Look up a key</a><button class="ob-btn" id="sndHero" type="button" aria-pressed="false">♪ Sound off</button></div>
+      <div class="ob-tiles" id="obTiles" aria-live="polite">
+        <div class="ob-tile"><b>…</b><small>BTC unspent in P2PK outputs</small></div><div class="ob-tile"><b>…</b><small>unspent outputs</small></div>
+        <div class="ob-tile"><b>…</b><small>distinct keys</small></div><div class="ob-tile"><b>…</b><small>blocks covered</small></div>
+      </div>
+      <p class="ob-ev" id="obEv">Loading evidence…</p>
+      <p class="ob-ev" style="margin-top:6px">Background: every star is a P2PK output from the ledger (a sample), placed on the day it was created; it dims on the day it moved.</p>
+    </div>
+  </section>
+
+  <section class="ob-sec" id="journey" aria-labelledby="jr-h">
+    <div class="wrap">
+      <p class="ob-num">00 · The journey</p>
+      <h2 id="jr-h">Seventeen years of exposed keys, in six stops</h2>
+      <p class="intro">Press a stop, or play them all: the Time Machine below jumps to that day, and with sound on a narrator walks you through it. Every number is read from the evidence file.</p>
+      <div class="ob-jr" id="jrList"></div>
+      <p class="ob-note" id="jrCap" aria-live="polite" style="margin-top:12px"></p>
+    </div>
+  </section>
+
+  <section class="ob-sec" id="lookup" aria-labelledby="lk-h">
+    <div class="wrap">
+      <p class="ob-num">01 · Cryptographic identity</p>
+      <h2 id="lk-h">Look up a public key, an address or a transaction</h2>
+      <p class="intro">P2PK outputs carry the public key itself and have no address, so Esplora-based explorers such as mempool.space do not list them under one. Paste a public key (compressed or uncompressed), a legacy 1… address or a txid: we show every P2PK output of that exact key encoding, the identifiers of the key's other encoding, and never add balances across script types.</p>
+      <form class="ob-row" id="lkForm" autocomplete="off"><label for="lkIn" style="position:absolute;left:-9999px">Public key, address or txid</label>
+        <input id="lkIn" class="ob-in" spellcheck="false" placeholder="04… / 02… public key, 1… address or txid"><button class="ob-go" type="submit">Resolve</button></form>
+      <p class="ob-ex">Examples: <button type="button" data-lk="0411db93e1dcdb8a016b49840f8c53bc1eb68a382e97b1482ecad7b148a6909a5cb2e0eaddfb84ccf9744464f82e160bfa9b8b64f9d4c03f999b8643f656b412a3">block 9 reward key</button> · <button type="button" data-lk="12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX">block 1 key identifier</button> · <button type="button" data-lk="f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16">block 170 transaction</button></p>
+      <ul class="ob-chips" id="obChips" aria-label="Discoveries"></ul>
+      <div id="lkOut" aria-live="polite"></div>
+      <div class="ob-card"><h3>Your organisation's addresses?</h3><p>Quantum Exposure Audit: send the addresses (BTC or ETH) your treasury, fund or custody uses. We report how much sits behind a revealed key, how much is still hidden behind a hash, and a migration order, with the evidence file. No call needed.</p>
+        <a class="ob-btn" style="display:inline-flex;color:var(--ink);background:var(--surface);border-color:var(--line)" href="mailto:admin@wearetheartmakers.com?subject=Quantum%20Exposure%20Audit%20request&amp;body=Organisation%3A%0ANumber%20of%20addresses%3A%0ANetworks%3A">Request an audit quote</a></div>
+    </div>
+  </section>
+
+  <section class="ob-sec alt" id="time-machine" aria-labelledby="tm-h">
+    <div class="wrap">
+      <p class="ob-num">02 · Bitcoin Time Machine</p>
+      <h2 id="tm-h">The P2PK set on any date since Genesis</h2>
+      <p class="intro">Rebuilt from each output's creation and spend, with no look-ahead: an output counts on a date only if it existed and had not moved by the end of that day (UTC). Covers the P2PK outputs created in the scanned blocks.</p>
+      <div class="ob-tm"><div><label for="tmDate">Date</label><br><input type="date" id="tmDate" min="2009-01-03"></div><button class="ob-play" id="tmPlay" type="button">▶ Play 2009 → today</button><p class="out" id="tmOut" aria-live="polite"></p></div>
+      <div class="ob-chart" id="tmChart"><svg role="img" aria-label="Unspent BTC in P2PK outputs over time"></svg><div class="tip"></div></div>
+      <p class="ob-note" id="tmNote"></p>
+    </div>
+  </section>
+
+  <section class="ob-sec" id="cai" aria-labelledby="cai-h">
+    <div class="wrap">
+      <p class="ob-num">03 · Cryptographic Anomaly Index (CAI)</p>
+      <h2 id="cai-h">How unusual is each day's movement of these coins?</h2>
+      <p class="intro">For every day with movement, a robust z-score of the BTC moved against the 365 days before it. 3 or more is unusual, 5 or more extreme. <b>The CAI measures how unusual a movement is against history; it is not an attack probability, and a move says nothing about who moved the coins or why.</b></p>
+      <div class="ob-chart" id="caiChart"><svg role="img" aria-label="Daily CAI score of P2PK movements"></svg><div class="tip"></div></div>
+      <div class="ob-grid2">
+        <div><h3 style="margin:22px 0 0">Most unusual days (backtest, all history)</h3><div class="ob-tbl" id="caiTop"></div></div>
+        <div><h3 style="margin:22px 0 0">Latest movements</h3><div class="ob-tbl" id="caiRecent"></div></div>
+      </div>
+      <p class="ob-note" id="caiDef" style="margin-top:12px"></p>
+      <div class="ob-card" style="border-color:var(--c2)"><h3>Be told the block it happens</h3><p>P2PK Movement Alert (in preparation): when an early-era P2PK output moves, an email, Telegram or webhook message within the same block, with its CAI score and the evidence link. Join the waiting list; the first teams get it free for a month.</p>
+        <a class="ob-btn primary" style="display:inline-flex" href="mailto:admin@wearetheartmakers.com?subject=P2PK%20Movement%20Alert%20waiting%20list&amp;body=Organisation%3A%0AChannel%20(email%2FTelegram%2Fwebhook)%3A%0AMinimum%20size%20(BTC)%3A">Join the alert waiting list</a></div>
+    </div>
+  </section>
+
+  <section class="ob-sec alt" id="dormancy" aria-labelledby="dm-h">
+    <div class="wrap">
+      <p class="ob-num">04 · Dormancy</p>
+      <h2 id="dm-h">What is still unspent, by year of creation</h2>
+      <div class="ob-tbl" id="dmTbl"></div>
+      <p class="ob-note" style="margin-top:12px">"Satoshi-era" here means created in 2009–2010. It says nothing about who owns the coins; attributions to particular miners are not ownership evidence and are not used.</p>
+    </div>
+  </section>
+
+  <section class="ob-sec" id="evidence" aria-labelledby="ev-h">
+    <div class="wrap">
+      <p class="ob-num">05 · Verifiable evidence</p>
+      <h2 id="ev-h">Method, coverage and verification</h2>
+      <div class="ob-card"><dl class="ob-kv" id="evKv"></dl></div>
+      <h3 style="margin:24px 0 0">Completeness: reconciled with an independent node</h3>
+      <p class="ob-note" id="recNote"></p>
+      <div class="ob-tbl" id="recTbl"></div>
+      <ul class="ob-note" style="margin-top:14px">
+        <li>Integer satoshis throughout. The genesis output is never counted (it is not in the UTXO set). The two BIP30 duplicate coinbases (blocks 91,722 and 91,812) count until they were overwritten (blocks 91,880 and 91,842).</li>
+        <li>Status is one of unspent, spent, unspendable or unverified. An output whose spend could not be read stays unverified and is never counted as unspent.</li>
+        <li>A key's P2PKH identifier is derived from the same key bytes. P2PK coins are not part of that address's balance, and a compressed and an uncompressed encoding of one key are different identifiers.</li>
+        <li>"Exposed" means the public key is visible on chain. It is not evidence of any attack, and no quantum computer able to break secp256k1 is publicly known.</li>
+      </ul>
+      <p class="small">Files: <a href="data/evidence.json">evidence.json</a> · <a href="data/timemachine.json">timemachine.json</a> · <a href="data/cai.json">cai.json</a> · <a href="data/dormancy.json">dormancy.json</a>. Free to cite with attribution. Institutional data feed, movement alerts or a custom study: <a href="mailto:admin@wearetheartmakers.com?subject=Bitcoin%20Observatory%20data">admin@wearetheartmakers.com</a>.</p>
+      <p class="small">Your own address: <a href="/quantum-check/">Quantum Exposure Check</a> · Your protocol's keys: <a href="/cyber-week/#find">Key Risk &amp; Quantum Readiness Report</a></p>
+    </div>
+  </section>
+</main>
+<script src="obs-crypto.js"></script>
+<script>window.OBS_CHAPTERS=[{"date": "2009-01-03", "title": "Genesis", "short": "Block 0 pays a public key that can never spend.", "lookup": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b", "scroll": "time-machine", "text": "3 January 2009. Block zero pays its fifty-bitcoin reward straight to a public key. That output never entered the set of spendable coins, so the Observatory never counts it as unspent.", "audio": "audio/j-7bf989f28a96.mp3", "secs": 12.6}, {"date": "2009-01-12", "title": "Block 170", "short": "The first transaction between two people.", "lookup": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16", "scroll": "lookup", "text": "12 January 2009. Block 9's reward moves in block 170, the first transaction between two people: 10 bitcoin to a new key and 40 back as change. Both keys are on chain from that moment.", "audio": "audio/j-435c26698da9.mp3", "secs": 14.9}, {"date": "2011-06-14", "title": "An unusual day", "short": "CAI 9.7: extreme.", "scroll": "cai", "text": "14 June 2011. 3,950 bitcoin from pay-to-public-key outputs moved in a single day, the oldest created 2.4 years earlier. Its anomaly score is 9.7, extreme against the year before. Unusual is not an attack, and it says nothing about who moved the coins.", "audio": "audio/j-dc2a45933fde.mp3", "secs": 19.9}, {"date": "2026-12-04", "title": "Today", "short": "Search any key yourself.", "scroll": "lookup", "text": "Today. 153,598 bitcoin still sit in 3,037 outputs whose public keys have been public since the day they were created. Look up any key, rebuild any date, and check the evidence behind every number.", "audio": "audio/j-bc3b98f1c847.mp3", "secs": 15.4}];</script>
+<script src="obs-xp.js"></script>
+<script>
+(function(){
+  var D="data/", K=window.WatamKeys, OBS=window.OBS||{}, SND=OBS.snd||{scrub:function(){},chime:function(){},found:function(){},none:function(){}};
+  function $(i){return document.getElementById(i)}
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function btc(s,d){return (s/1e8).toLocaleString("en-US",{maximumFractionDigits:d==null?2:d})}
+  function n(x){return Number(x).toLocaleString("en-US")}
+  function j(u){return fetch(D+u).then(function(r){if(!r.ok)throw new Error(u+" "+r.status);return r.json()})}
+  function short(h){return h?h.slice(0,10)+"…"+h.slice(-8):""}
+  var EV=null;
+  function pj(x){try{return JSON.parse(x.note||"{}")}catch(_){return {}}}
+  function vtxt(r){var o=pj(r);return n(o.linkage_checked||0)+" consecutive block links checked; "+(o.hash_sample||0)+" block hashes re-read from blockchain.info"+((o.skipped||[]).length?" ("+o.skipped.length+" unreadable)":"")+"; "+((o.reset||[]).length?o.reset.length+" blocks reset and rescanned":"no mismatch")+" ("+r.ended+")"}
+  function ctxt(r){var o=pj(r);return (o.sample||0)+" outputs re-read from blockchain.info (value, script, spent flag); "+((o.mismatch||[]).length?o.mismatch.length+" mismatches":"no mismatch")+" ("+r.ended+")"}
+  j("evidence.json").then(function(e){
+    EV=e; var u=e.unspent, c=e.coverage;
+    var t=$("obTiles").querySelectorAll(".ob-tile b"), cu=OBS.countUp||function(el,v,f){el.textContent=f(v)};
+    cu(t[0],u.sats/1e8,function(v){return Math.round(v).toLocaleString("en-US")}); cu(t[1],u.outputs,function(v){return n(Math.round(v))}); cu(t[2],u.keys,function(v){return n(Math.round(v))}); t[3].textContent="0–"+n(c.blocks[1]);
+    if(OBS.onEvidence)OBS.onEvidence(e);
+    var sp=e.scan_progress; if(sp&&sp.in_progress){var pr=$("obProg");pr.style.display="block";
+      pr.innerHTML="<b>Ledger build in progress.</b> Published through block "+n(sp.published_to_block)+" ("+c.last_block_time.slice(0,10)+"); "+n(sp.blocks_scanned)+" of "+n(sp.blocks_planned)+" blocks downloaded and verified so far (proof of work, hash linkage, merkle root). Numbers below cover the published range only and grow as the scan completes; this page updates automatically."}
+    $("obTiles").querySelectorAll(".ob-tile small")[3].textContent="blocks covered (to "+c.last_block_time.slice(0,10)+")";
+    var v=e.verification||[], lastV=v.filter(function(x){return x.cmd==="verify"}).pop(), lastC=v.filter(function(x){return x.cmd.indexOf("crosscheck")===0}).pop();
+    $("obEv").innerHTML='<b>Coverage</b> blocks 0–'+n(c.blocks[1])+' · <b>last block hash</b> '+esc(c.last_block_hash)+' · <b>chain tip at export</b> '+(e.chain_tip_at_export.height?n(e.chain_tip_at_export.height):"n/a")+' · <b>method</b> '+esc(e.methods.ledger)+' · <b>generated</b> '+esc(e.generated_at)+'<br><b>source</b> '+esc(e.source);
+    var kv=[["Coverage","blocks 0 to "+n(c.blocks[1])+" ("+c.last_block_time.slice(0,10)+")"],["Last covered block hash",c.last_block_hash],
+      ["Chain tip at export",e.chain_tip_at_export.height?n(e.chain_tip_at_export.height)+" · "+e.chain_tip_at_export.hash:"not read"],
+      ["Methods",e.methods.ledger+" · "+e.methods.time_machine+" · "+e.methods.cai],["Generated",e.generated_at],["Source",e.source],
+      ["Chain linkage + hash sample",lastV?vtxt(lastV):"not run"],["Cross-operator check",lastC?ctxt(lastC):"not run"],
+      ["Unspendable by consensus",(e.exceptions||[]).map(function(x){return "block "+n(x.height)+": "+btc(x.sats)+" BTC ("+x.reason+")"}).join("; ")],
+      ["Key formats (unspent)",Object.keys(u.by_key_format).map(function(k){return k+": "+n(u.by_key_format[k].outputs)+" outputs, "+btc(u.by_key_format[k].sats)+" BTC"}).join("; ")]];
+    $("evKv").innerHTML=kv.map(function(p){return "<dt>"+p[0]+"</dt><dd>"+esc(p[1])+"</dd>"}).join("");
+  });
+
+  /* ---------- chart helper: one series, crosshair + tooltip, no dual axis ---------- */
+  function chart(box, pts, opt){
+    var svg=box.querySelector("svg"), tip=box.querySelector(".tip");
+    function draw(){
+      var W=svg.clientWidth||800, H=300, L=58, R=12, T=12, B=28; svg.setAttribute("viewBox","0 0 "+W+" "+H);
+      var x0=pts[0][0], x1=pts[pts.length-1][0], ymax=opt.ymax||Math.max.apply(null,pts.map(function(p){return p[1]}))*1.08||1;
+      var X=function(v){return L+(v-x0)/(x1-x0||1)*(W-L-R)}, Y=function(v){return T+(1-v/ymax)*(H-T-B)};
+      var g='', ticks=opt.yticks||[0,ymax/2,ymax*0.92];
+      ticks.forEach(function(v){g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--line-soft)"/><text x="'+(L-8)+'" y="'+(Y(v)+4)+'" text-anchor="end" font-size="11" fill="var(--ink-3)">'+opt.yfmt(v)+'</text>'});
+      for(var y=new Date(x0).getUTCFullYear()+1;y<=new Date(x1).getUTCFullYear();y+=(W<600?4:2)){var xv=Date.UTC(y,0,1);g+='<line x1="'+X(xv)+'" x2="'+X(xv)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="var(--line-soft)"/><text x="'+X(xv)+'" y="'+(H-8)+'" text-anchor="middle" font-size="11" fill="var(--ink-3)">'+y+'</text>'}
+      (opt.refs||[]).forEach(function(r){g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(r[0])+'" y2="'+Y(r[0])+'" stroke="var(--c2)" stroke-dasharray="4 4"/><text x="'+(W-R-4)+'" y="'+(Y(r[0])-5)+'" text-anchor="end" font-size="11" fill="var(--ink-2)">'+r[1]+'</text>'});
+      if(opt.kind==="line"){var d="",step=Math.max(1,Math.floor(pts.length/W));for(var i=0;i<pts.length;i+=step)d+=(i?"L":"M")+X(pts[i][0]).toFixed(1)+","+Y(pts[i][1]).toFixed(1);
+        d+="L"+X(pts[pts.length-1][0]).toFixed(1)+","+Y(pts[pts.length-1][1]).toFixed(1);g+='<path d="'+d+'" fill="none" stroke="var(--c1)" stroke-width="2"/>'}
+      else pts.forEach(function(p){g+='<circle cx="'+X(p[0]).toFixed(1)+'" cy="'+Y(Math.min(p[1],ymax)).toFixed(1)+'" r="'+(p[1]>=5?4.5:3.5)+'" fill="'+(p[1]>=3?"var(--c2)":"var(--c1)")+'" stroke="var(--surface)" stroke-width="1.5"/>'});
+      g+='<line class="xh" y1="'+T+'" y2="'+(H-B)+'" stroke="var(--ink-3)" stroke-width="1" style="display:none"/>';
+      svg.innerHTML=g;
+      var xh=svg.querySelector(".xh");
+      svg.onmousemove=function(ev){var r=svg.getBoundingClientRect(),mx=ev.clientX-r.left,v=x0+(mx-L)/(W-L-R)*(x1-x0),b=0,bd=1e18;
+        for(var k=0;k<pts.length;k++){var dd=Math.abs(pts[k][0]-v);if(dd<bd){bd=dd;b=k}}
+        var p=pts[b];xh.setAttribute("x1",X(p[0]));xh.setAttribute("x2",X(p[0]));xh.style.display="";
+        tip.innerHTML=opt.tip(p);tip.style.display="block";var tx=Math.min(X(p[0])+14,r.width-tip.offsetWidth-6);tip.style.left=Math.max(4,tx)+"px";tip.style.top="14px"};
+      svg.onmouseleave=function(){xh.style.display="none";tip.style.display="none"};
+    }
+    draw(); var to; window.addEventListener("resize",function(){clearTimeout(to);to=setTimeout(draw,150)});
+  }
+
+  /* ---------- Time Machine ---------- */
+  j("timemachine.json").then(function(t){
+    var S=t.series, pts=S.map(function(r){return [Date.parse(r[0]+"T00:00:00Z"),r[2]/1e8,r]}), last=S[S.length-1];
+    var mx=Math.max.apply(null,pts.map(function(p){return p[1]}));
+    chart($("tmChart"),pts,{kind:"line",yfmt:function(v){return v>=1e6?(v/1e6).toFixed(1)+"M":v>=1e3?Math.round(v/1e3)+"k":Math.round(v)},ymax:mx*1.08,yticks:[0,mx/2,mx],
+      tip:function(p){return "<b>"+p[2][0]+"</b><small>"+btc(p[2][2],0)+" BTC unspent · "+n(p[2][1])+" outputs · "+n(p[2][3])+" keys</small>"}});
+    var inp=$("tmDate"); inp.max=last[0]; inp.value=last[0];
+    var idx={}; S.forEach(function(r,i){idx[r[0]]=i});
+    var maxS=Math.max.apply(null,S.map(function(r){return r[2]}))||1;
+    function show(){var r=S[idx[inp.value]]; if(!r){$("tmOut").textContent="Pick a date between 2009-01-03 and "+last[0]+".";return}
+      SND.scrub(r[2]/maxS);
+      var d=r[2]-last[2]; $("tmOut").innerHTML="End of "+r[0]+": <b>"+btc(r[2],0)+" BTC</b> unspent in "+n(r[1])+" P2PK outputs ("+n(r[3])+" keys)"+(r[0]!==last[0]?" · "+(d>=0?btc(d,0)+" BTC more than":btc(-d,0)+" BTC less than")+" on "+last[0]:"")}
+    inp.addEventListener("input",show); show();
+    OBS.tmSet=function(d){if(idx[d]!=null){inp.value=d;show()}};
+    var pb=$("tmPlay"),pl=null; pb.addEventListener("click",function(){
+      if(pl){clearInterval(pl);pl=null;pb.textContent="▶ Play 2009 → today";return}
+      var i=0,step=Math.max(1,Math.round(S.length/240)); pb.textContent="❚❚ Pause";
+      pl=setInterval(function(){i=Math.min(S.length-1,i+step);inp.value=S[i][0];show();if(i>=S.length-1){clearInterval(pl);pl=null;pb.textContent="▶ Play 2009 → today"}},40)});
+    $("tmNote").textContent=t.note+". Generated "+t.generated_at+"; coverage blocks 0–"+n(t.coverage.blocks[1])+".";
+  });
+
+  /* ---------- CAI ---------- */
+  function pill(b){return b?'<span class="ob-pill '+(b==="extreme"?"x":b==="unusual"?"u":"")+'">'+b+'</span>':""}
+  function caiRows(a){return '<table><thead><tr><th>Day (UTC)</th><th>BTC moved</th><th>Outputs</th><th>Oldest coin</th><th>CAI z365</th><th></th></tr></thead><tbody>'+
+    a.map(function(s){return "<tr><td>"+s.day+"</td><td>"+btc(s.btc_moved_sats,2)+"</td><td>"+n(s.outputs)+"</td><td>"+(s.oldest_days/365.25).toFixed(1)+" y</td><td>"+(s.z365==null?"n/a":s.z365.toFixed(2))+"</td><td>"+pill(s.band)+"</td></tr>"}).join("")+"</tbody></table>"}
+  j("cai.json").then(function(c){
+    var pts=c.series.filter(function(r){return r[1]>0&&r[3]!=null}).map(function(r){return [Date.parse(r[0]+"T00:00:00Z"),r[3],r]});
+    var top=Math.max(6,Math.ceil(Math.max.apply(null,pts.map(function(p){return p[1]}))));
+    chart($("caiChart"),pts,{kind:"dots",ymax:top,yticks:[0,Math.round(top/2),top],yfmt:function(v){return v.toFixed(0)},refs:[[3,"unusual (3)"],[5,"extreme (5)"]],
+      tip:function(p){var r=p[2];if(OBS._lastCai!==r[0]){OBS._lastCai=r[0];SND.chime(r[3])}return "<b>"+r[0]+"</b><small>"+btc(r[1],2)+" BTC · "+n(r[2])+" outputs · CAI "+r[3].toFixed(2)+"</small>"}});
+    $("caiTop").innerHTML=caiRows(c.top_days.slice(0,10)); $("caiRecent").innerHTML=caiRows(c.recent_moves.slice().reverse().slice(0,10));
+    $("caiDef").textContent="Definition ("+c.methods.cai+"): "+c.definition;
+  });
+
+  /* ---------- Dormancy ---------- */
+  j("dormancy.json").then(function(d){
+    var y=d.by_creation_year; $("dmTbl").innerHTML='<table><thead><tr><th>Year created</th><th>P2PK outputs</th><th>BTC created</th><th>Still unspent</th><th>BTC unspent</th><th>Share unspent</th></tr></thead><tbody>'+
+      Object.keys(y).map(function(k){var r=y[k];return "<tr><td>"+k+"</td><td>"+n(r.created_outputs)+"</td><td>"+btc(r.created_sats,0)+"</td><td>"+n(r.unspent_outputs)+"</td><td>"+btc(r.unspent_sats,0)+"</td><td>"+(r.created_sats?(100*r.unspent_sats/r.created_sats).toFixed(1)+"%":"")+"</td></tr>"}).join("")+"</tbody></table>";
+  });
+
+  /* ---------- Identity resolution ---------- */
+  function outsTable(rows){return '<div class="ob-tbl"><table><thead><tr><th>Block</th><th>Output</th><th>BTC</th><th>Status</th><th>Spent in block</th></tr></thead><tbody>'+
+    rows.map(function(r){return "<tr><td>"+n(r[0])+(r[7]?" (reward)":"")+'</td><td><a href="https://mempool.space/tx/'+r[1]+'" rel="noopener">'+short(r[1])+":"+r[2]+"</a></td><td>"+btc(r[3],8)+'</td><td><span class="ob-pill '+(r[4]==="unspent"?"un":"sp")+'">'+r[4]+"</span></td><td>"+(r[5]?n(r[5]):"")+"</td></tr>"}).join("")+"</tbody></table></div>"}
+  function sum(rows){var u=rows.filter(function(r){return r[4]==="unspent"});return {n:rows.length,un:u.length,sats:u.reduce(function(s,r){return s+r[3]},0),first:rows.reduce(function(m,r){return Math.min(m,r[0])},1e9)}}
+  function covNote(){return EV?'<p class="ob-note">Searched the WATAM P2PK Ledger, blocks 0–'+n(EV.coverage.blocks[1])+' (hash '+short(EV.coverage.last_block_hash)+'), method '+EV.methods.ledger+'. Outside that range nothing is claimed.</p>':""}
+  async function byKey(hexk){
+    var b=K.unhex(hexk), enc=[];
+    if(b.length===65&&b[0]===4){enc.push(["uncompressed",b]);enc.push(["compressed",K.compress(b)])}
+    else if(b.length===33&&(b[0]===2||b[0]===3)){var u=K.decompress(b);if(!u)return '<div class="ob-card"><h3>Not a valid secp256k1 point</h3><p>This compressed key does not decode to a point on the curve.</p></div>';enc.push(["compressed",b]);enc.push(["uncompressed",u])}
+    else return '<div class="ob-card"><h3>Not a public key</h3><p>Expected 33 bytes (02/03…) or 65 bytes (04…).</p></div>';
+    var h='<div class="ob-card"><h3>One key, two encodings</h3><p>Each encoding is a different identifier on chain; their balances are shown separately and never added.</p>';
+    for(var i=0;i<enc.length;i++){var e=enc[i],hh=K.hex(await K.hash160(e[1])),a=await K.p2pkh(e[1]),w=e[0]==="compressed"?await K.p2wpkh(e[1]):null;
+      var sh=await fetch(D+"idx/k-"+hh.slice(0,2)+".json").then(function(r){return r.ok?r.json():{}}),rec=sh[hh];
+      h+='<h4 style="margin:16px 0 4px">'+e[0]+(i===0?" (as entered)":"")+'</h4><dl class="ob-kv"><dt>Key</dt><dd>'+K.hex(e[1])+'</dd><dt>hash160</dt><dd>'+hh+'</dd><dt>P2PKH identifier</dt><dd>'+a+'</dd>'+(w?'<dt>P2WPKH identifier</dt><dd>'+w+'</dd>':'')+'</dl>';
+      if(rec){var s=sum(rec.outs);h+='<p><b>Public key on chain since block '+n(s.first)+'</b> through '+s.n+' P2PK output'+(s.n>1?'s':'')+'; '+(s.un?btc(s.sats,8)+' BTC still unspent in '+s.un:'none unspent')+'.</p>'+outsTable(rec.outs)}
+      else h+='<p class="ob-note">No P2PK output of this encoding in the covered blocks.</p>'}
+    return h+covNote()+'<p class="ob-note">Spends from its P2PKH'+(enc.some(function(e){return e[0]==="compressed"})?' or P2WPKH':'')+' identifiers also reveal the key: check them live with the <a href="/quantum-check/">Quantum Exposure Check</a>.</p></div>';
+  }
+  async function byAddr(a){
+    var sh=await fetch(D+"idx/a-"+a.slice(1,3)+".json").then(function(r){return r.ok?r.json():{}}),rows=sh[a];
+    if(!rows)return '<div class="ob-card"><h3>No P2PK output for this identifier</h3><p>No pay-to-public-key output in the covered blocks has a key whose P2PKH identifier is '+esc(a)+'. Coins sent to the address itself are a different script type: <a href="/quantum-check/">check them here</a>.</p>'+covNote()+'</div>';
+    var s=sum(rows);return '<div class="ob-card"><h3>Public key on chain since block '+n(s.first)+'</h3><p>'+s.n+' P2PK output'+(s.n>1?'s':'')+' paid the key behind '+esc(a)+'; '+(s.un?'<b>'+btc(s.sats,8)+' BTC</b> still unspent in '+s.un:'none unspent')+'. These coins are not part of the address\'s own balance on explorers.</p>'+outsTable(rows)+covNote()+'</div>';
+  }
+  async function byTx(t){
+    var sh=await fetch(D+"idx/t-"+t.slice(0,2)+".json").then(function(r){return r.ok?r.json():{}}),rows=sh[t];
+    if(!rows)return '<div class="ob-card"><h3>No P2PK output in this transaction</h3><p>Either it has none or it is outside the covered blocks.</p>'+covNote()+'</div>';
+    return '<div class="ob-card"><h3>'+rows.length+' P2PK output'+(rows.length>1?'s':'')+' in this transaction</h3>'+outsTable(rows)+covNote()+'</div>';
+  }
+  async function resolve(q,quiet){
+    q=(q||"").trim(); var o=$("lkOut"); if(!q)return; o.innerHTML='<p class="ob-note">Resolving…</p>'; if(!quiet)$("lkIn").value=q;
+    try{
+      if(/^(04[0-9a-fA-F]{128}|0[23][0-9a-fA-F]{64})$/.test(q))o.innerHTML=await byKey(q.toLowerCase());
+      else if(/^[0-9a-fA-F]{64}$/.test(q))o.innerHTML=await byTx(q.toLowerCase());
+      else if(/^1[1-9A-HJ-NP-Za-km-z]{25,34}$/.test(q))o.innerHTML=await byAddr(q);
+      else o.innerHTML='<div class="ob-card"><h3>Not recognised</h3><p>Paste a public key (66 or 130 hex characters), a legacy address starting with 1, or a 64-character txid. Never paste a private key.</p></div>';
+      if(o.querySelector(".ob-pill.un,.ob-pill.sp"))SND.found();else SND.none();
+      if(window.watamHit)window.watamHit("preview","BTCOBS",false);
+    }catch(e){o.innerHTML='<div class="ob-card"><h3>Could not resolve</h3><p>'+esc(e.message||e)+'</p></div>'}
+  }
+  OBS.resolve=function(q,quiet){$("lkIn").value=q;return resolve(q,quiet)};
+  $("lkForm").addEventListener("submit",function(e){e.preventDefault();resolve($("lkIn").value)});
+  document.querySelectorAll("[data-lk]").forEach(function(b){b.addEventListener("click",function(){$("lkIn").value=b.dataset.lk;resolve(b.dataset.lk)})});
+})();
+</script>
+<script src="/assets/hit.js" defer></script>
+<footer class="sitefoot"><div class="in"><div><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg><p>WATAM Intelligence measures public market data and publishes verifiable aggregates.</p><p>Independent analytics; not affiliated with the projects or exchanges listed. Token and network names are trademarks of their owners. Informational, not investment advice.</p></div><ul><li><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a></li><li><a href="https://app.wearetheartmakers.com/tr-atlas">Türkiye Stress Atlas</a></li><li></li><li><a href="https://app.wearetheartmakers.com/platform">Data platform</a></li><li><a href="/tokens/">Token catalog</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="mailto:admin@wearetheartmakers.com">Contact: admin@wearetheartmakers.com</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/legal/">Legal</a></li></ul><div class="legal"><span>© 2026 WATAM Intelligence</span><span>Not investment advice</span></div></div></footer>
+</body>
+</html>
