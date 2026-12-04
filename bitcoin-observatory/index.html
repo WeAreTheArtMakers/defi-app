@@ -62,7 +62,7 @@ main.ob{padding-top:0}
 .ob-note{font-size:13.5px;color:var(--ink-3);max-width:90ch}
 .ob-hero{position:relative;overflow:hidden;min-height:min(780px,calc(100svh - 64px));display:flex;align-items:center}
 .ob-hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.ob-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,18,.94) 0%,rgba(11,13,18,.74) 48%,rgba(11,13,18,.2) 100%);pointer-events:none}
+.ob-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,18,.86) 0%,rgba(11,13,18,.5) 46%,rgba(11,13,18,.04) 100%);pointer-events:none}
 .ob-hero .wrap{position:relative;z-index:1;width:100%}
 .ob-clock{font:700 13px var(--mono,ui-monospace,monospace);color:#8fd8ee;letter-spacing:.06em;margin:0 0 10px;min-height:18px}
 .ob-ctas{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}
@@ -307,7 +307,7 @@ main.ob{padding-top:0}
     return h+covNote()+'<p class="ob-note">Spends from its P2PKH'+(enc.some(function(e){return e[0]==="compressed"})?' or P2WPKH':'')+' identifiers also reveal the key: check them live with the <a href="/quantum-check/">Quantum Exposure Check</a>.</p></div>';
   }
   async function byAddr(a){
-    var sh=await fetch(D+"idx/a-"+a.slice(1,3)+".json").then(function(r){return r.ok?r.json():{}}),rows=sh[a];
+    var sh=await fetch(D+"idx/a-"+a.slice(1,3).replace(/[A-Z]/g,function(c){return "_"+c.toLowerCase()})+".json").then(function(r){return r.ok?r.json():{}}),rows=sh[a];
     if(!rows)return '<div class="ob-card"><h3>No P2PK output for this identifier</h3><p>No pay-to-public-key output in the covered blocks has a key whose P2PKH identifier is '+esc(a)+'. Coins sent to the address itself are a different script type: <a href="/quantum-check/">check them here</a>.</p>'+covNote()+'</div>';
     var s=sum(rows);return '<div class="ob-card"><h3>Public key on chain since block '+n(s.first)+'</h3><p>'+s.n+' P2PK output'+(s.n>1?'s':'')+' paid the key behind '+esc(a)+'; '+(s.un?'<b>'+btc(s.sats,8)+' BTC</b> still unspent in '+s.un:'none unspent')+'. These coins are not part of the address\'s own balance on explorers.</p>'+outsTable(rows)+covNote()+'</div>';
   }
