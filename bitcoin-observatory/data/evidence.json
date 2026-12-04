@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-04T21:09:43Z",
+ "generated_at": "2026-12-04T21:22:50Z",
  "coverage": {
   "blocks": [
    0,
-   100425
+   100437
   ],
-  "last_block_hash": "000000000002bfe3b9033253e17d9165aebfdfba8a8a12f3ed47bf5206788b09",
-  "last_block_time": "2011-01-01T02:12:07Z",
-  "full_blocks": 100426,
+  "last_block_hash": "000000000004128f60b471c89f04a339369a722c3a01f07c6ea0185309699396",
+  "last_block_time": "2011-01-01T03:20:49Z",
+  "full_blocks": 100438,
   "first_page_blocks": 0,
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 978792,
-  "hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
-  "read_at": "2026-12-04T21:09:44Z",
+  "height": 978794,
+  "hash": "00000000000000000000a8596732665aa18ec65686d325d532676cc9bba13fb1",
+  "read_at": "2026-12-04T21:22:51Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -25,16 +25,16 @@
  "source": "blocks: WATAM-run Bitcoin Core node (raw blocks parsed and checked locally: header hash, proof of work, prev-hash link, merkle root); blocks 0-3,719 first read through mempool.space and re-checked; current spent/unspent status: public Electrum servers (ElectrumX/Fulcrum), counted only when two independent servers agree; spot checks against blockchain.info",
  "module": "watam-btc-observatory/1",
  "scan_progress": {
-  "published_to_block": 100425,
-  "blocks_scanned": 184410,
+  "published_to_block": 100437,
+  "blocks_scanned": 278000,
   "blocks_planned": 278000,
   "target_block": 277999,
   "in_progress": true
  },
  "status_counts": {
   "spent": {
-   "outputs": 70001,
-   "sats": 385531394393228
+   "outputs": 70013,
+   "sats": 385591394393228
   },
   "unspendable": {
    "outputs": 3,

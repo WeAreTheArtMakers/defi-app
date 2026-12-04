@@ -52,27 +52,42 @@
   /* ------------------------------------------------ constellation ------------------------------------------------ */
   function sky(data) {
     var cv = $("obSky"), c = cv.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1), W, H;
-    var pts = data.series, maxDay = Math.floor((Date.now() - Date.UTC(2009, 0, 3)) / 864e5), clock = $("obClock");
-    var stars = pts.map(function (p, i) { var h = Math.sin(i * 12.9898 + p[0] * 78.233) * 43758.5453; h -= Math.floor(h);
-      var h2 = Math.sin(i * 39.3468 + 11.135) * 24634.6345; h2 -= Math.floor(h2); return { c: p[0], s: p[1], b: p[2], u: h, v: h2 }; });
+    var G0 = Date.UTC(2009, 0, 3), maxDay = Math.floor((Date.now() - G0) / 864e5), clock = $("obClock");
+    function hsh(i, k) { var h = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return h - Math.floor(h); }
+    var src = data.series, step = Math.max(1, Math.floor(src.length / 8000)), stars = [];
+    for (var i = 0; i < src.length; i += step) {
+      var p = src[i], u1 = Math.max(1e-6, hsh(i, 1)), u2 = hsh(i, 2), g = Math.sqrt(-2 * Math.log(u1)) * Math.cos(6.2832 * u2);   // gaussian band
+      stars.push({ c: p[0], s: p[1], b: p[2], j: hsh(i, 3) - 0.5, y: Math.max(0.04, Math.min(0.96, 0.5 + g * 0.17)), tw: hsh(i, 4) * 6.28 });
+    }
     function size() { var r = cv.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); }
     size(); window.addEventListener("resize", size);
+    var EARLY = 1826;                                                  // 2009-2013 get most of the width: that is where the coins are
+    function X(day) { var e = Math.min(1, day / EARLY), l = day / maxDay; return W * (0.06 + 0.9 * (0.72 * e + 0.28 * l)); }
+    var years = [2009, 2010, 2011, 2012, 2013, 2014, 2018, 2022, 2026].map(function (y) { return [y, Math.floor((Date.UTC(y, 0, 1) - G0) / 864e5)]; });
     var t0 = performance.now(), dur = RM ? 0 : 14000, mx = -1, my = -1;
     cv.parentElement.addEventListener("pointermove", function (e) { var r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; });
-    function X(day) { var lin = day / maxDay; var early = Math.min(1, day / 730); return W * (0.08 + 0.86 * (0.62 * early + 0.38 * lin)); }   // 2009-2010 get most of the width
     function frame(now) {
-      var k = dur ? Math.min(1, (now - t0) / dur) : 1, ease = 1 - Math.pow(1 - k, 3), cur = ease * maxDay;
+      var k = dur ? Math.min(1, (now - t0) / dur) : 1, ease = 1 - Math.pow(1 - k, 2.2), cur = ease * maxDay;
       c.clearRect(0, 0, W, H);
-      var cx = X(cur); c.strokeStyle = "rgba(143,216,238,.18)"; c.lineWidth = 1; c.beginPath(); c.moveTo(cx, 0); c.lineTo(cx, H); c.stroke();
+      c.font = "11px ui-monospace,Menlo,monospace"; c.textAlign = "center";
+      years.forEach(function (y) { var x = X(Math.max(0, y[1])); c.fillStyle = "rgba(143,216,238,.10)"; c.fillRect(x, H - 34, 1, 10); c.fillStyle = "rgba(143,216,238,.38)"; c.fillText(String(y[0]), x, H - 12); });
+      var cx = X(cur), grd = c.createLinearGradient(cx - 60, 0, cx, 0); grd.addColorStop(0, "rgba(143,216,238,0)"); grd.addColorStop(1, "rgba(143,216,238,.16)");
+      c.fillStyle = grd; c.fillRect(cx - 60, 0, 60, H - 40);
       for (var i = 0; i < stars.length; i++) {
         var s = stars[i]; if (s.c > cur) continue;
-        var x = X(s.c) + (s.u - 0.5) * 18, y = H * (0.08 + 0.84 * s.v), gone = (s.s >= 0 && s.s <= cur) || s.s === -2;
-        var r = 0.7 + s.b * 0.32, tw = RM ? 1 : 0.75 + 0.25 * Math.sin(now / 900 + i);
-        if (mx >= 0) { var d = Math.hypot(x - mx, y - my); if (d < 90) { r *= 1 + (90 - d) / 90; } }
-        c.fillStyle = gone ? "rgba(196,134,42," + (0.22 * tw) + ")" : "rgba(80,200,235," + (0.75 * tw) + ")";
-        c.beginPath(); c.arc(x, y, r, 0, 6.283); c.fill();
+        var x = X(s.c) + s.j * 10, y = (H - 44) * s.y, gone = s.s === -2 || (s.s >= 0 && s.s <= cur);
+        var r = 0.55 + s.b * 0.28, tw = RM ? 1 : 0.7 + 0.3 * Math.sin(now / 1100 + s.tw);
+        if (mx >= 0) { var dd = Math.hypot(x - mx, y - my); if (dd < 110) r *= 1 + 1.2 * (110 - dd) / 110; }
+        if (gone) {
+          var since = s.s >= 0 ? (cur - s.s) : 999;
+          if (since < 70 && !RM) { var f = 1 - since / 70; c.fillStyle = "rgba(242,180,94," + (0.55 * f) + ")"; c.beginPath(); c.arc(x, y, r * (2 + 3 * f), 0, 6.283); c.fill(); }
+          c.fillStyle = "rgba(196,134,42," + (0.2 * tw) + ")"; c.beginPath(); c.arc(x, y, r * 0.8, 0, 6.283); c.fill();
+        } else {
+          if (s.b >= 5) { c.fillStyle = "rgba(80,200,235," + (0.08 * tw) + ")"; c.beginPath(); c.arc(x, y, r * 4, 0, 6.283); c.fill(); }
+          c.fillStyle = "rgba(110,215,245," + (0.82 * tw) + ")"; c.beginPath(); c.arc(x, y, r, 0, 6.283); c.fill();
+        }
       }
-      var d = new Date(Date.UTC(2009, 0, 3) + cur * 864e5);
+      var d = new Date(G0 + cur * 864e5);
       if (clock) clock.textContent = d.toISOString().slice(0, 10) + (k < 1 ? "  ·  replaying the ledger" : "  ·  today");
       if (!RM) requestAnimationFrame(frame);
     }
