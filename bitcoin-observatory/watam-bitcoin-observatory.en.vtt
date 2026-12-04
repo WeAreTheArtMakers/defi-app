@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:08.080
+Every star is a coin from Bitcoin's first years whose public key is written on chain. When a coin moves, its star fades.
+
+00:00:09.400 --> 00:00:29.728
+This is the WATAM Bitcoin Cryptographic Observatory. 1,652,184 bitcoin still sit in 32,926 of these outputs, from blocks 0 to 100,437. Every block was downloaded and checked: proof of work, hash links and merkle root.
+
+00:00:31.128 --> 00:00:43.776
+3 January 2009. Block zero pays its fifty-bitcoin reward straight to a public key. That output never entered the set of spendable coins, so the Observatory never counts it as unspent.
+
+00:00:44.476 --> 00:00:59.356
+12 January 2009. Block 9's reward moves in block 170, the first transaction between two people: 10 bitcoin to a new key and 40 back as change. Both keys are on chain from that moment.
+
+00:01:00.056 --> 00:01:20.456
+4 December 2026. 4,850 bitcoin from pay-to-public-key outputs moved in a single day, the oldest created 17.0 years earlier. Its anomaly score is 6.6, extreme against the year before. Unusual is not an attack, and it says nothing about who moved the coins.
+
+00:01:22.156 --> 00:01:37.396
+Address explorers cannot list these coins: they have no address. Paste a public key, an address or a transaction. Block 9's key: on chain since block 9, spent in block 170, the first payment between two people.
+
+00:01:38.596 --> 00:01:43.324
+The Time Machine rebuilds the set on any day since Genesis, with no look-ahead.
+
+00:01:44.524 --> 00:01:54.076
+The Cryptographic Anomaly Index scores how unusual each day's movement is against the year before. Unusual is not an attack, and it never names an owner.
+
+00:01:55.276 --> 00:02:02.044
+Quantum Check answers for one address in two seconds, in your browser, including the early coins of the same key.
+
+00:02:03.244 --> 00:02:17.548
+For a whole treasury: the Quantum Exposure Assessment. Public addresses only. No private keys, no wallet connection, no custody. Which keys are public, who signs your multisigs, and what to move first, with an evidence file.
+
+00:02:18.748 --> 00:02:23.308
+Verify before you trust. WATAM Intelligence.
+

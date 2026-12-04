@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-04T21:22:50Z",
+ "generated_at": "2026-12-04T21:55:39Z",
  "coverage": {
   "blocks": [
    0,
-   100437
+   277999
   ],
-  "last_block_hash": "000000000004128f60b471c89f04a339369a722c3a01f07c6ea0185309699396",
-  "last_block_time": "2011-01-01T03:20:49Z",
-  "full_blocks": 100438,
+  "last_block_hash": "000000000000000213eb4a93c7843e27a0923b18e89940038cf3f30ec2ec01fa",
+  "last_block_time": "2014-01-01T00:30:26Z",
+  "full_blocks": 278000,
   "first_page_blocks": 0,
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 978794,
-  "hash": "00000000000000000000a8596732665aa18ec65686d325d532676cc9bba13fb1",
-  "read_at": "2026-12-04T21:22:51Z",
+  "height": 978798,
+  "hash": "00000000000000000000bde0169bf847cfe168ec307a3f3d5b5240904121efec",
+  "read_at": "2026-12-04T21:55:40Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -25,38 +25,55 @@
  "source": "blocks: WATAM-run Bitcoin Core node (raw blocks parsed and checked locally: header hash, proof of work, prev-hash link, merkle root); blocks 0-3,719 first read through mempool.space and re-checked; current spent/unspent status: public Electrum servers (ElectrumX/Fulcrum), counted only when two independent servers agree; spot checks against blockchain.info",
  "module": "watam-btc-observatory/1",
  "scan_progress": {
-  "published_to_block": 100437,
+  "published_to_block": 277999,
   "blocks_scanned": 278000,
   "blocks_planned": 278000,
   "target_block": 277999,
-  "in_progress": true
+  "in_progress": false
  },
  "status_counts": {
   "spent": {
-   "outputs": 70013,
-   "sats": 385591394393228
+   "outputs": 864557,
+   "sats": 2998423634899106
   },
   "unspendable": {
    "outputs": 3,
    "sats": 15000000000
   },
   "unspent": {
-   "outputs": 32926,
-   "sats": 165218416748326
+   "outputs": 37337,
+   "sats": 170810658386179
   },
   "unverified": {
-   "outputs": 3,
-   "sats": 15000000000
+   "outputs": 2,
+   "sats": 10000000000
   }
  },
+ "spent_date_unresolved": {
+  "outputs": 448085,
+  "sats": 849883971930165,
+  "note": "spent (two Electrum servers agree they are not in the UTXO set) after 31 Dec 2013; spending transaction not resolved; excluded from the Time Machine after 2013 and from the CAI"
+ },
  "unspent": {
-  "outputs": 32926,
-  "sats": 165218416748326,
-  "keys": 32925,
+  "outputs": 37337,
+  "sats": 170810658386179,
+  "keys": 37161,
   "by_key_format": {
+   "compressed": {
+    "outputs": 2941,
+    "sats": 562435253665
+   },
+   "hybrid": {
+    "outputs": 4,
+    "sats": 4
+   },
+   "nonstandard": {
+    "outputs": 434,
+    "sats": 20427
+   },
    "uncompressed": {
-    "outputs": 32926,
-    "sats": 165218416748326
+    "outputs": 33958,
+    "sats": 170248223112083
    }
   }
  },
@@ -84,13 +101,6 @@
   }
  ],
  "unverified": [
-  {
-   "txid": "0dd8e6fda68e467a41af237b4f88383e4d8fb5c313bbf8dca80ba740a2a80302",
-   "vout": 0,
-   "height": 30151,
-   "sats": 5000000000,
-   "reason": "spender not found in Electrum history"
-  },
   {
    "txid": "4935a63c6e5e1c35509dfd28f12965250e726443bfc58152f477e23d59d2ee02",
    "vout": 0,
@@ -142,6 +152,24 @@
    "http429": 0,
    "errors": 0,
    "note": "{\"sample\": 60, \"mismatch\": []}"
+  },
+  {
+   "started": "2026-12-04T21:48:55Z",
+   "ended": "2026-12-04T21:50:31Z",
+   "cmd": "verify",
+   "calls": 20,
+   "http429": 0,
+   "errors": 0,
+   "note": "{\"linkage_checked\": 277999, \"hash_sample\": 20, \"skipped\": [], \"reset\": []}"
+  },
+  {
+   "started": "2026-12-04T21:50:31Z",
+   "ended": "2026-12-04T21:55:28Z",
+   "cmd": "crosscheck 60",
+   "calls": 60,
+   "http429": 0,
+   "errors": 0,
+   "note": "{\"sample\": 60, \"mismatch\": []}"
   }
  ],
  "scan_runs": [
@@ -182,8 +210,29 @@
    },
    {
     "year": 2011,
-    "watam_unspent_sats": 0,
+    "watam_unspent_sats": 4366623168033,
     "reference_unspent_sats": 4461623742600,
+    "ratio": 0.978707,
+    "year_fully_in_coverage": true
+   },
+   {
+    "year": 2012,
+    "watam_unspent_sats": 944330504289,
+    "reference_unspent_sats": 954347719287,
+    "ratio": 0.989504,
+    "year_fully_in_coverage": true
+   },
+   {
+    "year": 2013,
+    "watam_unspent_sats": 281287965531,
+    "reference_unspent_sats": 271270730106,
+    "ratio": 1.036927,
+    "year_fully_in_coverage": true
+   },
+   {
+    "year": 2014,
+    "watam_unspent_sats": 0,
+    "reference_unspent_sats": 871214316,
     "ratio": 0.0,
     "year_fully_in_coverage": false
    }

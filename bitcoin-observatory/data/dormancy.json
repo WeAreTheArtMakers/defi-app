@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-04T21:22:50Z",
+ "generated_at": "2026-12-04T21:55:39Z",
  "coverage": {
   "blocks": [
    0,
-   100437
+   277999
   ],
-  "last_block_hash": "000000000004128f60b471c89f04a339369a722c3a01f07c6ea0185309699396",
-  "last_block_time": "2011-01-01T03:20:49Z"
+  "last_block_hash": "000000000000000213eb4a93c7843e27a0923b18e89940038cf3f30ec2ec01fa",
+  "last_block_time": "2014-01-01T00:30:26Z"
  },
  "chain_tip_at_export": {
-  "height": 978794,
-  "hash": "00000000000000000000a8596732665aa18ec65686d325d532676cc9bba13fb1",
-  "read_at": "2026-12-04T21:22:51Z",
+  "height": 978798,
+  "hash": "00000000000000000000bde0169bf847cfe168ec307a3f3d5b5240904121efec",
+  "read_at": "2026-12-04T21:55:40Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -34,28 +34,46 @@
    "unspent_sats": 57771863748326
   },
   "2011": {
-   "created_outputs": 28,
-   "created_sats": 140001000000,
+   "created_outputs": 116128,
+   "created_sats": 480095609706218,
+   "unspent_outputs": 898,
+   "unspent_sats": 4366623168033
+  },
+  "2012": {
+   "created_outputs": 493427,
+   "created_sats": 1597044016388794,
+   "unspent_outputs": 210,
+   "unspent_sats": 944330504289
+  },
+  "2013": {
+   "created_outputs": 189423,
+   "created_sats": 541409651685103,
+   "unspent_outputs": 3303,
+   "unspent_sats": 281287965531
+  },
+  "2014": {
+   "created_outputs": 4,
+   "created_sats": 10205363616,
    "unspent_outputs": 0,
    "unspent_sats": 0
   }
  },
  "spends_by_age": {
   "<1y": {
-   "outputs": 54991,
-   "sats": 310031196393228
+   "outputs": 399149,
+   "sats": 2065867293918638
   },
   "1-5y": {
-   "outputs": 12946,
-   "sats": 65142984000000
+   "outputs": 14729,
+   "sats": 70611033599243
   },
   "5-10y": {
-   "outputs": 1352,
-   "sats": 6806563000000
+   "outputs": 1640,
+   "sats": 7833435129333
   },
   "10y+": {
-   "outputs": 724,
-   "sats": 3610651000000
+   "outputs": 954,
+   "sats": 4227900321727
   }
  }
 }
