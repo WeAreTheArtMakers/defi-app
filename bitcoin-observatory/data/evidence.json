@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:55:39Z",
+ "generated_at": "2026-12-04T22:03:22Z",
  "coverage": {
   "blocks": [
    0,
@@ -12,9 +12,9 @@
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 978798,
-  "hash": "00000000000000000000bde0169bf847cfe168ec307a3f3d5b5240904121efec",
-  "read_at": "2026-12-04T21:55:40Z",
+  "height": 978799,
+  "hash": "00000000000000000001ed66ce3901958fb9d4ce7f38b6e26351ebb13f0f8e51",
+  "read_at": "2026-12-04T22:03:23Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -297,6 +297,12 @@
    "pubkey": "0496b538e853519c726a2c91e61ec11600ae1390813a627c66fb8be7947be63c52da7589379515d4e0a604f8141781e62294721166bf621e73a82cbf2342c858ee"
   },
   "note": "a key holding many early rewards says nothing about who controls it"
+ },
+ "lookup_index": {
+  "keys": 107048,
+  "scope": "every key with a P2PK output created in 2009-2010, and every key with an unspent P2PK output; 2011-2013 keys whose P2PK outputs are all spent are counted in the totals but not listed in the lookup",
+  "rows_per_key": "all unspent outputs and the first 10 by height (at most 60); totals per key are complete",
+  "txid_scope": "transactions with a P2PK output created in 2009-2010 or still unspent"
  },
  "files": [
   "evidence.json",

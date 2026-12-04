@@ -1,1 +1,1 @@
-{"1okLYWo6yBiCiJaxHMSC33a5cYejaMf75":[[28449,"264fe8dec6de6b600c79ae3e147a18c1a4f49107aef535e860d65edb54a29ca2",0,5000000000,"unspent",null,null,1,"uncompressed"]]}
+{"1okLYWo6yBiCiJaxHMSC33a5cYejaMf75":{"n":1,"unspent_n":1,"unspent_sats":5000000000,"first_block":28449,"spent_n":0,"rows":[[28449,"264fe8dec6de6b600c79ae3e147a18c1a4f49107aef535e860d65edb54a29ca2",0,5000000000,"unspent",null,null,1,"uncompressed"]],"truncated":false}}

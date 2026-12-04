@@ -1,1 +1,1 @@
-{"1reTnxAe6h1rFV2VzWKZzdmEArmeMhXGz":[[48256,"95f44c6a2f08a56f4ebbcf47f125c10efb33d7be95670cddfe93c539261dbbd9",0,5000000000,"spent",110947,"1696c3f37c7e76d32dc645202c26b8525b7212f02d211c842eaad405a4412a78",1,"uncompressed"]]}
+{"1reTnxAe6h1rFV2VzWKZzdmEArmeMhXGz":{"n":1,"unspent_n":0,"unspent_sats":0,"first_block":48256,"spent_n":1,"rows":[[48256,"95f44c6a2f08a56f4ebbcf47f125c10efb33d7be95670cddfe93c539261dbbd9",0,5000000000,"spent",110947,"1696c3f37c7e76d32dc645202c26b8525b7212f02d211c842eaad405a4412a78",1,"uncompressed"]],"truncated":false}}
