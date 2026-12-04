@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-04T21:04:46Z",
+ "generated_at": "2026-12-04T21:09:43Z",
  "coverage": {
   "blocks": [
    0,
-   100409
+   100425
   ],
-  "last_block_hash": "00000000000076f095a312ad50f5b856250c1c0407b837831539f5641353a784",
-  "last_block_time": "2010-12-31T23:54:50Z"
+  "last_block_hash": "000000000002bfe3b9033253e17d9165aebfdfba8a8a12f3ed47bf5206788b09",
+  "last_block_time": "2011-01-01T02:12:07Z"
  },
  "chain_tip_at_export": {
   "height": 978792,
   "hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
-  "read_at": "2026-12-04T21:04:47Z",
+  "read_at": "2026-12-04T21:09:44Z",
   "source": "mempool.space"
  },
  "methods": {
   "ledger": "p2pk-ledger/2.0",
   "time_machine": "time-machine/1.0",
-  "cai": "cai/1.0"
+  "cai": "cai/1.1"
  },
- "source": "third-party indexers: mempool.space (Esplora API) for blocks, transactions and spends; independent check against blockchain.info. Not verified by a WATAM-run Bitcoin node.",
+ "source": "blocks: WATAM-run Bitcoin Core node (raw blocks parsed and checked locally: header hash, proof of work, prev-hash link, merkle root); blocks 0-3,719 first read through mempool.space and re-checked; current spent/unspent status: public Electrum servers (ElectrumX/Fulcrum), counted only when two independent servers agree; spot checks against blockchain.info",
  "by_creation_year": {
   "2009": {
    "created_outputs": 32632,
@@ -32,12 +32,18 @@
    "created_sats": 378766606141554,
    "unspent_outputs": 11490,
    "unspent_sats": 57771863748326
+  },
+  "2011": {
+   "created_outputs": 16,
+   "created_sats": 80001000000,
+   "unspent_outputs": 0,
+   "unspent_sats": 0
   }
  },
  "spends_by_age": {
   "<1y": {
-   "outputs": 54964,
-   "sats": 309896195393228
+   "outputs": 54980,
+   "sats": 309976196393228
   },
   "1-5y": {
    "outputs": 12945,
