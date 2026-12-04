@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:13:23Z",
+ "generated_at": "2026-12-04T22:14:31Z",
  "coverage": {
   "blocks": [
    0,
@@ -14,7 +14,7 @@
  "chain_tip_at_export": {
   "height": 978800,
   "hash": "000000000000000000001c077a11112f6b1eecd2b8c439f60169e6e037be4a2e",
-  "read_at": "2026-12-04T22:13:24Z",
+  "read_at": "2026-12-04T22:14:33Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -228,13 +228,6 @@
     "reference_unspent_sats": 271270730106,
     "ratio": 1.036927,
     "year_fully_in_coverage": true
-   },
-   {
-    "year": 2014,
-    "watam_unspent_sats": 0,
-    "reference_unspent_sats": 871214316,
-    "ratio": 0.0,
-    "year_fully_in_coverage": false
    }
   ]
  },
