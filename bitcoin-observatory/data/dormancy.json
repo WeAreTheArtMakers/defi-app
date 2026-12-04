@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-12-04T21:02:34Z",
+ "coverage": {
+  "blocks": [
+   0,
+   3718
+  ],
+  "last_block_hash": "000000009de1fa4e60b1d719021d9b990589af813e3e6164cf00c99b5776d897",
+  "last_block_time": "2009-02-10T05:53:22Z"
+ },
+ "chain_tip_at_export": {
+  "height": 978792,
+  "hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
+  "read_at": "2026-12-04T21:02:35Z",
+  "source": "mempool.space"
+ },
+ "methods": {
+  "ledger": "p2pk-ledger/2.0",
+  "time_machine": "time-machine/1.0",
+  "cai": "cai/1.0"
+ },
+ "source": "third-party indexers: mempool.space (Esplora API) for blocks, transactions and spends; independent check against blockchain.info. Not verified by a WATAM-run Bitcoin node.",
+ "by_creation_year": {
+  "2009": {
+   "created_outputs": 3783,
+   "created_sats": 19058450000000,
+   "unspent_outputs": 3037,
+   "unspent_sats": 15359802000000
+  }
+ },
+ "spends_by_age": {
+  "<1y": {
+   "outputs": 248,
+   "sats": 1164756000000
+  },
+  "1-5y": {
+   "outputs": 470,
+   "sats": 2393892000000
+  },
+  "5-10y": {
+   "outputs": 21,
+   "sats": 105000000000
+  },
+  "10y+": {
+   "outputs": 6,
+   "sats": 30000000000
+  }
+ }
+}
