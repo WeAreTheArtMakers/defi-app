@@ -31,6 +31,7 @@ is an accusation.
 - [Case study: ZORA on Base](https://defi.wearetheartmakers.com/case-studies/zora-base/): one week of verified swaps and five events; one finding re-run on a public Base node with the same 156 swaps and value
 - [Research: the 29 Oct 2026 "Binance 14" outflow on DEX pools](https://defi.wearetheartmakers.com/research/binance-14-outflow-2026-10-29/): block-by-block pool prices, 13 of 14 tracked tokens sold into Uniswap pools, how to reproduce
 - [Market reality: ENA on Ethereum](https://defi.wearetheartmakers.com/research/market-reality-ena/): how much real on-chain market a token has — depth at −2/−5/−10 %, organic vs. bot-like activity, liquidity providers, pool map with trust labels, coverage; every number reproducible
+- [Key Exposure Index](https://defi.wearetheartmakers.com/research/key-exposure-index/): who can change DeFi's core contracts (USDC, USDT, WBTC, Chainlink, Wormhole, Aave, Compound, Uniswap, Morpho, Ethena, Venus), with how many ECDSA keys and how much on-chain warning; quantum overhang of dormant exposed keys vs verified exchange depth; evidence file at a pinned block. Turkish: /research/key-exposure-index/tr/
 - [Public repository](https://github.com/WeAreTheArtMakers/defi-intelligence): overview and reviewed historical examples
 
 ## Contact

@@ -1,0 +1,484 @@
+{
+ "generated_at": "2026-12-04T04:21:41+00:00",
+ "module": "key-exposure-index/1",
+ "edition": 1,
+ "blocks": {
+  "posture": {
+   "ethereum": 26554298,
+   "bsc": 137314328
+  },
+  "LINK": 26554298,
+  "AAVE": 26554306
+ },
+ "sources": {
+  "posture": {
+   "file": "posture-evidence-2026-12-04T0409Z.json",
+   "sha256": "037fa2b68df7fb970301cf9c0357adae4866ae6967f421507f7666196ab3a1c3",
+   "generated_at": "2026-12-04T04:08:17+00:00"
+  },
+  "LINK": {
+   "file": "evidence-LINK-2026-12-04T0409Z.json",
+   "sha256": "b15c4d68360856e663c31552bd36008531094481587885b36c915209b5507d24",
+   "generated_at": "2026-12-04T04:08:17+00:00"
+  },
+  "AAVE": {
+   "file": "evidence-AAVE-2026-12-04T0412Z.json",
+   "sha256": "c38aa43e11e3e02ccd37c33761f9d78cd1d8ef9a2b36dd845d7853b36110eec1",
+   "generated_at": "2026-12-04T04:09:54+00:00"
+  }
+ },
+ "definitions": {
+  "keys_to_compromise": "fewest ECDSA keys that must be stolen (classically, or derived by a quantum computer) to use the power; a Safe needs its threshold; null = the path ends in a token-holder vote, not a fixed key set",
+  "warning_h": "sum of on-chain timelock / governance delays on the cheapest path: how long a change is visible before it can execute",
+  "pubkeys_on_chain": "[EOAs under the holder whose public key is already on chain (nonce > 0), all EOAs under it]",
+  "dormant": "top-100 holder EOA with its public key on chain and no outgoing transaction for 730+ days",
+  "depth_2_usd": "WATAM-verified sell-side depth within 2 % of mid, sum over exchange books sampled every 5 minutes plus DEX pools, median over the 7-day window"
+ },
+ "rows": [
+  {
+   "id": "usdc",
+   "asset": "USDC",
+   "chain": "ethereum",
+   "power": {
+    "en": "Upgrade the token contract",
+    "tr": "Token sözleşmesini yükseltme"
+   },
+   "controlled_by": {
+    "en": "one key (EOA)",
+    "tr": "tek anahtar (EOA)"
+   },
+   "keys_to_compromise": 1,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    1,
+    1
+   ],
+   "verify_address": "0x807a96288a1a408dbc13de2b1d087d10356395d2",
+   "kind": "keys"
+  },
+  {
+   "id": "usdt",
+   "asset": "USDT",
+   "chain": "ethereum",
+   "power": {
+    "en": "Upgrade (deprecate to a new contract), issue, blacklist, pause",
+    "tr": "Yükseltme (yeni sözleşmeye geçiş), basım, kara liste, durdurma"
+   },
+   "controlled_by": {
+    "en": "multisig 3 of 6",
+    "tr": "çoklu imza, 3 / 6"
+   },
+   "keys_to_compromise": 3,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    6,
+    6
+   ],
+   "verify_address": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+   "kind": "keys"
+  },
+  {
+   "id": "wbtc",
+   "asset": "WBTC",
+   "chain": "ethereum",
+   "power": {
+    "en": "Pause, transfer ownership",
+    "tr": "Durdurma, sahipliği devretme"
+   },
+   "controlled_by": {
+    "en": "multisig 6 of 10 (two owners are multisigs themselves)",
+    "tr": "çoklu imza, 6 / 10 (iki sahibi de çoklu imza)"
+   },
+   "keys_to_compromise": 6,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    16,
+    17
+   ],
+   "verify_address": "0x972eed35781f09987a5c40f761f6a24623c570de",
+   "kind": "keys"
+  },
+  {
+   "id": "chainlink",
+   "asset": "Chainlink ETH/USD price feed",
+   "chain": "ethereum",
+   "power": {
+    "en": "Re-point the feed to a new aggregator",
+    "tr": "Fiyat beslemesini yeni bir kaynağa yönlendirme"
+   },
+   "controlled_by": {
+    "en": "Safe 4 of 9",
+    "tr": "Safe, 4 / 9"
+   },
+   "keys_to_compromise": 4,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    8,
+    9
+   ],
+   "verify_address": "0x21f73d42eb58ba49ddb685dc29d3bf5c0f0373ca",
+   "kind": "keys"
+  },
+  {
+   "id": "wormhole",
+   "asset": "Wormhole core bridge",
+   "chain": "ethereum",
+   "power": {
+    "en": "Governance messages: contract upgrade, guardian-set change",
+    "tr": "Yönetişim mesajları: sözleşme yükseltme, gardiyan kümesi değişikliği"
+   },
+   "controlled_by": {
+    "en": "13 of 19 guardian signatures",
+    "tr": "19 gardiyandan 13 imza"
+   },
+   "keys_to_compromise": 13,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    19,
+    19
+   ],
+   "verify_address": "0x98f3c9e6e3face36baad05fe09d375ef1464288b",
+   "kind": "keys"
+  },
+  {
+   "id": "morpho",
+   "asset": "Morpho Blue",
+   "chain": "ethereum",
+   "power": {
+    "en": "Enable new rate models / LLTVs, set fees; cannot touch existing markets or funds",
+    "tr": "Yeni faiz modeli / LLTV açma, ücret belirleme; mevcut piyasalara ve fonlara dokunamaz"
+   },
+   "controlled_by": {
+    "en": "Safe 6 of 10",
+    "tr": "Safe, 6 / 10"
+   },
+   "keys_to_compromise": 6,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    10,
+    11
+   ],
+   "verify_address": "0xcba28b38103307ec8da98377fff9816c164f9afa",
+   "kind": "limited"
+  },
+  {
+   "id": "usde",
+   "asset": "Ethena USDe",
+   "chain": "ethereum",
+   "power": {
+    "en": "Owner actions on the token",
+    "tr": "Token üzerindeki sahip işlemleri"
+   },
+   "controlled_by": {
+    "en": "timelock; proposer is a Safe 5 of 10",
+    "tr": "zaman kilidi; öneren Safe, 5 / 10"
+   },
+   "keys_to_compromise": 5,
+   "warning_h": 24.0,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0xe8dc0fab349ea169283c48ccfd09d797e6db7c94",
+   "kind": "timelock"
+  },
+  {
+   "id": "aave",
+   "asset": "Aave v3 (Ethereum)",
+   "chain": "ethereum",
+   "power": {
+    "en": "Upgrade the pool, change any market parameter",
+    "tr": "Havuzu yükseltme, herhangi bir piyasa parametresini değiştirme"
+   },
+   "controlled_by": {
+    "en": "AAVE token-holder vote, then executor",
+    "tr": "AAVE token sahipleri oylaması, ardından yürütücü"
+   },
+   "keys_to_compromise": null,
+   "warning_h": 120.0,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a",
+   "kind": "vote"
+  },
+  {
+   "id": "aave_pause",
+   "asset": "Aave v3 (Ethereum)",
+   "chain": "ethereum",
+   "power": {
+    "en": "Pause markets (emergency)",
+    "tr": "Piyasaları durdurma (acil durum)"
+   },
+   "controlled_by": {
+    "en": "Safe 4 of 7",
+    "tr": "Safe, 4 / 7"
+   },
+   "keys_to_compromise": 4,
+   "warning_h": 0.0,
+   "pubkeys_on_chain": [
+    7,
+    7
+   ],
+   "verify_address": "0x2cfe3ec4d5a6811f4b8067f0de7e47dfa938aa30",
+   "kind": "pause"
+  },
+  {
+   "id": "compound",
+   "asset": "Compound v3 USDC",
+   "chain": "ethereum",
+   "power": {
+    "en": "Upgrade the market",
+    "tr": "Piyasayı yükseltme"
+   },
+   "controlled_by": {
+    "en": "COMP vote, then timelock",
+    "tr": "COMP oylaması, ardından zaman kilidi"
+   },
+   "keys_to_compromise": null,
+   "warning_h": 48.0,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0x1ec63b5883c3481134fd50d5daebc83ecd2e8779",
+   "kind": "vote"
+  },
+  {
+   "id": "uniswap",
+   "asset": "Uniswap v3 Factory",
+   "chain": "ethereum",
+   "power": {
+    "en": "Owner actions (fee settings, owner change)",
+    "tr": "Sahip işlemleri (ücret ayarları, sahip değişikliği)"
+   },
+   "controlled_by": {
+    "en": "UNI vote, then timelock",
+    "tr": "UNI oylaması, ardından zaman kilidi"
+   },
+   "keys_to_compromise": null,
+   "warning_h": 48.0,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0xf2371551fe3937db7c750f4dfabe5c2fffdcbf5a",
+   "kind": "vote"
+  },
+  {
+   "id": "venus",
+   "asset": "Venus Core Pool",
+   "chain": "bsc",
+   "power": {
+    "en": "Any pool change (normal track)",
+    "tr": "Her türlü havuz değişikliği (normal yol)"
+   },
+   "controlled_by": {
+    "en": "XVS vote, then timelock (fast track 6 h, critical 1 h)",
+    "tr": "XVS oylaması, ardından zaman kilidi (hızlı yol 6 sa, kritik 1 sa)"
+   },
+   "keys_to_compromise": null,
+   "warning_h": 48.0,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0x939bd8d64c0a9583a7dcea9933f7b21697ab6396",
+   "kind": "vote"
+  },
+  {
+   "id": "aave_token",
+   "asset": "AAVE token",
+   "chain": "ethereum",
+   "power": {
+    "en": "Upgrade the token contract",
+    "tr": "Token sözleşmesini yükseltme"
+   },
+   "controlled_by": {
+    "en": "AAVE vote (long executor)",
+    "tr": "AAVE oylaması (uzun yürütücü)"
+   },
+   "keys_to_compromise": null,
+   "warning_h": 432.0,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0x17dd33ed0e3dd2a80e37489b8a63063161be6957",
+   "kind": "vote"
+  },
+  {
+   "id": "link",
+   "asset": "LINK token",
+   "chain": "ethereum",
+   "power": {
+    "en": "None: no owner, not upgradeable",
+    "tr": "Yok: sahibi yok, yükseltilemez"
+   },
+   "controlled_by": {
+    "en": "nobody",
+    "tr": "kimse"
+   },
+   "keys_to_compromise": null,
+   "warning_h": null,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+   "kind": "immutable"
+  },
+  {
+   "id": "wsteth",
+   "asset": "Lido wstETH",
+   "chain": "ethereum",
+   "power": {
+    "en": "None: no owner or admin on the wrapper",
+    "tr": "Yok: sarmalayıcıda sahip ya da yönetici yok"
+   },
+   "controlled_by": {
+    "en": "nobody",
+    "tr": "kimse"
+   },
+   "keys_to_compromise": null,
+   "warning_h": null,
+   "pubkeys_on_chain": [
+    0,
+    0
+   ],
+   "verify_address": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+   "kind": "immutable"
+  }
+ ],
+ "same_safe_owns_eth_usd_and_link_usd": true,
+ "link_usd_oracle_owner": {
+  "address": "0x21f73d42eb58ba49ddb685dc29d3bf5c0f0373ca",
+  "kind": "Safe",
+  "threshold": 4,
+  "owners_n": 9,
+  "owner_kinds": {
+   "EOA": 9
+  },
+  "eoa_owners_with_nonce_gt0": 8,
+  "safe_txs": 2254,
+  "nested_safes": [],
+  "keys_to_compromise": 4
+ },
+ "usdc": {
+  "supply_usd": 45238228816.49272,
+  "minters_configured_ever": 38,
+  "minters_active": 32
+ },
+ "aave_governance": {
+  "level1": {
+   "executor": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a",
+   "executor_delay_s": 86400,
+   "cooldown_before_voting_s": 86400,
+   "voting_duration_s": 259200,
+   "min_total_s": 432000
+  },
+  "level2": {
+   "executor": "0x17dd33ed0e3dd2a80e37489b8a63063161be6957",
+   "executor_delay_s": 604800,
+   "cooldown_before_voting_s": 86400,
+   "voting_duration_s": 864000,
+   "min_total_s": 1555200
+  }
+ },
+ "venus_timelocks": {
+  "normal": {
+   "address": "0x939bD8d64c0A9583A7Dcea9933f7b21697ab6396",
+   "delay_s": 172800,
+   "admin": "0x2d56dc077072b53571b8252008c60e945108c75a"
+  },
+  "fast-track": {
+   "address": "0x555ba73dB1b006F3f2C7dB7126d6e4343aDBce02",
+   "delay_s": 21600,
+   "admin": "0x2d56dc077072b53571b8252008c60e945108c75a"
+  },
+  "critical": {
+   "address": "0x213c446ec11e45b15a6E29C1C1b402B8897f606d",
+   "delay_s": 3600,
+   "admin": "0x2d56dc077072b53571b8252008c60e945108c75a"
+  }
+ },
+ "wormhole": {
+  "guardian_set_index": 7,
+  "guardians": 19,
+  "quorum": 13
+ },
+ "overhang": {
+  "LINK": {
+   "block": 26554298,
+   "holders_read_at": "2026-12-04T04:09:51+00:00",
+   "top_n": 100,
+   "dormant_days": 730,
+   "exposed_active_addresses": 34,
+   "exposed_eoa_tokens": 189215837.65822497,
+   "exposed_eoa_usd": 1614764902.7395139,
+   "exposed_share_of_supply": 0.18921583765822497,
+   "dormant_addresses": 1,
+   "dormant_tokens": 2655100.75235003,
+   "dormant_usd": 22658586.940678008,
+   "depth_2_usd": 14375214.327141944,
+   "depth_books": 43,
+   "depth_venues": 23,
+   "depth_period": {
+    "start": "2026-11-27T04:00:00+00:00",
+    "end": "2026-12-04T04:00:00+00:00"
+   },
+   "dormant_vs_depth": 1.5762260252284495,
+   "price_usd": 8.53398385,
+   "aave_supplied_usd": 64293254.89961889,
+   "aave_supplied_vs_depth": 4.472507570076805,
+   "stressed_depth_2_usd": 8316458.66297012,
+   "cascades": 3,
+   "depth_from": "2026-12-02",
+   "depth_to": "2026-12-04",
+   "floored_books": 3
+  },
+  "AAVE": {
+   "block": 26554306,
+   "holders_read_at": "2026-12-04T04:12:21+00:00",
+   "top_n": 100,
+   "dormant_days": 730,
+   "exposed_active_addresses": 62,
+   "exposed_eoa_tokens": 5616272.742898786,
+   "exposed_eoa_usd": 514851132.78876513,
+   "exposed_share_of_supply": 0.35101704643117415,
+   "dormant_addresses": 0,
+   "dormant_tokens": 0.0,
+   "dormant_usd": 0.0,
+   "depth_2_usd": 9430017.911160061,
+   "depth_books": 33,
+   "depth_venues": 23,
+   "depth_period": {
+    "start": "2026-11-27T04:00:00+00:00",
+    "end": "2026-12-04T04:00:00+00:00"
+   },
+   "dormant_vs_depth": 0.0,
+   "price_usd": 91.67131946,
+   "aave_supplied_usd": 72383591.93200149,
+   "aave_supplied_vs_depth": 7.675870036931564,
+   "stressed_depth_2_usd": 5939383.283860844,
+   "cascades": 3,
+   "depth_from": "2026-11-27",
+   "depth_to": "2026-12-04",
+   "floored_books": 3
+  }
+ },
+ "context_sources": {
+  "joint_statement": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "cirg": "https://cirg.org/statements/1/",
+  "babbush_2026": "https://arxiv.org/abs/2603.28846",
+  "q_day_prize_15bit": "https://www.coindesk.com/tech/2026/04/24/researcher-wins-1-bitcoin-bounty-for-largest-quantum-attack-on-underlying-tech",
+  "nist_ir_8547": "https://csrc.nist.gov/pubs/ir/8547/final",
+  "bybit_2025": "https://www.nccgroup.com/research/in-depth-technical-analysis-of-the-bybit-hack/",
+  "ethereum_pq": "https://pq.ethereum.org/",
+  "wormhole_governance": "https://wormhole.com/docs/protocol/infrastructure/guardians/"
+ },
+ "notes": {
+  "wormhole_warning": "no on-chain delay: a governance VAA signed by the guardian quorum executes when submitted (contract upgrade, guardian-set change); the tracer found no timelock in front of the core contract"
+ }
+}
