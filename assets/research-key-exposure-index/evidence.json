@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:21:41+00:00",
+ "generated_at": "2026-12-04T05:27:30+00:00",
  "module": "key-exposure-index/1",
  "edition": 1,
  "blocks": {
@@ -7,8 +7,8 @@
    "ethereum": 26554298,
    "bsc": 137314328
   },
-  "LINK": 26554298,
-  "AAVE": 26554306
+  "LINK": 26554457,
+  "AAVE": 26554447
  },
  "sources": {
   "posture": {
@@ -17,14 +17,14 @@
    "generated_at": "2026-12-04T04:08:17+00:00"
   },
   "LINK": {
-   "file": "evidence-LINK-2026-12-04T0409Z.json",
-   "sha256": "b15c4d68360856e663c31552bd36008531094481587885b36c915209b5507d24",
-   "generated_at": "2026-12-04T04:08:17+00:00"
+   "file": "evidence-LINK-2026-12-04T0441Z.json",
+   "sha256": "7777ac33a2d11979665a81b0a3cd4429c3670ec9c4eccd2968ef61e86fbeb3a8",
+   "generated_at": "2026-12-04T04:40:22+00:00"
   },
   "AAVE": {
-   "file": "evidence-AAVE-2026-12-04T0412Z.json",
-   "sha256": "c38aa43e11e3e02ccd37c33761f9d78cd1d8ef9a2b36dd845d7853b36110eec1",
-   "generated_at": "2026-12-04T04:09:54+00:00"
+   "file": "evidence-AAVE-2026-12-04T0440Z.json",
+   "sha256": "fe83c9c7491daa7ed84963fb3c879948b81d726417374358c15eebdbe1ea7a35",
+   "generated_at": "2026-12-04T04:38:01+00:00"
   }
  },
  "definitions": {
@@ -410,14 +410,14 @@
  },
  "overhang": {
   "LINK": {
-   "block": 26554298,
-   "holders_read_at": "2026-12-04T04:09:51+00:00",
+   "block": 26554457,
+   "holders_read_at": "2026-12-04T04:41:55+00:00",
    "top_n": 100,
    "dormant_days": 730,
    "exposed_active_addresses": 34,
-   "exposed_eoa_tokens": 189215837.65822497,
-   "exposed_eoa_usd": 1614764902.7395139,
-   "exposed_share_of_supply": 0.18921583765822497,
+   "exposed_eoa_tokens": 189217856.3706442,
+   "exposed_eoa_usd": 1614782130.3986974,
+   "exposed_share_of_supply": 0.1892178563706442,
    "dormant_addresses": 1,
    "dormant_tokens": 2655100.75235003,
    "dormant_usd": 22658586.940678008,
@@ -430,8 +430,8 @@
    },
    "dormant_vs_depth": 1.5762260252284495,
    "price_usd": 8.53398385,
-   "aave_supplied_usd": 64293254.89961889,
-   "aave_supplied_vs_depth": 4.472507570076805,
+   "aave_supplied_usd": 64207395.09834378,
+   "aave_supplied_vs_depth": 4.466534803388172,
    "stressed_depth_2_usd": 8316458.66297012,
    "cascades": 3,
    "depth_from": "2026-12-02",
@@ -439,14 +439,14 @@
    "floored_books": 3
   },
   "AAVE": {
-   "block": 26554306,
-   "holders_read_at": "2026-12-04T04:12:21+00:00",
+   "block": 26554447,
+   "holders_read_at": "2026-12-04T04:40:19+00:00",
    "top_n": 100,
    "dormant_days": 730,
    "exposed_active_addresses": 62,
-   "exposed_eoa_tokens": 5616272.742898786,
-   "exposed_eoa_usd": 514851132.78876513,
-   "exposed_share_of_supply": 0.35101704643117415,
+   "exposed_eoa_tokens": 5617477.39926972,
+   "exposed_eoa_usd": 509622349.7400118,
+   "exposed_share_of_supply": 0.3510923374543575,
    "dormant_addresses": 0,
    "dormant_tokens": 0.0,
    "dormant_usd": 0.0,
@@ -458,9 +458,9 @@
     "end": "2026-12-04T04:00:00+00:00"
    },
    "dormant_vs_depth": 0.0,
-   "price_usd": 91.67131946,
-   "aave_supplied_usd": 72383591.93200149,
-   "aave_supplied_vs_depth": 7.675870036931564,
+   "price_usd": 90.72085449,
+   "aave_supplied_usd": 71633105.64098479,
+   "aave_supplied_vs_depth": 7.596285215557203,
    "stressed_depth_2_usd": 5939383.283860844,
    "cascades": 3,
    "depth_from": "2026-11-27",
