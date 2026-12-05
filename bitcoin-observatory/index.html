@@ -124,6 +124,7 @@ main.ob{padding-top:0}
       <video controls playsinline preload="none" poster="thumbnail-watam-bitcoin-observatory-1280x720.jpg" style="width:100%;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#000;display:block" aria-label="WATAM Bitcoin Cryptographic Observatory tour film">
         <source src="watam-bitcoin-observatory.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="watam-bitcoin-observatory.en.vtt" default>
       </video>
+      <p class="small" style="margin-top:10px">Also on YouTube: <a href="https://www.youtube.com/watch?v=X4lLQq0Bp3c" rel="noopener">Bitcoin Cryptographic Observatory, Time Machine (WATAM)</a>. Share it freely.</p>
     </div>
   </section>
 
@@ -164,8 +165,21 @@ main.ob{padding-top:0}
         <div><h3 style="margin:22px 0 0">Latest movements</h3><div class="ob-tbl" id="caiRecent"></div></div>
       </div>
       <p class="ob-note" id="caiDef" style="margin-top:12px"></p>
-      <div class="ob-card" style="border-color:var(--c2)"><h3>Be told the block it happens</h3><p>P2PK Movement Alert (in preparation): when an early-era P2PK output moves, an email, Telegram or webhook message within the same block, with its CAI score and the evidence link. Join the waiting list; the first teams get it free for a month.</p>
+    </div>
+  </section>
+
+  <section class="ob-sec" id="movements" aria-labelledby="mv-h">
+    <div class="wrap">
+      <p class="ob-num">05b · Movement Watch (beta)</p>
+      <h2 id="mv-h">Every new block, checked against the early P2PK set</h2>
+      <p class="ob-lede">Each new Bitcoin block is read once and verified on our side: the block hash must agree between two independent explorers, then the header hash, proof of work, link to the previous block and merkle root are recomputed. Every input is matched by outpoint against the unspent 2009–2013 P2PK outputs, so compressed and uncompressed keys are both seen.</p>
+      <div class="ob-tiles" id="mvTiles" aria-live="polite"></div>
+      <div class="ob-tbl" id="mvTbl" style="margin-top:14px"></div>
+      <p class="ob-note" id="mvNote"></p>
+      <p class="small">Feeds: <a href="https://app.wearetheartmakers.com/api/public/p2pk/movements" rel="noopener">JSON</a> · <a href="https://app.wearetheartmakers.com/api/public/p2pk/movements.atom" rel="noopener">Atom (RSS readers)</a>. Free while in beta.</p>
+      <div class="ob-card" style="border-color:var(--c2)"><h3>Be told the block it happens</h3><p>Paid P2PK Movement Alert (in preparation): the same verified event by email, Telegram or webhook, with your own size and age thresholds and the evidence link. Join the waiting list; the first teams get it free for a month.</p>
         <a class="ob-btn primary" style="display:inline-flex" href="mailto:admin@wearetheartmakers.com?subject=P2PK%20Movement%20Alert%20waiting%20list&amp;body=Organisation%3A%0AChannel%20(email%2FTelegram%2Fwebhook)%3A%0AMinimum%20size%20(BTC)%3A">Join the alert waiting list</a></div>
+</div>
     </div>
   </section>
 
@@ -198,7 +212,7 @@ main.ob{padding-top:0}
   </section>
 </main>
 <script src="obs-crypto.js"></script>
-<script>window.OBS_CHAPTERS=[{"date": "2009-01-03", "title": "Genesis", "short": "Block 0 pays a public key that can never spend.", "lookup": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b", "scroll": "time-machine", "text": "3 January 2009. Block zero pays its fifty-bitcoin reward straight to a public key. That output never entered the set of spendable coins, so the Observatory never counts it as unspent.", "audio": "audio/j-7bf989f28a96.mp3", "secs": 12.6}, {"date": "2009-01-12", "title": "Block 170", "short": "The first transaction between two people.", "lookup": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16", "scroll": "lookup", "text": "12 January 2009. Block 9's reward moves in block 170, the first transaction between two people: 10 bitcoin to a new key and 40 back as change. Both keys are on chain from that moment.", "audio": "audio/j-435c26698da9.mp3", "secs": 14.9}, {"date": "2009-12-31", "title": "The first year", "short": "What 2009 left behind.", "scroll": "time-machine", "text": "End of 2009. 1,505,347 bitcoin sit unspent in 29,794 pay-to-public-key outputs, every one of them with its public key in plain view.", "audio": "audio/j-e941ec6c8f70.mp3", "secs": 13.9}, {"date": "2010-11-15", "title": "BIP30", "short": "Two rewards that can never be spent.", "lookup": "e3bf3d07d4b0375638d5f1db5255fe07ba2c4cb067cd81b84ee974b6585fb468", "scroll": "lookup", "text": "November 2010. Two mining rewards reuse the transaction IDs of earlier ones. The earlier copies can never be spent, so we count each only until the moment it was overwritten.", "audio": "audio/j-779d27556247.mp3", "secs": 11.8}, {"date": "2026-12-04", "title": "An unusual day", "short": "CAI 6.6: extreme.", "scroll": "cai", "text": "4 December 2026. 4,850 bitcoin from pay-to-public-key outputs moved in a single day, the oldest created 17.0 years earlier. Its anomaly score is 6.6, extreme against the year before. Unusual is not an attack, and it says nothing about who moved the coins.", "audio": "audio/j-f87185701d2d.mp3", "secs": 20.4}, {"date": "2026-12-04", "title": "Today", "short": "Search any key yourself.", "scroll": "lookup", "text": "Today. 1,708,107 bitcoin still sit in 37,337 outputs whose public keys have been public since the day they were created. Look up any key, rebuild any date, and check the evidence behind every number.", "audio": "audio/j-1658d301fbcf.mp3", "secs": 16.8}];</script>
+<script>window.OBS_CHAPTERS=[{"date": "2009-01-03", "title": "Genesis", "short": "Block 0 pays a public key that can never spend.", "lookup": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b", "scroll": "time-machine", "text": "3 January 2009. Block zero pays its fifty-bitcoin reward straight to a public key. That output never entered the set of spendable coins, so the Observatory never counts it as unspent.", "audio": "audio/j-7bf989f28a96.mp3", "secs": 12.6}, {"date": "2009-01-12", "title": "Block 170", "short": "The first transaction between two people.", "lookup": "f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16", "scroll": "lookup", "text": "12 January 2009. Block 9's reward moves in block 170, the first transaction between two people: 10 bitcoin to a new key and 40 back as change. Both keys are on chain from that moment.", "audio": "audio/j-435c26698da9.mp3", "secs": 14.9}, {"date": "2009-12-31", "title": "The first year", "short": "What 2009 left behind.", "scroll": "time-machine", "text": "End of 2009. 1,505,347 bitcoin sit unspent in 29,794 pay-to-public-key outputs, every one of them with its public key in plain view.", "audio": "audio/j-e941ec6c8f70.mp3", "secs": 13.9}, {"date": "2010-11-15", "title": "BIP30", "short": "Two rewards that can never be spent.", "lookup": "e3bf3d07d4b0375638d5f1db5255fe07ba2c4cb067cd81b84ee974b6585fb468", "scroll": "lookup", "text": "November 2010. Two mining rewards reuse the transaction IDs of earlier ones. The earlier copies can never be spent, so we count each only until the moment it was overwritten.", "audio": "audio/j-779d27556247.mp3", "secs": 11.8}, {"date": "2026-12-04", "title": "An unusual day", "short": "CAI 6.6: extreme.", "scroll": "cai", "text": "4 December 2026. 4,850 bitcoin from pay-to-public-key outputs moved in a single day, the oldest created 17.0 years earlier. Its anomaly score is 6.6, extreme against the year before. Unusual is not an attack, and it says nothing about who moved the coins.", "audio": "audio/j-f87185701d2d.mp3", "secs": 20.4}, {"date": "2026-12-05", "title": "Today", "short": "Search any key yourself.", "scroll": "lookup", "text": "Today. 1,708,107 bitcoin still sit in 37,337 outputs whose public keys have been public since the day they were created. Look up any key, rebuild any date, and check the evidence behind every number.", "audio": "audio/j-1658d301fbcf.mp3", "secs": 16.8}];</script>
 <script src="obs-xp.js"></script>
 <script>
 (function(){
@@ -213,6 +227,18 @@ main.ob{padding-top:0}
   function pj(x){try{return JSON.parse(x.note||"{}")}catch(_){return {}}}
   function vtxt(r){var o=pj(r);return n(o.linkage_checked||0)+" consecutive block links checked; "+(o.hash_sample||0)+" block hashes re-read from blockchain.info"+((o.skipped||[]).length?" ("+o.skipped.length+" unreadable)":"")+"; "+((o.reset||[]).length?o.reset.length+" blocks reset and rescanned":"no mismatch")+" ("+r.ended+")"}
   function ctxt(r){var o=pj(r);return (o.sample||0)+" outputs re-read from blockchain.info (value, script, spent flag); "+((o.mismatch||[]).length?o.mismatch.length+" mismatches":"no mismatch")+" ("+r.ended+")"}
+  function mvRender(f,live){
+    var ev=f.events||[], tot=ev.reduce(function(a,e){return a+e.sats},0);
+    $("mvTiles").innerHTML='<div class="ob-tile"><b>'+n(f.tip_height)+'</b><small>last block checked'+(f.stale?" (feed paused)":"")+'</small></div>'+
+      '<div class="ob-tile"><b>'+n(f.blocks_checked)+'</b><small>blocks verified since '+n(f.watching_since_height)+'</small></div>'+
+      '<div class="ob-tile"><b>'+btc(tot,2)+' BTC</b><small>moved in '+n(ev.length)+' watched output'+(ev.length===1?"":"s")+'</small></div>'+
+      '<div class="ob-tile"><b>'+btc(f.watched_sats,0)+' BTC</b><small>still watched in '+n(f.watched_outputs)+' outputs</small></div>';
+    $("mvTbl").innerHTML=ev.length?'<table><thead><tr><th>Block</th><th>Time (UTC)</th><th>BTC</th><th>Created</th><th>Dormant</th><th>Key</th><th>Spent by</th></tr></thead><tbody>'+
+      ev.slice(0,25).map(function(e){var conf=f.tip_height-e.height+1;return "<tr><td>"+n(e.height)+" <small>("+conf+" conf.)</small></td><td>"+esc(e.block_time.replace("T"," ").slice(0,16))+"</td><td>"+btc(e.sats,8)+"</td><td>"+esc(e.created_date)+" · block "+n(e.created_height)+"</td><td>"+(e.dormant_days/365.25).toFixed(1)+' y</td><td>'+esc(e.key_fmt)+'</td><td><a href="https://mempool.space/tx/'+esc(e.spent_txid)+'" rel="noopener">'+short(e.spent_txid)+"</a></td></tr>"}).join("")+"</tbody></table>":"<p>No watched output has moved since the watch started.</p>";
+    $("mvNote").textContent=(live?"Live feed, generated "+f.generated_at+". ":"Snapshot from "+f.generated_at+" (the live feed could not be reached). ")+f.coverage+" "+f.disclaimer;
+  }
+  fetch("https://app.wearetheartmakers.com/api/public/p2pk/movements",{credentials:"omit"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(f){mvRender(f,true)})
+    .catch(function(){j("movements.json").then(function(f){mvRender(f,false)}).catch(function(){$("mvNote").textContent="Movement feed unavailable right now."})});
   j("evidence.json").then(function(e){
     EV=e; var u=e.unspent, c=e.coverage;
     var t=$("obTiles").querySelectorAll(".ob-tile b"), cu=OBS.countUp||function(el,v,f){el.textContent=f(v)};
