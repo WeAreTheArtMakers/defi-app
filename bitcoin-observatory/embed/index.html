@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Early Bitcoin P2PK movements: live counter (WATAM)</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#ffffff;--ink:#0f172a;--mut:#5b6474;--line:#dfe3ea;--acc:#0b84a8;--warn:#b45309}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d12;--ink:#eef1f7;--mut:#8b93a6;--line:#232838;--acc:#1f9fc4;--warn:#c4862a}}
+:root[data-theme="dark"]{--bg:#0b0d12;--ink:#eef1f7;--mut:#8b93a6;--line:#232838;--acc:#1f9fc4;--warn:#c4862a}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.w{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:560px}
+.k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--warn);font-weight:700}
+.n{font-size:28px;font-weight:800;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.s{color:var(--mut)}
+.row{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.row div{min-width:120px}.row b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
+.f{margin-top:8px;font-size:12px;color:var(--mut)}.f span{color:var(--acc);font-weight:600}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--acc);margin-right:6px;vertical-align:middle}
+</style>
+</head>
+<body>
+<a class="w" id="w" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/?src=embed" target="_blank" rel="noopener">
+  <div class="k"><span class="live" aria-hidden="true"></span>Early Bitcoin P2PK coins moving</div>
+  <div class="n" id="btc">…</div>
+  <div class="s" id="sub">Loading verified data…</div>
+  <div class="row"><div><b id="last">…</b><span class="s">last movement</span></div><div><b id="age">…</b><span class="s">dormant up to</span></div><div><b id="blk">…</b><span class="s">last block checked</span></div></div>
+  <div class="f">Verified blocks · not an attack, no owner named · <span>WATAM Bitcoin Observatory →</span></div>
+</a>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search); if(q.get("theme")==="dark"||q.get("theme")==="light")document.documentElement.setAttribute("data-theme",q.get("theme"));
+  function $(i){return document.getElementById(i)}
+  function n(x,d){return Number(x).toLocaleString("en-US",{maximumFractionDigits:d||0})}
+  function ago(iso){var s=(Date.now()-Date.parse(iso))/1000;if(s<3600)return Math.max(1,Math.round(s/60))+" min ago";if(s<172800)return Math.round(s/3600)+" h ago";return Math.round(s/86400)+" days ago"}
+  var ev=fetch("/research/p2pk-wave-2026-12/evidence.json").then(function(r){return r.json()});
+  var live=fetch("https://app.wearetheartmakers.com/api/public/p2pk/movements",{credentials:"omit"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null});
+  Promise.all([ev,live]).then(function(a){
+    var e=a[0],f=a[1],seen={},sats=0,cnt=0,last=null,maxd=0,y0="9999",y1="0000";
+    (e.movements||[]).forEach(function(m){seen[m.outpoint]=1;y0=m.created_date<y0?m.created_date:y0;y1=m.created_date>y1?m.created_date:y1;sats+=m.sats;cnt++;maxd=Math.max(maxd,m.dormant_days);if(!last||m.block_time>last.block_time)last=m});
+    if(f)(f.events||[]).forEach(function(m){if(m.block_time>=e.summary.first_time&&!seen[m.outpoint]){seen[m.outpoint]=1;y0=m.created_date<y0?m.created_date:y0;y1=m.created_date>y1?m.created_date:y1;sats+=m.sats;cnt++;maxd=Math.max(maxd,m.dormant_days);if(!last||m.block_time>last.block_time)last=m}});
+    $("btc").textContent=n(sats/1e8)+" BTC";
+    $("sub").textContent="from "+n(cnt)+" pay-to-public-key coins mined in "+(y0.slice(0,4)===y1.slice(0,4)?y0.slice(0,4):y0.slice(0,4)+"–"+y1.slice(0,4))+", since "+e.summary.first_time.slice(0,10)+" (UTC)";
+    $("last").textContent=last?ago(last.block_time):"–";
+    $("age").textContent=(maxd/365.25).toFixed(1)+" years";
+    $("blk").textContent=f?n(f.tip_height):n(e.snapshot_block);
+  }).catch(function(){$("sub").textContent="Data unavailable right now: open the Observatory."});
+})();
+</script>
+<script src="/assets/hit.js" defer></script>
+</body>
+</html>
