@@ -1,6 +1,6 @@
 {
  "title": "The December 2026 P2PK wave",
- "generated_at": "2026-12-05T14:22:31Z",
+ "generated_at": "2026-12-05T14:28:41Z",
  "snapshot_block": 978892,
  "snapshot_block_hash": "00000000000000000001c6d3b10ce18ea49a358a85c5459b333034767855df7d",
  "method": "p2pk-movement-watch/0.1-beta",
@@ -90,8 +90,8 @@
  "destination_watch": {
   "destinations": 185,
   "still_unspent": 185,
-  "unspent_hours_median": 25.7,
-  "unspent_hours_max": 57.9,
+  "unspent_hours_median": 25.8,
+  "unspent_hours_max": 58.0,
   "next_transactions": 0,
   "consolidations": 0,
   "outputs_consolidated": 0,
