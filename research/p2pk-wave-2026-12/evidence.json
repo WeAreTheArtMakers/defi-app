@@ -1,22 +1,22 @@
 {
  "title": "The December 2026 P2PK wave",
- "generated_at": "2026-12-05T12:14:31Z",
- "snapshot_block": 978879,
- "snapshot_block_hash": "00000000000000000001d1bc679910c502158c5d345e8ecc0627b7b22a7ebccb",
+ "generated_at": "2026-12-05T12:52:43Z",
+ "snapshot_block": 978883,
+ "snapshot_block_hash": "0000000000000000000130a9e39216b713a31b8482461831600b155d0d60acce",
  "method": "p2pk-movement-watch/0.1-beta",
  "verification": "Block hash agreed by two Esplora operators; raw block verified locally (header hash, proof of work, prev-hash linkage, merkle root). Inputs matched by outpoint, so compressed and uncompressed keys are both seen.",
  "coverage": "Unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK Ledger (status read 2026-12-04 from two Electrum servers in agreement). P2PK outputs created after 2013 are not watched.",
  "disclaimer": "A movement is not an attack and says nothing about who moved the coins. Patoshi-style or 'Satoshi-era' labels are not proof of ownership.",
  "source_feed": "https://app.wearetheartmakers.com/api/public/p2pk/movements",
  "summary": {
-  "movements": 177,
-  "sats_moved": 885000000000,
-  "spending_transactions": 177,
-  "blocks": 74,
+  "movements": 180,
+  "sats_moved": 900000000000,
+  "spending_transactions": 180,
+  "blocks": 76,
   "first_block": 978573,
-  "last_block": 978878,
+  "last_block": 978882,
   "first_time": "2026-12-03T04:27:35Z",
-  "last_time": "2026-12-05T11:54:03Z",
+  "last_time": "2026-12-05T12:35:09Z",
   "created_first": "2009-12-04",
   "created_last": "2010-06-24",
   "created_height_min": 28704,
@@ -24,12 +24,12 @@
   "dormant_years_min": 16.4,
   "dormant_years_max": 17.0,
   "key_formats": {
-   "uncompressed": 177
+   "uncompressed": 180
   },
   "output_values_sats": {
-   "5000000000": 177
+   "5000000000": 180
   },
-  "transactions_with_dominant_construction": 171,
+  "transactions_with_dominant_construction": 174,
   "dominant_construction": {
    "version": 1,
    "locktime_zero": true,
@@ -40,18 +40,18 @@
    ]
   },
   "constructions": 2,
-  "same_key_dust_inputs_swept": 601,
-  "transactions_sweeping_same_key_dust": 171,
-  "other_inputs": 601,
-  "destination_outputs": 177,
-  "destination_sats": 885000058595,
+  "same_key_dust_inputs_swept": 611,
+  "transactions_sweeping_same_key_dust": 174,
+  "other_inputs": 611,
+  "destination_outputs": 180,
+  "destination_sats": 900000060974,
   "destination_sats_by_key_status": {
-   "hidden": 885000058595
+   "hidden": 900000060974
   },
-  "destination_fresh_addresses": 111,
-  "destination_unique_addresses": 177,
+  "destination_fresh_addresses": 114,
+  "destination_unique_addresses": 180,
   "destination_types": {
-   "v0_p2wsh": 171,
+   "v0_p2wsh": 174,
    "v0_p2wpkh": 6
   },
   "destination_outputs_moved_again": 0,
@@ -63,13 +63,13 @@
   "spent_outputs_2009_2010": 69986,
   "spend_date_unresolved": 1,
   "peak_day": "2026-12-04",
-  "peak_day_sats": 515000000000,
-  "last_day_at_least_as_large_before": "2013-07-03",
+  "peak_day_sats": 1000000000000,
+  "last_day_at_least_as_large_before": "2011-06-16",
   "window_days": 3,
-  "window_sats": 885000000000,
+  "window_sats": 1520000000000,
   "last_window_at_least_as_large_before": "2013-07-01",
   "year": "2026",
-  "year_sats": 1170000000000,
+  "year_sats": 1805000000000,
   "last_year_at_least_as_large": "2017",
   "by_year_sats": {
    "2014": 2757939000000,
@@ -84,8 +84,20 @@
    "2023": 160000000000,
    "2024": 984700000000,
    "2025": 40000000000,
-   "2026": 1170000000000
+   "2026": 1805000000000
   }
+ },
+ "destination_watch": {
+  "destinations": 180,
+  "still_unspent": 180,
+  "unspent_hours_median": 24.2,
+  "unspent_hours_max": 56.4,
+  "next_transactions": 0,
+  "consolidations": 0,
+  "outputs_consolidated": 0,
+  "scripts_revealed": {},
+  "to_high_activity_sats": 0,
+  "method": "Hourly outspends check of every destination output for 30 days. Consolidation = two or more destinations spent in one transaction (common-input heuristic: one signer controls those inputs). Revealed script = the witness script of a spent P2WSH output (m-of-n multisig is typical of custody / cold storage). High-activity address = 1000+ transactions, typical of exchange or service wallets (a heuristic, not a label)."
  },
  "movements_pending_read": 0,
  "movements": [
@@ -101,7 +113,7 @@
    "spent_vin": 2,
    "height": 978573,
    "block_time": "2026-12-03T04:27:35Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000922734f81a16875069a9a5caf49de0572b8d259cf944",
    "spend": {
     "inputs": 5,
@@ -131,8 +143,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:03Z"
-   }
+    "checked_at": "2026-12-05T09:53:03Z",
+    "followed_at": "2026-12-05T12:49:25Z"
+   },
+   "confirmations": 311
   },
   {
    "outpoint": "6b4e78a6bec193e42e8fafe6f5e79eec78acfbba8fec3411991a1c95f5481040:0",
@@ -146,7 +160,7 @@
    "spent_vin": 0,
    "height": 978576,
    "block_time": "2026-12-03T04:50:00Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000015f6b502325ecbac3a796034d9333042827e1bfa21240",
    "spend": {
     "inputs": 3,
@@ -176,8 +190,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:06Z"
-   }
+    "checked_at": "2026-12-05T09:53:06Z",
+    "followed_at": "2026-12-05T12:49:25Z"
+   },
+   "confirmations": 308
   },
   {
    "outpoint": "d3dbd91a8d9a081f3a2f92b097ddf0afbe7919016c0499080bf2c957622c2ea4:0",
@@ -191,7 +207,7 @@
    "spent_vin": 0,
    "height": 978580,
    "block_time": "2026-12-03T05:28:32Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000002b4c0709ebafe33a93eb64e7b436e00581031045a1a8",
    "spend": {
     "inputs": 3,
@@ -221,8 +237,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:10Z"
-   }
+    "checked_at": "2026-12-05T09:53:10Z",
+    "followed_at": "2026-12-05T12:49:24Z"
+   },
+   "confirmations": 304
   },
   {
    "outpoint": "1132e7b0e7816b00d77e6762ec35eea76a5b63e3bfa80bb643ded46192f264ba:0",
@@ -236,7 +254,7 @@
    "spent_vin": 3,
    "height": 978583,
    "block_time": "2026-12-03T05:50:51Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000011619af8b005b79c282b44f72afb02e38f75de0969739",
    "spend": {
     "inputs": 4,
@@ -266,8 +284,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:13Z"
-   }
+    "checked_at": "2026-12-05T09:53:13Z",
+    "followed_at": "2026-12-05T12:49:23Z"
+   },
+   "confirmations": 301
   },
   {
    "outpoint": "569093825152be1b96ee047143771135a63ba43b2ce4bdb6d3d2f0a1f8463855:0",
@@ -281,7 +301,7 @@
    "spent_vin": 0,
    "height": 978584,
    "block_time": "2026-12-03T05:59:02Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000ac3150651236a3c5a8d52a57cb205a92d2901729c54a",
    "spend": {
     "inputs": 3,
@@ -311,8 +331,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:15Z"
-   }
+    "checked_at": "2026-12-05T09:53:15Z",
+    "followed_at": "2026-12-05T12:49:23Z"
+   },
+   "confirmations": 300
   },
   {
    "outpoint": "ba7d7852b79766a1c9158b7bc2ede4b0123c804188d71b21c650051a71a9e820:0",
@@ -326,7 +348,7 @@
    "spent_vin": 1,
    "height": 978586,
    "block_time": "2026-12-03T06:18:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000cb73f1ceede954c0b369b26e1c1d8a04531ed9cff3d5",
    "spend": {
     "inputs": 5,
@@ -356,8 +378,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:19Z"
-   }
+    "checked_at": "2026-12-05T09:53:19Z",
+    "followed_at": "2026-12-05T12:49:22Z"
+   },
+   "confirmations": 298
   },
   {
    "outpoint": "a7cbe4194fe2d6459efb7f02fd017faf2ee4ae72df398594bde0ad34e5a562b3:0",
@@ -371,7 +395,7 @@
    "spent_vin": 0,
    "height": 978592,
    "block_time": "2026-12-03T07:58:34Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001dfbc7c6c12048b0dfb487ac59714e4773333b640cc6d",
    "spend": {
     "inputs": 3,
@@ -401,8 +425,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:21Z"
-   }
+    "checked_at": "2026-12-05T09:53:21Z",
+    "followed_at": "2026-12-05T12:49:22Z"
+   },
+   "confirmations": 292
   },
   {
    "outpoint": "d4602fc07701102e5ae82081ac1b2722859eb37e806699fefe592c4b20a0c115:0",
@@ -416,7 +442,7 @@
    "spent_vin": 0,
    "height": 978592,
    "block_time": "2026-12-03T07:58:34Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001dfbc7c6c12048b0dfb487ac59714e4773333b640cc6d",
    "spend": {
     "inputs": 5,
@@ -446,8 +472,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:24Z"
-   }
+    "checked_at": "2026-12-05T09:53:24Z",
+    "followed_at": "2026-12-05T12:49:21Z"
+   },
+   "confirmations": 292
   },
   {
    "outpoint": "1026f578d45bf4c925883506860cde3dae6c89e926ba92e27475dc57fd895817:0",
@@ -461,7 +489,7 @@
    "spent_vin": 1,
    "height": 978593,
    "block_time": "2026-12-03T07:59:26Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000010ca7b711a4560cc307c83ba47666102eba5f138a1fd2",
    "spend": {
     "inputs": 6,
@@ -491,8 +519,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:35Z"
-   }
+    "checked_at": "2026-12-05T09:53:35Z",
+    "followed_at": "2026-12-05T12:49:20Z"
+   },
+   "confirmations": 291
   },
   {
    "outpoint": "3d3aa733fac567dbd06ffea38a25716d84572c9a3435dbf72f7755d8d0dcde22:0",
@@ -506,7 +536,7 @@
    "spent_vin": 2,
    "height": 978593,
    "block_time": "2026-12-03T07:59:26Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000010ca7b711a4560cc307c83ba47666102eba5f138a1fd2",
    "spend": {
     "inputs": 3,
@@ -536,8 +566,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:32Z"
-   }
+    "checked_at": "2026-12-05T09:53:32Z",
+    "followed_at": "2026-12-05T12:49:19Z"
+   },
+   "confirmations": 291
   },
   {
    "outpoint": "d4c6adf146340c9ee1b63d5b18e240ad187324c7a8549d33f6489f99456c6401:0",
@@ -551,7 +583,7 @@
    "spent_vin": 0,
    "height": 978593,
    "block_time": "2026-12-03T07:59:26Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000010ca7b711a4560cc307c83ba47666102eba5f138a1fd2",
    "spend": {
     "inputs": 3,
@@ -581,8 +613,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:28Z"
-   }
+    "checked_at": "2026-12-05T09:53:28Z",
+    "followed_at": "2026-12-05T12:49:18Z"
+   },
+   "confirmations": 291
   },
   {
    "outpoint": "de9759a84ba887de849709a129505b5baaea3672e78321c110d5123748dc9e07:0",
@@ -596,7 +630,7 @@
    "spent_vin": 3,
    "height": 978593,
    "block_time": "2026-12-03T07:59:26Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000010ca7b711a4560cc307c83ba47666102eba5f138a1fd2",
    "spend": {
     "inputs": 5,
@@ -626,8 +660,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:38Z"
-   }
+    "checked_at": "2026-12-05T09:53:38Z",
+    "followed_at": "2026-12-05T12:49:18Z"
+   },
+   "confirmations": 291
   },
   {
    "outpoint": "5056d4e22459422b3d46bc2f868b6e543fa4a175f7cbef9cf90fdfd60a66975f:0",
@@ -641,7 +677,7 @@
    "spent_vin": 2,
    "height": 978594,
    "block_time": "2026-12-03T08:18:37Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000017b7f349b7c5f02f52a10cacc23222217f9dba00eda9d",
    "spend": {
     "inputs": 4,
@@ -671,8 +707,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:41Z"
-   }
+    "checked_at": "2026-12-05T09:53:41Z",
+    "followed_at": "2026-12-05T12:49:17Z"
+   },
+   "confirmations": 290
   },
   {
    "outpoint": "1c3a769dac84a08f544d422a9372e94868a8f0688b43b51b788cd3b9522aa638:0",
@@ -686,7 +724,7 @@
    "spent_vin": 2,
    "height": 978598,
    "block_time": "2026-12-03T09:03:53Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000007dd03552f07a075508faf15717d051243b5d301a057a",
    "spend": {
     "inputs": 5,
@@ -716,8 +754,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:48Z"
-   }
+    "checked_at": "2026-12-05T09:53:48Z",
+    "followed_at": "2026-12-05T12:49:16Z"
+   },
+   "confirmations": 286
   },
   {
    "outpoint": "4563aa4f05ec95e3fe5e66119c47677463994e9bbfdfd884fb721fa470c79675:0",
@@ -731,7 +771,7 @@
    "spent_vin": 3,
    "height": 978598,
    "block_time": "2026-12-03T09:03:53Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000007dd03552f07a075508faf15717d051243b5d301a057a",
    "spend": {
     "inputs": 5,
@@ -761,8 +801,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:45Z"
-   }
+    "checked_at": "2026-12-05T09:53:45Z",
+    "followed_at": "2026-12-05T12:49:16Z"
+   },
+   "confirmations": 286
   },
   {
    "outpoint": "46b19d8eb1cc7a89249e4a405a23830ed8b88914be48024d21ec7f9cb1f77e56:0",
@@ -776,7 +818,7 @@
    "spent_vin": 0,
    "height": 978598,
    "block_time": "2026-12-03T09:03:53Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000007dd03552f07a075508faf15717d051243b5d301a057a",
    "spend": {
     "inputs": 4,
@@ -806,8 +848,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:51Z"
-   }
+    "checked_at": "2026-12-05T09:53:51Z",
+    "followed_at": "2026-12-05T12:49:15Z"
+   },
+   "confirmations": 286
   },
   {
    "outpoint": "27dcb0fa15e43c5be9231304fe484117341f8011dc1d32cc33f9ada8a0eed754:0",
@@ -821,7 +865,7 @@
    "spent_vin": 1,
    "height": 978640,
    "block_time": "2026-12-03T15:56:00Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001811faf244d7da3bb069982c61a0c76606e91b26ed27f",
    "spend": {
     "inputs": 5,
@@ -851,8 +895,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:53:56Z"
-   }
+    "checked_at": "2026-12-05T09:53:56Z",
+    "followed_at": "2026-12-05T12:49:15Z"
+   },
+   "confirmations": 244
   },
   {
    "outpoint": "96d718d650a330d7557226a608a495aee01aa81ae6beff47e9f9a70970226070:0",
@@ -866,7 +912,7 @@
    "spent_vin": 1,
    "height": 978640,
    "block_time": "2026-12-03T15:56:00Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001811faf244d7da3bb069982c61a0c76606e91b26ed27f",
    "spend": {
     "inputs": 6,
@@ -896,8 +942,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:00Z"
-   }
+    "checked_at": "2026-12-05T09:54:00Z",
+    "followed_at": "2026-12-05T12:49:14Z"
+   },
+   "confirmations": 244
   },
   {
    "outpoint": "3b7641262ff5f6eb42fe984dd35cf40d877cbebbcc0a0c6ca33f8c5d2270cd48:0",
@@ -911,7 +959,7 @@
    "spent_vin": 0,
    "height": 978644,
    "block_time": "2026-12-03T16:34:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000dfffd841582545603bd30b8a9d5d7bf9b85b963cc9dc",
    "spend": {
     "inputs": 4,
@@ -941,8 +989,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:10Z"
-   }
+    "checked_at": "2026-12-05T09:54:10Z",
+    "followed_at": "2026-12-05T12:49:13Z"
+   },
+   "confirmations": 240
   },
   {
    "outpoint": "a3300302cf3ffb134c0df88978481006bcfe807229b8d3f5a15d75e89540fc90:0",
@@ -956,7 +1006,7 @@
    "spent_vin": 2,
    "height": 978644,
    "block_time": "2026-12-03T16:34:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000dfffd841582545603bd30b8a9d5d7bf9b85b963cc9dc",
    "spend": {
     "inputs": 3,
@@ -986,8 +1036,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:13Z"
-   }
+    "checked_at": "2026-12-05T09:54:13Z",
+    "followed_at": "2026-12-05T12:49:13Z"
+   },
+   "confirmations": 240
   },
   {
    "outpoint": "dfc647bf1b4ffbb5d5a39a4ad2bfdc14ebe4991cc1013553737055fda3c19f61:0",
@@ -1001,7 +1053,7 @@
    "spent_vin": 4,
    "height": 978644,
    "block_time": "2026-12-03T16:34:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000dfffd841582545603bd30b8a9d5d7bf9b85b963cc9dc",
    "spend": {
     "inputs": 5,
@@ -1031,8 +1083,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:05Z"
-   }
+    "checked_at": "2026-12-05T09:54:05Z",
+    "followed_at": "2026-12-05T12:49:12Z"
+   },
+   "confirmations": 240
   },
   {
    "outpoint": "028fdea4a4cde01fe5397a221c36079dc7876cbac3ac3a8d63cd03a715fc4e49:0",
@@ -1046,7 +1100,7 @@
    "spent_vin": 1,
    "height": 978646,
    "block_time": "2026-12-03T16:43:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000424dd5245c98d4582b85002d283f8bd8a515fb95acfe",
    "spend": {
     "inputs": 5,
@@ -1076,8 +1130,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:16Z"
-   }
+    "checked_at": "2026-12-05T09:54:16Z",
+    "followed_at": "2026-12-05T12:49:12Z"
+   },
+   "confirmations": 238
   },
   {
    "outpoint": "4291949d7a8d82e218f61215e24f08d96e8eb07a91781ff78f5e33d8afd1f107:0",
@@ -1091,7 +1147,7 @@
    "spent_vin": 5,
    "height": 978646,
    "block_time": "2026-12-03T16:43:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000424dd5245c98d4582b85002d283f8bd8a515fb95acfe",
    "spend": {
     "inputs": 6,
@@ -1121,8 +1177,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:29Z"
-   }
+    "checked_at": "2026-12-05T09:54:29Z",
+    "followed_at": "2026-12-05T12:49:10Z"
+   },
+   "confirmations": 238
   },
   {
    "outpoint": "84be5140196f52c7e5a9ab2c930878dcd95bb15ba0fcfb5c4d45e149dc78fa03:0",
@@ -1136,7 +1194,7 @@
    "spent_vin": 1,
    "height": 978646,
    "block_time": "2026-12-03T16:43:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000424dd5245c98d4582b85002d283f8bd8a515fb95acfe",
    "spend": {
     "inputs": 5,
@@ -1166,8 +1224,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:20Z"
-   }
+    "checked_at": "2026-12-05T09:54:20Z",
+    "followed_at": "2026-12-05T12:49:10Z"
+   },
+   "confirmations": 238
   },
   {
    "outpoint": "b71061762eb25a4567fc6c5bbe5ac0fa9b0405fa440356eaf2e432a447d9c100:0",
@@ -1181,7 +1241,7 @@
    "spent_vin": 0,
    "height": 978646,
    "block_time": "2026-12-03T16:43:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000424dd5245c98d4582b85002d283f8bd8a515fb95acfe",
    "spend": {
     "inputs": 5,
@@ -1211,8 +1271,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:24Z"
-   }
+    "checked_at": "2026-12-05T09:54:24Z",
+    "followed_at": "2026-12-05T12:49:09Z"
+   },
+   "confirmations": 238
   },
   {
    "outpoint": "792595f3ca918fe87cf92b2e32ec0610d11768559707ac525597722daeed2f34:0",
@@ -1226,7 +1288,7 @@
    "spent_vin": 0,
    "height": 978647,
    "block_time": "2026-12-03T16:49:32Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001e96f70d932bdc9b850acc9a6dd666570e1a12a1a9949",
    "spend": {
     "inputs": 4,
@@ -1256,8 +1318,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:31Z"
-   }
+    "checked_at": "2026-12-05T09:54:31Z",
+    "followed_at": "2026-12-05T12:49:08Z"
+   },
+   "confirmations": 237
   },
   {
    "outpoint": "660e473bd747d9dc867843f31920810269f5b2e238810ea292ca1c11d5815837:0",
@@ -1271,7 +1335,7 @@
    "spent_vin": 1,
    "height": 978656,
    "block_time": "2026-12-03T18:28:10Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000028519deb5f36ea2f2824df289698d678cc0879073f7b",
    "spend": {
     "inputs": 3,
@@ -1301,8 +1365,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:34Z"
-   }
+    "checked_at": "2026-12-05T09:54:34Z",
+    "followed_at": "2026-12-05T12:49:07Z"
+   },
+   "confirmations": 228
   },
   {
    "outpoint": "34f2d9c5d283e8b878b78e1357350125a93fcdc5e7fd9508dbebeef57c341932:0",
@@ -1316,7 +1382,7 @@
    "spent_vin": 1,
    "height": 978683,
    "block_time": "2026-12-04T01:13:41Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e34a9fcf45ca8e96846d023039260f0fa52c81df0d36",
    "spend": {
     "inputs": 3,
@@ -1346,8 +1412,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:49Z"
-   }
+    "checked_at": "2026-12-05T09:54:49Z",
+    "followed_at": "2026-12-05T12:49:06Z"
+   },
+   "confirmations": 201
   },
   {
    "outpoint": "6729e05599be26dd2dd9df8adced0d2174577fa5933e0011a0f0534a1b0f1750:0",
@@ -1361,7 +1429,7 @@
    "spent_vin": 3,
    "height": 978683,
    "block_time": "2026-12-04T01:13:41Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e34a9fcf45ca8e96846d023039260f0fa52c81df0d36",
    "spend": {
     "inputs": 4,
@@ -1391,8 +1459,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:44Z"
-   }
+    "checked_at": "2026-12-05T09:54:44Z",
+    "followed_at": "2026-12-05T12:49:06Z"
+   },
+   "confirmations": 201
   },
   {
    "outpoint": "6b463d5a5df98ea57a321d568222dc878198d324b73e2f3ad902517d1a8b7941:0",
@@ -1406,7 +1476,7 @@
    "spent_vin": 2,
    "height": 978683,
    "block_time": "2026-12-04T01:13:41Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e34a9fcf45ca8e96846d023039260f0fa52c81df0d36",
    "spend": {
     "inputs": 5,
@@ -1436,8 +1506,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:37Z"
-   }
+    "checked_at": "2026-12-05T09:54:37Z",
+    "followed_at": "2026-12-05T12:49:05Z"
+   },
+   "confirmations": 201
   },
   {
    "outpoint": "95962c306903246da4cd5363278f1f24b1ac88eca235b6aad3f0af384bea5f59:0",
@@ -1451,7 +1523,7 @@
    "spent_vin": 1,
    "height": 978683,
    "block_time": "2026-12-04T01:13:41Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e34a9fcf45ca8e96846d023039260f0fa52c81df0d36",
    "spend": {
     "inputs": 3,
@@ -1481,8 +1553,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:46Z"
-   }
+    "checked_at": "2026-12-05T09:54:46Z",
+    "followed_at": "2026-12-05T12:49:04Z"
+   },
+   "confirmations": 201
   },
   {
    "outpoint": "f3de63564cdfada248bb3ff66cc0ceb9d78dfd54fd77b9806d6d83f7a1c0f331:0",
@@ -1496,7 +1570,7 @@
    "spent_vin": 3,
    "height": 978683,
    "block_time": "2026-12-04T01:13:41Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e34a9fcf45ca8e96846d023039260f0fa52c81df0d36",
    "spend": {
     "inputs": 5,
@@ -1526,8 +1600,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:51Z"
-   }
+    "checked_at": "2026-12-05T09:54:51Z",
+    "followed_at": "2026-12-05T12:49:04Z"
+   },
+   "confirmations": 201
   },
   {
    "outpoint": "f6d241146cdd3fb31945d1327f89b86fd89ec89a2ebe63fab5e5e8bbe9d4d631:0",
@@ -1541,7 +1617,7 @@
    "spent_vin": 0,
    "height": 978683,
    "block_time": "2026-12-04T01:13:41Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e34a9fcf45ca8e96846d023039260f0fa52c81df0d36",
    "spend": {
     "inputs": 4,
@@ -1571,8 +1647,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:40Z"
-   }
+    "checked_at": "2026-12-05T09:54:40Z",
+    "followed_at": "2026-12-05T12:49:03Z"
+   },
+   "confirmations": 201
   },
   {
    "outpoint": "4db0dbcc48f645d421f8fa5245799bfdec811fa4486cb352e10a481f5e920650:0",
@@ -1586,7 +1664,7 @@
    "spent_vin": 2,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 4,
@@ -1616,8 +1694,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:55Z"
-   }
+    "checked_at": "2026-12-05T09:54:55Z",
+    "followed_at": "2026-12-05T12:49:02Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "644fd2c449962352f2df9357e0a46e526a8c9d9937783f9afe8a72347a2f652e:0",
@@ -1631,7 +1711,7 @@
    "spent_vin": 2,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 5,
@@ -1661,8 +1741,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:20Z"
-   }
+    "checked_at": "2026-12-05T09:55:20Z",
+    "followed_at": "2026-12-05T12:49:02Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "6770da9c006116e2a5740620dd60f91c3139bfaec88f5f4b001c46f597848c5b:0",
@@ -1676,7 +1758,7 @@
    "spent_vin": 0,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 6,
@@ -1706,8 +1788,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:23Z"
-   }
+    "checked_at": "2026-12-05T09:55:23Z",
+    "followed_at": "2026-12-05T12:49:01Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "746771ac0a7829635af3dfa06e9cd9f2a0ed296bd3774ceac5865f080cfb3024:0",
@@ -1721,7 +1805,7 @@
    "spent_vin": 1,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 4,
@@ -1751,8 +1835,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:09Z"
-   }
+    "checked_at": "2026-12-05T09:55:09Z",
+    "followed_at": "2026-12-05T12:49:01Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "7519b5a1489fb2491768adf972f2ecbd06bf0decf811842f5409f06a98acf99a:0",
@@ -1766,7 +1852,7 @@
    "spent_vin": 4,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 5,
@@ -1796,8 +1882,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:54:59Z"
-   }
+    "checked_at": "2026-12-05T09:54:59Z",
+    "followed_at": "2026-12-05T12:49:00Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "acc3a6701b581312858077fe95b34f46aef7e3277c16419907a54a4809b93e1f:0",
@@ -1811,7 +1899,7 @@
    "spent_vin": 4,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 6,
@@ -1841,8 +1929,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:02Z"
-   }
+    "checked_at": "2026-12-05T09:55:02Z",
+    "followed_at": "2026-12-05T12:48:59Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "f7d7403f06d79b0b86352880d7b3c8822f4b1053bddbac95c272e0e0377197f8:0",
@@ -1856,7 +1946,7 @@
    "spent_vin": 1,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 5,
@@ -1886,8 +1976,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:17Z"
-   }
+    "checked_at": "2026-12-05T09:55:17Z",
+    "followed_at": "2026-12-05T12:48:58Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "fb50d550ff77223e26d2bdcb06952908cd6c6d4a6f361de47706bad38846b225:0",
@@ -1901,7 +1993,7 @@
    "spent_vin": 3,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 6,
@@ -1931,8 +2023,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:13Z"
-   }
+    "checked_at": "2026-12-05T09:55:13Z",
+    "followed_at": "2026-12-05T12:48:57Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "fd23387a9818de76a242576a25bc2497d1600b0febbabb1b565e9173f948b1b3:0",
@@ -1946,7 +2040,7 @@
    "spent_vin": 1,
    "height": 978684,
    "block_time": "2026-12-04T01:14:04Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000daa480f3a71c85a8a9435232791aeea09e487f60d0f9",
    "spend": {
     "inputs": 5,
@@ -1976,8 +2070,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:05Z"
-   }
+    "checked_at": "2026-12-05T09:55:05Z",
+    "followed_at": "2026-12-05T12:48:57Z"
+   },
+   "confirmations": 200
   },
   {
    "outpoint": "15bfe3a044c5dbb7456c3354f5cd870e7a332981f767362666eaf4cef8c92b7f:0",
@@ -1991,7 +2087,7 @@
    "spent_vin": 2,
    "height": 978685,
    "block_time": "2026-12-04T01:19:10Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e6d630c6a4435538d112b5ac74fd8323a3648a85e3f2",
    "spend": {
     "inputs": 4,
@@ -2021,8 +2117,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:26Z"
-   }
+    "checked_at": "2026-12-05T09:55:26Z",
+    "followed_at": "2026-12-05T12:48:56Z"
+   },
+   "confirmations": 199
   },
   {
    "outpoint": "7fe0f3fbd762ce8fd3c5904cea31655c7d47e5ffc8360592b255ca504350f4b1:0",
@@ -2036,7 +2134,7 @@
    "spent_vin": 1,
    "height": 978685,
    "block_time": "2026-12-04T01:19:10Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e6d630c6a4435538d112b5ac74fd8323a3648a85e3f2",
    "spend": {
     "inputs": 4,
@@ -2066,8 +2164,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:29Z"
-   }
+    "checked_at": "2026-12-05T09:55:29Z",
+    "followed_at": "2026-12-05T12:48:55Z"
+   },
+   "confirmations": 199
   },
   {
    "outpoint": "eddec85ec9ff384fead9a93f485b0e5d107a904b436f11bb9b292413cd52a92a:0",
@@ -2081,7 +2181,7 @@
    "spent_vin": 2,
    "height": 978685,
    "block_time": "2026-12-04T01:19:10Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e6d630c6a4435538d112b5ac74fd8323a3648a85e3f2",
    "spend": {
     "inputs": 4,
@@ -2111,8 +2211,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:32Z"
-   }
+    "checked_at": "2026-12-05T09:55:32Z",
+    "followed_at": "2026-12-05T12:48:55Z"
+   },
+   "confirmations": 199
   },
   {
    "outpoint": "7a8a5c8acc3ed51923dc0041779674f0285e7214219ac73d52d62b6292bbb64e:0",
@@ -2126,7 +2228,7 @@
    "spent_vin": 1,
    "height": 978686,
    "block_time": "2026-12-04T01:25:14Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000035813c1ded40dc65bfce2fbe75a1487fd951f96781c",
    "spend": {
     "inputs": 4,
@@ -2156,8 +2258,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:35Z"
-   }
+    "checked_at": "2026-12-05T09:55:35Z",
+    "followed_at": "2026-12-05T12:48:54Z"
+   },
+   "confirmations": 198
   },
   {
    "outpoint": "762a0034d65249f907e0d35425fcb4fc4a7e58a750c91a44c283a462e55ae76a:0",
@@ -2171,7 +2275,7 @@
    "spent_vin": 1,
    "height": 978688,
    "block_time": "2026-12-04T01:39:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d561314bb89527838b293e2742bb62009b2481d6ae9a",
    "spend": {
     "inputs": 7,
@@ -2201,8 +2305,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:43Z"
-   }
+    "checked_at": "2026-12-05T09:55:43Z",
+    "followed_at": "2026-12-05T12:48:53Z"
+   },
+   "confirmations": 196
   },
   {
    "outpoint": "776ef3dfab29feff9c81efc2838f1106c76a6d70891b0166eb771d765aa48505:0",
@@ -2216,7 +2322,7 @@
    "spent_vin": 0,
    "height": 978688,
    "block_time": "2026-12-04T01:39:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d561314bb89527838b293e2742bb62009b2481d6ae9a",
    "spend": {
     "inputs": 3,
@@ -2246,8 +2352,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:41Z"
-   }
+    "checked_at": "2026-12-05T09:55:41Z",
+    "followed_at": "2026-12-05T12:48:52Z"
+   },
+   "confirmations": 196
   },
   {
    "outpoint": "8183bfc2d98086a7d4f1c659fb77bbcc35e967d16eaa6b6a9e362b8b52fc7037:0",
@@ -2261,7 +2369,7 @@
    "spent_vin": 3,
    "height": 978688,
    "block_time": "2026-12-04T01:39:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d561314bb89527838b293e2742bb62009b2481d6ae9a",
    "spend": {
     "inputs": 5,
@@ -2291,8 +2399,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:48Z"
-   }
+    "checked_at": "2026-12-05T09:55:48Z",
+    "followed_at": "2026-12-05T12:48:51Z"
+   },
+   "confirmations": 196
   },
   {
    "outpoint": "eba4b851e8885eee0b57e16123f93b641efe725d25acce14b0955ad3b26109a7:0",
@@ -2306,7 +2416,7 @@
    "spent_vin": 3,
    "height": 978688,
    "block_time": "2026-12-04T01:39:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d561314bb89527838b293e2742bb62009b2481d6ae9a",
    "spend": {
     "inputs": 4,
@@ -2336,8 +2446,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:46Z"
-   }
+    "checked_at": "2026-12-05T09:55:46Z",
+    "followed_at": "2026-12-05T12:48:51Z"
+   },
+   "confirmations": 196
   },
   {
    "outpoint": "fdef0fe68d41e6a395eef777d323c28507baa3882f2b1173d73740853166b053:0",
@@ -2351,7 +2463,7 @@
    "spent_vin": 0,
    "height": 978688,
    "block_time": "2026-12-04T01:39:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d561314bb89527838b293e2742bb62009b2481d6ae9a",
    "spend": {
     "inputs": 4,
@@ -2381,8 +2493,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:37Z"
-   }
+    "checked_at": "2026-12-05T09:55:37Z",
+    "followed_at": "2026-12-05T12:48:50Z"
+   },
+   "confirmations": 196
   },
   {
    "outpoint": "9d0413cba650847f3a54447e9cb00802c1edbfddd539d719161c33f0156e7a4b:0",
@@ -2396,7 +2510,7 @@
    "spent_vin": 1,
    "height": 978689,
    "block_time": "2026-12-04T01:49:24Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000045fc00f7c227ba649e5ada4815d11c3c35b9905f80f5",
    "spend": {
     "inputs": 3,
@@ -2426,8 +2540,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:51Z"
-   }
+    "checked_at": "2026-12-05T09:55:51Z",
+    "followed_at": "2026-12-05T12:48:50Z"
+   },
+   "confirmations": 195
   },
   {
    "outpoint": "445faa5b0f9b7ace9a0f12919557aee1a1e047a9b49a6b59140b7b8930b3b3a9:0",
@@ -2441,7 +2557,7 @@
    "spent_vin": 0,
    "height": 978690,
    "block_time": "2026-12-04T01:55:27Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001963ae89ab3cf0c80bc43080d475e73e77d5a86b2ab62",
    "spend": {
     "inputs": 1,
@@ -2471,8 +2587,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:53Z"
-   }
+    "checked_at": "2026-12-05T09:55:53Z",
+    "followed_at": "2026-12-05T12:48:49Z"
+   },
+   "confirmations": 194
   },
   {
    "outpoint": "9f2a9a0eb2d6957746d45ea81278c90c83b570d75de06f906854011dafb75507:0",
@@ -2486,7 +2604,7 @@
    "spent_vin": 0,
    "height": 978690,
    "block_time": "2026-12-04T01:55:27Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001963ae89ab3cf0c80bc43080d475e73e77d5a86b2ab62",
    "spend": {
     "inputs": 1,
@@ -2516,8 +2634,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:00Z"
-   }
+    "checked_at": "2026-12-05T09:56:00Z",
+    "followed_at": "2026-12-05T12:48:48Z"
+   },
+   "confirmations": 194
   },
   {
    "outpoint": "d36acb5dda16b6ec53f8bea0c16ce8016f92c7682e3908b9036b69af0e02cdfc:0",
@@ -2531,7 +2651,7 @@
    "spent_vin": 0,
    "height": 978690,
    "block_time": "2026-12-04T01:55:27Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001963ae89ab3cf0c80bc43080d475e73e77d5a86b2ab62",
    "spend": {
     "inputs": 1,
@@ -2561,8 +2681,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:58Z"
-   }
+    "checked_at": "2026-12-05T09:55:58Z",
+    "followed_at": "2026-12-05T12:48:47Z"
+   },
+   "confirmations": 194
   },
   {
    "outpoint": "ec63192cd89e2ac43ee623363e81181556e963d9d96b6bfba98bc42d8bab8f92:0",
@@ -2576,7 +2698,7 @@
    "spent_vin": 2,
    "height": 978690,
    "block_time": "2026-12-04T01:55:27Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001963ae89ab3cf0c80bc43080d475e73e77d5a86b2ab62",
    "spend": {
     "inputs": 6,
@@ -2606,8 +2728,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:55:56Z"
-   }
+    "checked_at": "2026-12-05T09:55:56Z",
+    "followed_at": "2026-12-05T12:48:47Z"
+   },
+   "confirmations": 194
   },
   {
    "outpoint": "ff968943037c2ea64232de014470386d5a7b8aa41c6b6f8c2afcddf3675bde6b:0",
@@ -2621,7 +2745,7 @@
    "spent_vin": 2,
    "height": 978694,
    "block_time": "2026-12-04T02:26:31Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000cd1e79c4a23d75699db10a17880d1d8cb0ff2bd88b56",
    "spend": {
     "inputs": 4,
@@ -2651,8 +2775,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:03Z"
-   }
+    "checked_at": "2026-12-05T09:56:03Z",
+    "followed_at": "2026-12-05T12:48:46Z"
+   },
+   "confirmations": 190
   },
   {
    "outpoint": "56da5e9165d84fa547a00df5e5e4bebea39d2f6cc6a6b7c5942030ed6c4f1e72:0",
@@ -2666,7 +2792,7 @@
    "spent_vin": 4,
    "height": 978695,
    "block_time": "2026-12-04T02:31:55Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000894476a5a63deef4991345e02bf8be90ff692d3b28b1",
    "spend": {
     "inputs": 6,
@@ -2696,8 +2822,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:07Z"
-   }
+    "checked_at": "2026-12-05T09:56:07Z",
+    "followed_at": "2026-12-05T12:48:46Z"
+   },
+   "confirmations": 189
   },
   {
    "outpoint": "9b5c340675f7191eadf1b2683e2ac0aa9f0bf355d020b602922500a341444c89:0",
@@ -2711,7 +2839,7 @@
    "spent_vin": 0,
    "height": 978701,
    "block_time": "2026-12-04T03:32:06Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000c873134af814936f23f209e340b98826731cb45e0914",
    "spend": {
     "inputs": 1,
@@ -2741,8 +2869,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:12Z"
-   }
+    "checked_at": "2026-12-05T09:56:12Z",
+    "followed_at": "2026-12-05T12:48:45Z"
+   },
+   "confirmations": 183
   },
   {
    "outpoint": "0827684ce1a49b0c3e17431a240bd1b664ba75b9483c872033c3a1759484c87b:0",
@@ -2756,7 +2886,7 @@
    "spent_vin": 2,
    "height": 978704,
    "block_time": "2026-12-04T04:03:54Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001cf6d6fa12732b09379e3ffd63a19e835e9253efbefb1",
    "spend": {
     "inputs": 4,
@@ -2786,8 +2916,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:16Z"
-   }
+    "checked_at": "2026-12-05T09:56:16Z",
+    "followed_at": "2026-12-05T12:48:44Z"
+   },
+   "confirmations": 180
   },
   {
    "outpoint": "7df0ccc4b3687f83b8948a6b1826fed40b878deac5b28eb8fbd326d4cb04245d:0",
@@ -2801,7 +2933,7 @@
    "spent_vin": 4,
    "height": 978704,
    "block_time": "2026-12-04T04:03:54Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001cf6d6fa12732b09379e3ffd63a19e835e9253efbefb1",
    "spend": {
     "inputs": 7,
@@ -2831,8 +2963,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:23Z"
-   }
+    "checked_at": "2026-12-05T09:56:23Z",
+    "followed_at": "2026-12-05T12:48:44Z"
+   },
+   "confirmations": 180
   },
   {
    "outpoint": "a1ae602b2464130e7b50bffc7c32e99e352ee5e055b40282c2ceb16adad95051:0",
@@ -2846,7 +2980,7 @@
    "spent_vin": 4,
    "height": 978704,
    "block_time": "2026-12-04T04:03:54Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001cf6d6fa12732b09379e3ffd63a19e835e9253efbefb1",
    "spend": {
     "inputs": 5,
@@ -2876,8 +3010,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:20Z"
-   }
+    "checked_at": "2026-12-05T09:56:20Z",
+    "followed_at": "2026-12-05T12:48:43Z"
+   },
+   "confirmations": 180
   },
   {
    "outpoint": "bc0b672be19d5975a58b8135d94b7e2957d0734c7a54581ea23c440058d59962:0",
@@ -2891,7 +3027,7 @@
    "spent_vin": 2,
    "height": 978704,
    "block_time": "2026-12-04T04:03:54Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001cf6d6fa12732b09379e3ffd63a19e835e9253efbefb1",
    "spend": {
     "inputs": 4,
@@ -2921,8 +3057,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:18Z"
-   }
+    "checked_at": "2026-12-05T09:56:18Z",
+    "followed_at": "2026-12-05T12:48:42Z"
+   },
+   "confirmations": 180
   },
   {
    "outpoint": "b05e19439ce1efa7d5bc38c47af0226f476978496f1ee13ca3c07d59097c29b2:0",
@@ -2936,7 +3074,7 @@
    "spent_vin": 1,
    "height": 978705,
    "block_time": "2026-12-04T04:14:53Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000988da2b8d19d47f800847bdc8adfb5faa726dc15c663",
    "spend": {
     "inputs": 4,
@@ -2966,8 +3104,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:27Z"
-   }
+    "checked_at": "2026-12-05T09:56:27Z",
+    "followed_at": "2026-12-05T12:48:41Z"
+   },
+   "confirmations": 179
   },
   {
    "outpoint": "ae26f535371eda809a77c958f6f7d3da8697d592de670db7c160cc174e1ffc8a:0",
@@ -2981,7 +3121,7 @@
    "spent_vin": 1,
    "height": 978708,
    "block_time": "2026-12-04T04:40:31Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001a0ca1b077c89a41c4de87b54e944204e4c56e4545fe1",
    "spend": {
     "inputs": 5,
@@ -3011,8 +3151,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:30Z"
-   }
+    "checked_at": "2026-12-05T09:56:30Z",
+    "followed_at": "2026-12-05T12:48:41Z"
+   },
+   "confirmations": 176
   },
   {
    "outpoint": "18eee92ecf98d802820f6b2ec9fc82137559042fee025f5097120a0a73d6e668:0",
@@ -3026,7 +3168,7 @@
    "spent_vin": 1,
    "height": 978710,
    "block_time": "2026-12-04T05:18:47Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000019aed9bdedc395df779ed55eda6e06ac780a9223e2fa7",
    "spend": {
     "inputs": 3,
@@ -3056,8 +3198,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:37Z"
-   }
+    "checked_at": "2026-12-05T09:56:37Z",
+    "followed_at": "2026-12-05T12:48:40Z"
+   },
+   "confirmations": 174
   },
   {
    "outpoint": "6c3d388d9d6767363978f3918ee00a786aefeb717dd02e00cbb4a65f95e4fe70:0",
@@ -3071,7 +3215,7 @@
    "spent_vin": 0,
    "height": 978710,
    "block_time": "2026-12-04T05:18:47Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000019aed9bdedc395df779ed55eda6e06ac780a9223e2fa7",
    "spend": {
     "inputs": 4,
@@ -3101,8 +3245,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:35Z"
-   }
+    "checked_at": "2026-12-05T09:56:35Z",
+    "followed_at": "2026-12-05T12:48:40Z"
+   },
+   "confirmations": 174
   },
   {
    "outpoint": "a21783b5dcf0819bfee26de383085ac6ba2b756ab6cde2ebbf92a0a5fe07a0a6:0",
@@ -3116,7 +3262,7 @@
    "spent_vin": 0,
    "height": 978710,
    "block_time": "2026-12-04T05:18:47Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000019aed9bdedc395df779ed55eda6e06ac780a9223e2fa7",
    "spend": {
     "inputs": 4,
@@ -3146,8 +3292,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:32Z"
-   }
+    "checked_at": "2026-12-05T09:56:32Z",
+    "followed_at": "2026-12-05T12:48:39Z"
+   },
+   "confirmations": 174
   },
   {
    "outpoint": "d1fbcba5b0c16c7d726958ef0bda17c61030a3b97d823222240efa5cb383695e:0",
@@ -3161,7 +3309,7 @@
    "spent_vin": 0,
    "height": 978712,
    "block_time": "2026-12-04T05:49:17Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000167f7a77adb3802808e36ba6a81f6b9b941023a0a5359",
    "spend": {
     "inputs": 3,
@@ -3191,8 +3339,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:42Z"
-   }
+    "checked_at": "2026-12-05T09:56:42Z",
+    "followed_at": "2026-12-05T12:48:39Z"
+   },
+   "confirmations": 172
   },
   {
    "outpoint": "2fb44743263335951d65e203c04b6a3281eeaec96fd0962db4d5244e5faa6954:0",
@@ -3206,7 +3356,7 @@
    "spent_vin": 0,
    "height": 978713,
    "block_time": "2026-12-04T05:52:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001f059054eb2f7e864d19ad2699086c866b5e1f8b16de7",
    "spend": {
     "inputs": 3,
@@ -3236,8 +3386,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:45Z"
-   }
+    "checked_at": "2026-12-05T09:56:45Z",
+    "followed_at": "2026-12-05T12:48:38Z"
+   },
+   "confirmations": 171
   },
   {
    "outpoint": "cb3b40224ccef7dfafe842af809bfe403b18534e561564a39ec33d14bf43fb30:0",
@@ -3251,7 +3403,7 @@
    "spent_vin": 1,
    "height": 978714,
    "block_time": "2026-12-04T06:01:06Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000029ede8e6809a6e0c07660466081ad86975f6203ac687",
    "spend": {
     "inputs": 3,
@@ -3281,8 +3433,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:48Z"
-   }
+    "checked_at": "2026-12-05T09:56:48Z",
+    "followed_at": "2026-12-05T12:48:38Z"
+   },
+   "confirmations": 170
   },
   {
    "outpoint": "eed1ff9fb4c6b965ccf59e80f165b12682daf3e178ccaa0c87f4cc7a115ef82d:0",
@@ -3296,7 +3450,7 @@
    "spent_vin": 2,
    "height": 978718,
    "block_time": "2026-12-04T06:34:59Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000015ff4fd3a023d5587edb424dba5fbcf595c697addf2b3",
    "spend": {
     "inputs": 3,
@@ -3326,8 +3480,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:51Z"
-   }
+    "checked_at": "2026-12-05T09:56:51Z",
+    "followed_at": "2026-12-05T12:48:37Z"
+   },
+   "confirmations": 166
   },
   {
    "outpoint": "4c9672baaa1ccacae272c297fe485a5137efdde6597793232ca011d4080a206f:0",
@@ -3341,7 +3497,7 @@
    "spent_vin": 1,
    "height": 978721,
    "block_time": "2026-12-04T06:49:29Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000024cb8181452c4053d73b4ea23901faa6b3ceb340a2d",
    "spend": {
     "inputs": 5,
@@ -3371,8 +3527,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:54Z"
-   }
+    "checked_at": "2026-12-05T09:56:54Z",
+    "followed_at": "2026-12-05T12:48:36Z"
+   },
+   "confirmations": 163
   },
   {
    "outpoint": "088850bcde26accbf7cfd08992ed5a69c93b91cc388475bdb25512693af1fb59:0",
@@ -3386,7 +3544,7 @@
    "spent_vin": 0,
    "height": 978724,
    "block_time": "2026-12-04T07:18:49Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000092681262a5510304074a5e59164b5006224200d2bc91",
    "spend": {
     "inputs": 5,
@@ -3416,8 +3574,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:56:58Z"
-   }
+    "checked_at": "2026-12-05T09:56:58Z",
+    "followed_at": "2026-12-05T12:48:36Z"
+   },
+   "confirmations": 160
   },
   {
    "outpoint": "c36529904025a2f97641e2156611e057e3d674a83e9636d0f031d4c70cae0dc0:0",
@@ -3431,7 +3591,7 @@
    "spent_vin": 1,
    "height": 978726,
    "block_time": "2026-12-04T07:24:17Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000edd0f3c49771acdac96ff6833bfbe34a84b43cb4dfb1",
    "spend": {
     "inputs": 5,
@@ -3461,8 +3621,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:01Z"
-   }
+    "checked_at": "2026-12-05T09:57:01Z",
+    "followed_at": "2026-12-05T12:48:35Z"
+   },
+   "confirmations": 158
   },
   {
    "outpoint": "bf144cb3da875a8d44a4edd9b37cf3dbba953832e2c39f65e3205e36e3c3327d:0",
@@ -3476,7 +3638,7 @@
    "spent_vin": 3,
    "height": 978730,
    "block_time": "2026-12-04T07:49:05Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000028d20e118bd2f950e06b8001342b2d9bda889aca019a",
    "spend": {
     "inputs": 6,
@@ -3506,8 +3668,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:04Z"
-   }
+    "checked_at": "2026-12-05T09:57:04Z",
+    "followed_at": "2026-12-05T12:48:35Z"
+   },
+   "confirmations": 154
   },
   {
    "outpoint": "36e748f572689dcbc3c638fccb56f63ca0a717677ec65fef909332c70ef5e10a:0",
@@ -3521,7 +3685,7 @@
    "spent_vin": 1,
    "height": 978731,
    "block_time": "2026-12-04T08:03:29Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000083358dba187ee230a2803ae8c279d0e9fc426eeefa50",
    "spend": {
     "inputs": 3,
@@ -3551,8 +3715,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:09Z"
-   }
+    "checked_at": "2026-12-05T09:57:09Z",
+    "followed_at": "2026-12-05T12:48:34Z"
+   },
+   "confirmations": 153
   },
   {
    "outpoint": "f126b5146ed472c565debde0d3d91079408d20f6cb9bc613e4b44839d07f5e3c:0",
@@ -3566,7 +3732,7 @@
    "spent_vin": 2,
    "height": 978731,
    "block_time": "2026-12-04T08:03:29Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000083358dba187ee230a2803ae8c279d0e9fc426eeefa50",
    "spend": {
     "inputs": 3,
@@ -3596,8 +3762,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:07Z"
-   }
+    "checked_at": "2026-12-05T09:57:07Z",
+    "followed_at": "2026-12-05T12:48:33Z"
+   },
+   "confirmations": 153
   },
   {
    "outpoint": "334ecbc3bd781bada1543c0c02587d3d4fae5379d58ed7526c4dfd6803fd1689:0",
@@ -3611,7 +3779,7 @@
    "spent_vin": 0,
    "height": 978738,
    "block_time": "2026-12-04T10:06:34Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e8833ea7db0d5a6ebbc0f7b133096904e16f6f9ca326",
    "spend": {
     "inputs": 7,
@@ -3641,8 +3809,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:20Z"
-   }
+    "checked_at": "2026-12-05T09:57:20Z",
+    "followed_at": "2026-12-05T12:48:33Z"
+   },
+   "confirmations": 146
   },
   {
    "outpoint": "609b717cb13de90c477805b6c7fc2767054f9a171ebb59000515175706675b1f:0",
@@ -3656,7 +3826,7 @@
    "spent_vin": 5,
    "height": 978738,
    "block_time": "2026-12-04T10:06:34Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e8833ea7db0d5a6ebbc0f7b133096904e16f6f9ca326",
    "spend": {
     "inputs": 7,
@@ -3686,8 +3856,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:13Z"
-   }
+    "checked_at": "2026-12-05T09:57:13Z",
+    "followed_at": "2026-12-05T12:48:32Z"
+   },
+   "confirmations": 146
   },
   {
    "outpoint": "b628a07666ef963abeab07d3a6f8f6fe689ce5a06a68de5d9a58a2cb6bc3570d:0",
@@ -3701,7 +3873,7 @@
    "spent_vin": 4,
    "height": 978738,
    "block_time": "2026-12-04T10:06:34Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000e8833ea7db0d5a6ebbc0f7b133096904e16f6f9ca326",
    "spend": {
     "inputs": 5,
@@ -3731,8 +3903,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:17Z"
-   }
+    "checked_at": "2026-12-05T09:57:17Z",
+    "followed_at": "2026-12-05T12:48:32Z"
+   },
+   "confirmations": 146
   },
   {
    "outpoint": "28f21ec9f750825760b3bfcf032f629899bb9575ea84ce79d158fcf7f1486d97:0",
@@ -3746,7 +3920,7 @@
    "spent_vin": 0,
    "height": 978743,
    "block_time": "2026-12-04T11:21:02Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000135f2c495075c8aee29e9935348810502d1a48ad11aa3",
    "spend": {
     "inputs": 3,
@@ -3776,8 +3950,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:23Z"
-   }
+    "checked_at": "2026-12-05T09:57:23Z",
+    "followed_at": "2026-12-05T12:48:31Z"
+   },
+   "confirmations": 141
   },
   {
    "outpoint": "e14f448a426d68a5fc0c5317133c06ad764192a703de4a4798d4e95a5fc90e6b:0",
@@ -3791,7 +3967,7 @@
    "spent_vin": 3,
    "height": 978747,
    "block_time": "2026-12-04T12:29:52Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001432e7e8d3d364b5db62cdfbcea06c27d1138bd750aca",
    "spend": {
     "inputs": 4,
@@ -3821,8 +3997,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:25Z"
-   }
+    "checked_at": "2026-12-05T09:57:25Z",
+    "followed_at": "2026-12-05T12:48:30Z"
+   },
+   "confirmations": 137
   },
   {
    "outpoint": "03b0cc0d4c049748c27d74bd1756a0d33fb5ec4c282b059eccee4a816e7d7dac:0",
@@ -3836,7 +4014,7 @@
    "spent_vin": 3,
    "height": 978748,
    "block_time": "2026-12-04T12:36:58Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000066b5165a7ac94ad00ad56186e2388223995d46d57f97",
    "spend": {
     "inputs": 5,
@@ -3866,8 +4044,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:29Z"
-   }
+    "checked_at": "2026-12-05T09:57:29Z",
+    "followed_at": "2026-12-05T12:48:30Z"
+   },
+   "confirmations": 136
   },
   {
    "outpoint": "084a0af1a1b5691882f8a14815b06327ef73ac43b910e323647fd788a8c69c80:0",
@@ -3881,7 +4061,7 @@
    "spent_vin": 5,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 6,
@@ -3911,8 +4091,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:29Z"
-   }
+    "checked_at": "2026-12-05T09:57:29Z",
+    "followed_at": "2026-12-05T12:48:29Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "2d91fb7b8339ead314bdabb591eb9a78399af4e53cb730847d405c925002d00d:0",
@@ -3926,7 +4108,7 @@
    "spent_vin": 2,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 5,
@@ -3956,8 +4138,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:48Z"
-   }
+    "checked_at": "2026-12-05T09:57:48Z",
+    "followed_at": "2026-12-05T12:48:28Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "6f8313f0939731ce1beab7e2362a81e2a95457ae6678c1e1b3b590c5830e1959:0",
@@ -3971,7 +4155,7 @@
    "spent_vin": 1,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 4,
@@ -4001,8 +4185,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:33Z"
-   }
+    "checked_at": "2026-12-05T09:57:33Z",
+    "followed_at": "2026-12-05T12:48:28Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "88dd2b6d43d389636838e76c8a1ec87c1b64dfe314ff9ab9c4eee28a50313767:0",
@@ -4016,7 +4202,7 @@
    "spent_vin": 3,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 7,
@@ -4046,8 +4232,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:45Z"
-   }
+    "checked_at": "2026-12-05T09:57:45Z",
+    "followed_at": "2026-12-05T12:48:27Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "c8a091d5163e969f901a42fe11f2046e8d592e5b1e80917e63531c5eda06fbbb:0",
@@ -4061,7 +4249,7 @@
    "spent_vin": 2,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 3,
@@ -4091,8 +4279,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:36Z"
-   }
+    "checked_at": "2026-12-05T09:57:36Z",
+    "followed_at": "2026-12-05T12:48:26Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "ce7ab867cb82923e409d50856037d521e06512edb3d7e587991507535ccd2553:0",
@@ -4106,7 +4296,7 @@
    "spent_vin": 1,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 5,
@@ -4136,8 +4326,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:38Z"
-   }
+    "checked_at": "2026-12-05T09:57:38Z",
+    "followed_at": "2026-12-05T12:48:26Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "ed985a1b822a2596d48ba518e1a5cc028b1e7b392057140171c41da034e43b45:0",
@@ -4151,7 +4343,7 @@
    "spent_vin": 2,
    "height": 978749,
    "block_time": "2026-12-04T12:38:45Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001d931d64ee9a7fd59f5314b823fc24a594105f3ad332d",
    "spend": {
     "inputs": 6,
@@ -4181,8 +4373,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:42Z"
-   }
+    "checked_at": "2026-12-05T09:57:42Z",
+    "followed_at": "2026-12-05T12:48:25Z"
+   },
+   "confirmations": 135
   },
   {
    "outpoint": "00fc61c312d8907287c26d957a310a5936b3cbdb62c728e2e1a6515ed2c99eb5:0",
@@ -4196,7 +4390,7 @@
    "spent_vin": 1,
    "height": 978750,
    "block_time": "2026-12-04T12:42:42Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001ee265afc5f2dc5d8a3e4b58aab603b2d889bce82d108",
    "spend": {
     "inputs": 4,
@@ -4226,8 +4420,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:54Z"
-   }
+    "checked_at": "2026-12-05T09:57:54Z",
+    "followed_at": "2026-12-05T12:48:25Z"
+   },
+   "confirmations": 134
   },
   {
    "outpoint": "4ffd913515efa671643249196333cf27fd73023967a7e65c97a6ac3fb795f80e:0",
@@ -4241,7 +4437,7 @@
    "spent_vin": 4,
    "height": 978750,
    "block_time": "2026-12-04T12:42:42Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001ee265afc5f2dc5d8a3e4b58aab603b2d889bce82d108",
    "spend": {
     "inputs": 5,
@@ -4271,8 +4467,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:50Z"
-   }
+    "checked_at": "2026-12-05T09:57:50Z",
+    "followed_at": "2026-12-05T12:48:24Z"
+   },
+   "confirmations": 134
   },
   {
    "outpoint": "91a78d29435a10d571601c46ffea6b3af973e9ea344beb7744c9b9e390d6a408:0",
@@ -4286,7 +4484,7 @@
    "spent_vin": 2,
    "height": 978750,
    "block_time": "2026-12-04T12:42:42Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001ee265afc5f2dc5d8a3e4b58aab603b2d889bce82d108",
    "spend": {
     "inputs": 4,
@@ -4316,8 +4514,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:56Z"
-   }
+    "checked_at": "2026-12-05T09:57:56Z",
+    "followed_at": "2026-12-05T12:48:23Z"
+   },
+   "confirmations": 134
   },
   {
    "outpoint": "a056d1e4565dda2dc433622b957cb632f0e170d38ecbac8e0f09028260071632:0",
@@ -4331,7 +4531,7 @@
    "spent_vin": 2,
    "height": 978752,
    "block_time": "2026-12-04T13:06:17Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001bc5d92d53a5f905828ea7eb80a133baf4a62d8c105c5",
    "spend": {
     "inputs": 4,
@@ -4361,8 +4561,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:57:59Z"
-   }
+    "checked_at": "2026-12-05T09:57:59Z",
+    "followed_at": "2026-12-05T12:48:23Z"
+   },
+   "confirmations": 132
   },
   {
    "outpoint": "7a1771c0cad2bf990518f8c833e72f3f643cf8902aac5afd018ddec05ceb289f:0",
@@ -4376,7 +4578,7 @@
    "spent_vin": 1,
    "height": 978756,
    "block_time": "2026-12-04T13:54:36Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001771fee1a3c28a8d924590baad627e1ecb9076b089d34",
    "spend": {
     "inputs": 3,
@@ -4406,8 +4608,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:08Z"
-   }
+    "checked_at": "2026-12-05T09:58:08Z",
+    "followed_at": "2026-12-05T12:48:22Z"
+   },
+   "confirmations": 128
   },
   {
    "outpoint": "9c13e9e1cac1113c89704e3cafbf34dedaf68cbd892f0bf35bdd7d69640d1557:0",
@@ -4421,7 +4625,7 @@
    "spent_vin": 1,
    "height": 978756,
    "block_time": "2026-12-04T13:54:36Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001771fee1a3c28a8d924590baad627e1ecb9076b089d34",
    "spend": {
     "inputs": 6,
@@ -4451,8 +4655,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:05Z"
-   }
+    "checked_at": "2026-12-05T09:58:05Z",
+    "followed_at": "2026-12-05T12:48:22Z"
+   },
+   "confirmations": 128
   },
   {
    "outpoint": "fbecd66b1bfceb4cc3728cc304c0f57e91978c28b9c17a7f2dc92f829a317254:0",
@@ -4466,7 +4672,7 @@
    "spent_vin": 3,
    "height": 978756,
    "block_time": "2026-12-04T13:54:36Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000001771fee1a3c28a8d924590baad627e1ecb9076b089d34",
    "spend": {
     "inputs": 5,
@@ -4496,8 +4702,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:03Z"
-   }
+    "checked_at": "2026-12-05T09:58:03Z",
+    "followed_at": "2026-12-05T12:48:21Z"
+   },
+   "confirmations": 128
   },
   {
    "outpoint": "f3d62e3f2030e259a10e299a0b469474812f0bb7b35e21bf1dfebf9379540c37:0",
@@ -4511,7 +4719,7 @@
    "spent_vin": 0,
    "height": 978759,
    "block_time": "2026-12-04T14:39:01Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fdeb16d08ffe30423375ade17c19dae90f5231cc509d",
    "spend": {
     "inputs": 3,
@@ -4541,8 +4749,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:11Z"
-   }
+    "checked_at": "2026-12-05T09:58:11Z",
+    "followed_at": "2026-12-05T12:48:20Z"
+   },
+   "confirmations": 125
   },
   {
    "outpoint": "17ea75929a1ce7bccf1c245fb1e8bf3a4fc52c3b4b2053ca76c6fda0ad13e049:0",
@@ -4556,7 +4766,7 @@
    "spent_vin": 0,
    "height": 978770,
    "block_time": "2026-12-04T17:08:46Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
    "spend": {
     "inputs": 6,
@@ -4586,8 +4796,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:20Z"
-   }
+    "checked_at": "2026-12-05T09:58:20Z",
+    "followed_at": "2026-12-05T12:48:20Z"
+   },
+   "confirmations": 114
   },
   {
    "outpoint": "1c9f5a8af64b4d4e1193b9c882dde47afbce734c399e9fa82d6d0dee09e7e215:0",
@@ -4601,7 +4813,7 @@
    "spent_vin": 1,
    "height": 978770,
    "block_time": "2026-12-04T17:08:46Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
    "spend": {
     "inputs": 4,
@@ -4631,8 +4843,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:16Z"
-   }
+    "checked_at": "2026-12-05T09:58:16Z",
+    "followed_at": "2026-12-05T12:48:19Z"
+   },
+   "confirmations": 114
   },
   {
    "outpoint": "55ec8263a63bb0a872fee8183326c40d58184eb687d773c67595857b14c0d4ae:0",
@@ -4646,7 +4860,7 @@
    "spent_vin": 3,
    "height": 978770,
    "block_time": "2026-12-04T17:08:46Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
    "spend": {
     "inputs": 4,
@@ -4676,8 +4890,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:25Z"
-   }
+    "checked_at": "2026-12-05T09:58:25Z",
+    "followed_at": "2026-12-05T12:48:19Z"
+   },
+   "confirmations": 114
   },
   {
    "outpoint": "d86b822e2d2b20f364028d4426aa68565e10415253ea17aa8565243341132460:0",
@@ -4691,7 +4907,7 @@
    "spent_vin": 3,
    "height": 978770,
    "block_time": "2026-12-04T17:08:46Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
    "spend": {
     "inputs": 5,
@@ -4721,8 +4937,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:31Z"
-   }
+    "checked_at": "2026-12-05T09:58:31Z",
+    "followed_at": "2026-12-05T12:48:18Z"
+   },
+   "confirmations": 114
   },
   {
    "outpoint": "db240e42db647ed61931bde71477371427530234958e523c459ecb41e6a9b383:0",
@@ -4736,7 +4954,7 @@
    "spent_vin": 0,
    "height": 978770,
    "block_time": "2026-12-04T17:08:46Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
    "spend": {
     "inputs": 3,
@@ -4766,8 +4984,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:22Z"
-   }
+    "checked_at": "2026-12-05T09:58:22Z",
+    "followed_at": "2026-12-05T12:48:17Z"
+   },
+   "confirmations": 114
   },
   {
    "outpoint": "fded203a39f469f9baacd4b594df00a7766f40df62f1248842cc80184f9ead1a:0",
@@ -4781,7 +5001,7 @@
    "spent_vin": 0,
    "height": 978770,
    "block_time": "2026-12-04T17:08:46Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "000000000000000000004739a932e6d2de5f13d8f85b950af47d9fbdef54741d",
    "spend": {
     "inputs": 6,
@@ -4811,8 +5031,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:13Z"
-   }
+    "checked_at": "2026-12-05T09:58:13Z",
+    "followed_at": "2026-12-05T12:48:16Z"
+   },
+   "confirmations": 114
   },
   {
    "outpoint": "181276c9a8ad0792e6ee75bfffebebc6769a150d972311bdd38bfa981336db3b:0",
@@ -4826,7 +5048,7 @@
    "spent_vin": 3,
    "height": 978773,
    "block_time": "2026-12-04T17:25:16Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000065ab47e79ffd4eb4338f31e476db564dd57a822d6659",
    "spend": {
     "inputs": 5,
@@ -4856,8 +5078,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:47Z"
-   }
+    "checked_at": "2026-12-05T09:58:47Z",
+    "followed_at": "2026-12-05T12:48:16Z"
+   },
+   "confirmations": 111
   },
   {
    "outpoint": "5443ee579f9977cf414aba8a607e36b28256481a9c683d3b2005d51f6fa16363:0",
@@ -4871,7 +5095,7 @@
    "spent_vin": 1,
    "height": 978773,
    "block_time": "2026-12-04T17:25:16Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000065ab47e79ffd4eb4338f31e476db564dd57a822d6659",
    "spend": {
     "inputs": 4,
@@ -4901,8 +5125,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:41Z"
-   }
+    "checked_at": "2026-12-05T09:58:41Z",
+    "followed_at": "2026-12-05T12:48:15Z"
+   },
+   "confirmations": 111
   },
   {
    "outpoint": "67c984e7be86dc68acdf41c2d72689192ac21f0dbb92cf3900702378b457b485:0",
@@ -4916,7 +5142,7 @@
    "spent_vin": 3,
    "height": 978773,
    "block_time": "2026-12-04T17:25:16Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000065ab47e79ffd4eb4338f31e476db564dd57a822d6659",
    "spend": {
     "inputs": 4,
@@ -4946,8 +5172,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:45Z"
-   }
+    "checked_at": "2026-12-05T09:58:45Z",
+    "followed_at": "2026-12-05T12:48:15Z"
+   },
+   "confirmations": 111
   },
   {
    "outpoint": "6b4c11254e97175bb10b789727900c921d623f6e19c0166777a13665e1d485b7:0",
@@ -4961,7 +5189,7 @@
    "spent_vin": 3,
    "height": 978773,
    "block_time": "2026-12-04T17:25:16Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000065ab47e79ffd4eb4338f31e476db564dd57a822d6659",
    "spend": {
     "inputs": 7,
@@ -4991,8 +5219,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:36Z"
-   }
+    "checked_at": "2026-12-05T09:58:36Z",
+    "followed_at": "2026-12-05T12:48:14Z"
+   },
+   "confirmations": 111
   },
   {
    "outpoint": "cb509a842987e15abe2d75af1fc3ae872deda1d4df505668e4582764e1e8db73:0",
@@ -5006,7 +5236,7 @@
    "spent_vin": 0,
    "height": 978773,
    "block_time": "2026-12-04T17:25:16Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000065ab47e79ffd4eb4338f31e476db564dd57a822d6659",
    "spend": {
     "inputs": 3,
@@ -5036,8 +5266,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:35Z"
-   }
+    "checked_at": "2026-12-05T09:58:35Z",
+    "followed_at": "2026-12-05T12:48:13Z"
+   },
+   "confirmations": 111
   },
   {
    "outpoint": "f1a3f7eecdc4c767db4bdaaff88bcddbadfc2e56b3e856ac63a5809cb2f64175:0",
@@ -5051,7 +5283,7 @@
    "spent_vin": 3,
    "height": 978773,
    "block_time": "2026-12-04T17:25:16Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "0000000000000000000065ab47e79ffd4eb4338f31e476db564dd57a822d6659",
    "spend": {
     "inputs": 6,
@@ -5081,8 +5313,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:50Z"
-   }
+    "checked_at": "2026-12-05T09:58:50Z",
+    "followed_at": "2026-12-05T12:48:13Z"
+   },
+   "confirmations": 111
   },
   {
    "outpoint": "0137267ffd7673c41f02ee43451f21ebead871a981d55a6c1e8c94fb677e786c:0",
@@ -5096,7 +5330,7 @@
    "spent_vin": 2,
    "height": 978774,
    "block_time": "2026-12-04T17:27:03Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000080f302db0221c80e315f9c9b313889e3167e726e341",
    "spend": {
     "inputs": 6,
@@ -5126,8 +5360,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:57Z"
-   }
+    "checked_at": "2026-12-05T09:58:57Z",
+    "followed_at": "2026-12-05T12:48:11Z"
+   },
+   "confirmations": 110
   },
   {
    "outpoint": "6eab638a910d0a142d78a6cf45a98d6fe213c54d8c688100f62ba171c025f94b:0",
@@ -5141,7 +5377,7 @@
    "spent_vin": 4,
    "height": 978774,
    "block_time": "2026-12-04T17:27:03Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000080f302db0221c80e315f9c9b313889e3167e726e341",
    "spend": {
     "inputs": 7,
@@ -5171,8 +5407,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:58:53Z"
-   }
+    "checked_at": "2026-12-05T09:58:53Z",
+    "followed_at": "2026-12-05T12:48:11Z"
+   },
+   "confirmations": 110
   },
   {
    "outpoint": "7d0ee5910827ffa7e6aa9324408365d6252344e522e79fb7a4687e4f40de0a2e:0",
@@ -5186,7 +5424,7 @@
    "spent_vin": 1,
    "height": 978774,
    "block_time": "2026-12-04T17:27:03Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000080f302db0221c80e315f9c9b313889e3167e726e341",
    "spend": {
     "inputs": 3,
@@ -5216,8 +5454,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:00Z"
-   }
+    "checked_at": "2026-12-05T09:59:00Z",
+    "followed_at": "2026-12-05T12:48:10Z"
+   },
+   "confirmations": 110
   },
   {
    "outpoint": "1796b5939dd1860b673b5863753a0aeff6daf48d3d1f77bcdbc1a95b24a35908:0",
@@ -5231,7 +5471,7 @@
    "spent_vin": 1,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 3,
@@ -5261,8 +5501,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:14Z"
-   }
+    "checked_at": "2026-12-05T09:59:14Z",
+    "followed_at": "2026-12-05T12:48:10Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "ab0dd7a161d5bd838dc6856b0bbcecbbfe3cec7982aedbbcaadd9b3989e12d2a:0",
@@ -5276,7 +5518,7 @@
    "spent_vin": 2,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 5,
@@ -5306,8 +5548,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:25Z"
-   }
+    "checked_at": "2026-12-05T09:59:25Z",
+    "followed_at": "2026-12-05T12:48:09Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "b435f0e64cb241fc156ec116c2c442d454010d6e0c1d6bea83b1bf8dd23f1995:0",
@@ -5321,7 +5565,7 @@
    "spent_vin": 1,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 5,
@@ -5351,8 +5595,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:06Z"
-   }
+    "checked_at": "2026-12-05T09:59:06Z",
+    "followed_at": "2026-12-05T12:48:08Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "bb12f05672e210649f71613d9944b59e81af32ff2f4bb8485e18fba8c88b6312:0",
@@ -5366,7 +5612,7 @@
    "spent_vin": 2,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 4,
@@ -5396,8 +5642,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:28Z"
-   }
+    "checked_at": "2026-12-05T09:59:28Z",
+    "followed_at": "2026-12-05T12:48:08Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "bf238194a4e73a164f247a8f3642619ce89e22c0bde69337df136ba01b698a8d:0",
@@ -5411,7 +5659,7 @@
    "spent_vin": 3,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 5,
@@ -5441,8 +5689,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:05Z"
-   }
+    "checked_at": "2026-12-05T09:59:05Z",
+    "followed_at": "2026-12-05T12:48:07Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "c2da6f12444ee7cc754e84dee9e53e73b5fc9d23619d696cf588f9685db02269:0",
@@ -5456,7 +5706,7 @@
    "spent_vin": 3,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 5,
@@ -5486,8 +5736,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:09Z"
-   }
+    "checked_at": "2026-12-05T09:59:09Z",
+    "followed_at": "2026-12-05T12:48:06Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "c51a3bd28e07d5b08fc360591419107cef734bf198f6ed3aed04c0319979db14:0",
@@ -5501,7 +5753,7 @@
    "spent_vin": 2,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 7,
@@ -5531,8 +5783,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:02Z"
-   }
+    "checked_at": "2026-12-05T09:59:02Z",
+    "followed_at": "2026-12-05T12:48:05Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "e026243183f2ceb26f9e11347b623240e79e7a66f3589f09a82fa0547fc9f467:0",
@@ -5546,7 +5800,7 @@
    "spent_vin": 3,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 6,
@@ -5576,8 +5830,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:21Z"
-   }
+    "checked_at": "2026-12-05T09:59:21Z",
+    "followed_at": "2026-12-05T12:48:05Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "e68a87b547222569d48fdeaeabb6481478fc19898e18f1e245d1e2f3e32b50d4:0",
@@ -5591,7 +5847,7 @@
    "spent_vin": 1,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 4,
@@ -5621,8 +5877,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:17Z"
-   }
+    "checked_at": "2026-12-05T09:59:17Z",
+    "followed_at": "2026-12-05T12:48:04Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "e8cd107957a5db361962c86f2d10f0bba86a64161e9a595c9d3e0933c6fd1a89:0",
@@ -5636,7 +5894,7 @@
    "spent_vin": 1,
    "height": 978792,
    "block_time": "2026-12-04T20:56:43Z",
-   "source": "ledger (Electrum two-server agreement)",
+   "source": "Movement Watch (verified block)",
    "block_hash": "00000000000000000000fde1054c5cea9514457c0589444f952a1f62704e64d4",
    "spend": {
     "inputs": 3,
@@ -5666,8 +5924,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T09:59:11Z"
-   }
+    "checked_at": "2026-12-05T09:59:11Z",
+    "followed_at": "2026-12-05T12:48:04Z"
+   },
+   "confirmations": 92
   },
   {
    "outpoint": "58bac77e62f0020641bfa167d0fd417ce169c3a86ead3b46375c30cb9058f959:0",
@@ -5711,9 +5971,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:51:57Z",
-    "followed_at": "2026-12-05T11:46:51Z"
+    "followed_at": "2026-12-05T12:48:02Z"
    },
-   "confirmations": 81,
+   "confirmations": 85,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -5758,9 +6018,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:52:02Z",
-    "followed_at": "2026-12-05T11:46:51Z"
+    "followed_at": "2026-12-05T12:48:02Z"
    },
-   "confirmations": 81,
+   "confirmations": 85,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -5805,9 +6065,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:52:07Z",
-    "followed_at": "2026-12-05T11:46:52Z"
+    "followed_at": "2026-12-05T12:48:01Z"
    },
-   "confirmations": 81,
+   "confirmations": 85,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -5852,9 +6112,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:51Z",
-    "followed_at": "2026-12-05T11:46:50Z"
+    "followed_at": "2026-12-05T12:48:00Z"
    },
-   "confirmations": 76,
+   "confirmations": 80,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -5899,9 +6159,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:43Z",
-    "followed_at": "2026-12-05T11:46:49Z"
+    "followed_at": "2026-12-05T12:48:00Z"
    },
-   "confirmations": 74,
+   "confirmations": 78,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -5946,9 +6206,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:46Z",
-    "followed_at": "2026-12-05T11:46:49Z"
+    "followed_at": "2026-12-05T12:47:59Z"
    },
-   "confirmations": 74,
+   "confirmations": 78,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -5993,9 +6253,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:39Z",
-    "followed_at": "2026-12-05T11:46:48Z"
+    "followed_at": "2026-12-05T12:47:58Z"
    },
-   "confirmations": 54,
+   "confirmations": 58,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6040,9 +6300,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:36Z",
-    "followed_at": "2026-12-05T11:46:48Z"
+    "followed_at": "2026-12-05T12:47:58Z"
    },
-   "confirmations": 52,
+   "confirmations": 56,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6087,9 +6347,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:31Z",
-    "followed_at": "2026-12-05T11:46:47Z"
+    "followed_at": "2026-12-05T12:47:57Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6134,9 +6394,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:34Z",
-    "followed_at": "2026-12-05T11:46:47Z"
+    "followed_at": "2026-12-05T12:47:57Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6181,9 +6441,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:25Z",
-    "followed_at": "2026-12-05T11:46:45Z"
+    "followed_at": "2026-12-05T12:47:56Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6228,9 +6488,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:17Z",
-    "followed_at": "2026-12-05T11:46:44Z"
+    "followed_at": "2026-12-05T12:47:55Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6275,9 +6535,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:29Z",
-    "followed_at": "2026-12-05T11:46:46Z"
+    "followed_at": "2026-12-05T12:47:55Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6322,9 +6582,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:21Z",
-    "followed_at": "2026-12-05T11:46:44Z"
+    "followed_at": "2026-12-05T12:47:54Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6369,9 +6629,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:26Z",
-    "followed_at": "2026-12-05T11:46:45Z"
+    "followed_at": "2026-12-05T12:47:53Z"
    },
-   "confirmations": 46,
+   "confirmations": 50,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6416,9 +6676,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:14Z",
-    "followed_at": "2026-12-05T11:46:43Z"
+    "followed_at": "2026-12-05T12:47:53Z"
    },
-   "confirmations": 36,
+   "confirmations": 40,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6463,9 +6723,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:07Z",
-    "followed_at": "2026-12-05T11:46:42Z"
+    "followed_at": "2026-12-05T12:47:52Z"
    },
-   "confirmations": 36,
+   "confirmations": 40,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6510,9 +6770,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:11Z",
-    "followed_at": "2026-12-05T11:46:43Z"
+    "followed_at": "2026-12-05T12:47:51Z"
    },
-   "confirmations": 36,
+   "confirmations": 40,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6557,9 +6817,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:46Z",
-    "followed_at": "2026-12-05T11:46:37Z"
+    "followed_at": "2026-12-05T12:47:50Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6604,9 +6864,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:48:55Z",
-    "followed_at": "2026-12-05T11:46:39Z"
+    "followed_at": "2026-12-05T12:47:50Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6651,9 +6911,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:49Z",
-    "followed_at": "2026-12-05T11:46:37Z"
+    "followed_at": "2026-12-05T12:47:49Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6698,9 +6958,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:01Z",
-    "followed_at": "2026-12-05T11:46:41Z"
+    "followed_at": "2026-12-05T12:47:49Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6745,9 +7005,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:01Z",
-    "followed_at": "2026-12-05T11:46:40Z"
+    "followed_at": "2026-12-05T12:47:48Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6792,9 +7052,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:48:57Z",
-    "followed_at": "2026-12-05T11:46:39Z"
+    "followed_at": "2026-12-05T12:47:48Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6839,9 +7099,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:51Z",
-    "followed_at": "2026-12-05T11:46:38Z"
+    "followed_at": "2026-12-05T12:47:47Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6886,9 +7146,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:04Z",
-    "followed_at": "2026-12-05T11:46:42Z"
+    "followed_at": "2026-12-05T12:47:46Z"
    },
-   "confirmations": 34,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6933,9 +7193,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:44Z",
-    "followed_at": "2026-12-05T11:46:36Z"
+    "followed_at": "2026-12-05T12:47:46Z"
    },
-   "confirmations": 33,
+   "confirmations": 37,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6980,9 +7240,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:42Z",
-    "followed_at": "2026-12-05T11:46:36Z"
+    "followed_at": "2026-12-05T12:47:45Z"
    },
-   "confirmations": 33,
+   "confirmations": 37,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7027,9 +7287,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:40Z",
-    "followed_at": "2026-12-05T11:46:33Z"
+    "followed_at": "2026-12-05T12:47:45Z"
    },
-   "confirmations": 29,
+   "confirmations": 33,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7074,9 +7334,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:32Z",
-    "followed_at": "2026-12-05T11:46:32Z"
+    "followed_at": "2026-12-05T12:47:44Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7121,9 +7381,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:24Z",
-    "followed_at": "2026-12-05T11:46:30Z"
+    "followed_at": "2026-12-05T12:47:43Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7168,9 +7428,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:34Z",
-    "followed_at": "2026-12-05T11:46:32Z"
+    "followed_at": "2026-12-05T12:47:43Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7215,9 +7475,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:22Z",
-    "followed_at": "2026-12-05T11:46:29Z"
+    "followed_at": "2026-12-05T12:47:42Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7262,9 +7522,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:36Z",
-    "followed_at": "2026-12-05T11:46:33Z"
+    "followed_at": "2026-12-05T12:47:42Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7309,9 +7569,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:27Z",
-    "followed_at": "2026-12-05T11:46:31Z"
+    "followed_at": "2026-12-05T12:47:40Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7356,9 +7616,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:31Z",
-    "followed_at": "2026-12-05T11:46:31Z"
+    "followed_at": "2026-12-05T12:47:40Z"
    },
-   "confirmations": 28,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7403,9 +7663,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:21Z",
-    "followed_at": "2026-12-05T11:46:29Z"
+    "followed_at": "2026-12-05T12:47:39Z"
    },
-   "confirmations": 24,
+   "confirmations": 28,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7450,9 +7710,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:20Z",
-    "followed_at": "2026-12-05T11:46:27Z"
+    "followed_at": "2026-12-05T12:47:39Z"
    },
-   "confirmations": 23,
+   "confirmations": 27,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7497,9 +7757,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:19Z",
-    "followed_at": "2026-12-05T11:46:26Z"
+    "followed_at": "2026-12-05T12:47:38Z"
    },
-   "confirmations": 22,
+   "confirmations": 26,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7544,9 +7804,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:18Z",
-    "followed_at": "2026-12-05T11:46:25Z"
+    "followed_at": "2026-12-05T12:47:38Z"
    },
-   "confirmations": 19,
+   "confirmations": 23,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7591,9 +7851,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:18Z",
-    "followed_at": "2026-12-05T11:46:24Z"
+    "followed_at": "2026-12-05T12:47:37Z"
    },
-   "confirmations": 19,
+   "confirmations": 23,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7638,9 +7898,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:17Z",
-    "followed_at": "2026-12-05T11:46:23Z"
+    "followed_at": "2026-12-05T12:47:36Z"
    },
-   "confirmations": 18,
+   "confirmations": 22,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7685,9 +7945,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:16Z",
-    "followed_at": "2026-12-05T11:46:23Z"
+    "followed_at": "2026-12-05T12:47:36Z"
    },
-   "confirmations": 17,
+   "confirmations": 21,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7732,9 +7992,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:15Z",
-    "followed_at": "2026-12-05T11:46:22Z"
+    "followed_at": "2026-12-05T12:47:35Z"
    },
-   "confirmations": 14,
+   "confirmations": 18,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7779,9 +8039,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:17Z",
-    "followed_at": "2026-12-05T11:46:22Z"
+    "followed_at": "2026-12-05T12:47:35Z"
    },
-   "confirmations": 14,
+   "confirmations": 18,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7826,9 +8086,9 @@
      }
     ],
     "checked_at": "2026-12-05T10:20:47Z",
-    "followed_at": "2026-12-05T11:46:21Z"
+    "followed_at": "2026-12-05T12:47:34Z"
    },
-   "confirmations": 12,
+   "confirmations": 16,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7873,9 +8133,9 @@
      }
     ],
     "checked_at": "2026-12-05T10:54:56Z",
-    "followed_at": "2026-12-05T11:46:20Z"
+    "followed_at": "2026-12-05T12:47:33Z"
    },
-   "confirmations": 9,
+   "confirmations": 13,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7920,9 +8180,9 @@
      }
     ],
     "checked_at": "2026-12-05T10:55:00Z",
-    "followed_at": "2026-12-05T11:46:21Z"
+    "followed_at": "2026-12-05T12:47:33Z"
    },
-   "confirmations": 9,
+   "confirmations": 13,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7967,9 +8227,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:00:11Z",
-    "followed_at": "2026-12-05T11:46:19Z"
+    "followed_at": "2026-12-05T12:47:32Z"
    },
-   "confirmations": 7,
+   "confirmations": 11,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8014,9 +8274,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:43:15Z",
-    "followed_at": "2026-12-05T11:46:19Z"
+    "followed_at": "2026-12-05T12:47:32Z"
    },
-   "confirmations": 3,
+   "confirmations": 7,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8060,9 +8320,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T11:55:04Z"
+    "checked_at": "2026-12-05T11:55:04Z",
+    "followed_at": "2026-12-05T12:47:30Z"
    },
-   "confirmations": 2,
+   "confirmations": 6,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8106,9 +8367,10 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T11:55:03Z"
+    "checked_at": "2026-12-05T11:55:03Z",
+    "followed_at": "2026-12-05T12:47:30Z"
    },
-   "confirmations": 2,
+   "confirmations": 6,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8152,14 +8414,155 @@
       "key_after_move": "hidden"
      }
     ],
-    "checked_at": "2026-12-05T11:55:05Z"
+    "checked_at": "2026-12-05T11:55:05Z",
+    "followed_at": "2026-12-05T12:47:29Z"
+   },
+   "confirmations": 6,
+   "source": "Movement Watch (verified block)"
+  },
+  {
+   "outpoint": "44a05ff0085d9a971145b0ac4f8c42374a054b6ceb9f08a361e92651ae63b493:0",
+   "sats": 5000000000,
+   "created_height": 31955,
+   "created_date": "2009-12-28",
+   "dormant_days": 6186,
+   "key_fmt": "uncompressed",
+   "derived_p2pkh": "1FBhDDs94R8MSGyvEfxggHbEwjZRWEQrFK",
+   "spent_txid": "e9a9bd8ddd5db7b5d2f83ef5c000dda42252af742524dd0013620c6229e65742",
+   "spent_vin": 2,
+   "height": 978881,
+   "block_hash": "0000000000000000000066209c5853df1c247a50f17a9c4717db1fdc9c12de90",
+   "block_time": "2026-12-05T12:28:11Z",
+   "spend": {
+    "inputs": 5,
+    "other_inputs": 4,
+    "other_inputs_sats": 2188,
+    "same_key_dust_inputs": 4,
+    "fingerprint": {
+     "version": 1,
+     "locktime_zero": true,
+     "rbf": true,
+     "outputs": 1,
+     "output_types": [
+      "v0_p2wsh"
+     ]
+    },
+    "fee_sats": 1464,
+    "fee_rate_sat_vb": 1.65,
+    "outputs": [
+     {
+      "n": 0,
+      "sats": 5000000724,
+      "type": "v0_p2wsh",
+      "address": "bc1qvmrms7lfx6xjx8uc79ma9gua2w2v4smfdgddhfvmz3vwt8nkxefs5kz7xt",
+      "address_funded_txos": 1,
+      "address_spent_txos": 0,
+      "fresh_address": true,
+      "key_after_move": "hidden"
+     }
+    ],
+    "checked_at": "2026-12-05T12:29:49Z",
+    "followed_at": "2026-12-05T12:47:29Z"
+   },
+   "confirmations": 3,
+   "source": "Movement Watch (verified block)"
+  },
+  {
+   "outpoint": "b059f9daad0f7703f371c15d458d51afc39278874396b662713f0fcb30418e13:0",
+   "sats": 5000000000,
+   "created_height": 30258,
+   "created_date": "2009-12-18",
+   "dormant_days": 6196,
+   "key_fmt": "uncompressed",
+   "derived_p2pkh": "12MZnJfu7GNrC8bSPuZhgNDr9otmUZnALu",
+   "spent_txid": "e57c91c1efd1209bf83f7c50d406e2c916a5e8b93c9c63798fd38ce558020546",
+   "spent_vin": 3,
+   "height": 978881,
+   "block_hash": "0000000000000000000066209c5853df1c247a50f17a9c4717db1fdc9c12de90",
+   "block_time": "2026-12-05T12:28:11Z",
+   "spend": {
+    "inputs": 4,
+    "other_inputs": 3,
+    "other_inputs_sats": 1641,
+    "same_key_dust_inputs": 3,
+    "fingerprint": {
+     "version": 1,
+     "locktime_zero": true,
+     "rbf": true,
+     "outputs": 1,
+     "output_types": [
+      "v0_p2wsh"
+     ]
+    },
+    "fee_sats": 958,
+    "fee_rate_sat_vb": 1.36,
+    "outputs": [
+     {
+      "n": 0,
+      "sats": 5000000683,
+      "type": "v0_p2wsh",
+      "address": "bc1q6jksa6ft7m35sm0xdkwlq8ejwmhcpruzk8jq3rplunhakng9pvusta6397",
+      "address_funded_txos": 1,
+      "address_spent_txos": 0,
+      "fresh_address": true,
+      "key_after_move": "hidden"
+     }
+    ],
+    "checked_at": "2026-12-05T12:29:48Z",
+    "followed_at": "2026-12-05T12:47:28Z"
+   },
+   "confirmations": 3,
+   "source": "Movement Watch (verified block)"
+  },
+  {
+   "outpoint": "425989c1a97896f28fe9677535015849823f433105e00980826392795c5b7676:0",
+   "sats": 5000000000,
+   "created_height": 32225,
+   "created_date": "2009-12-30",
+   "dormant_days": 6184,
+   "key_fmt": "uncompressed",
+   "derived_p2pkh": "1ExitVqK4YJjdCWtrKJpWRDXKjuTVBZ4tG",
+   "spent_txid": "2a01bc968237f433d670e30b643ae116f3d1b10979ae9620dfd1644378217339",
+   "spent_vin": 0,
+   "height": 978882,
+   "block_hash": "00000000000000000000c6af8b3976ecd6dc9430c69b33342abc82e6d7f9294a",
+   "block_time": "2026-12-05T12:35:09Z",
+   "spend": {
+    "inputs": 4,
+    "other_inputs": 3,
+    "other_inputs_sats": 1641,
+    "same_key_dust_inputs": 3,
+    "fingerprint": {
+     "version": 1,
+     "locktime_zero": true,
+     "rbf": true,
+     "outputs": 1,
+     "output_types": [
+      "v0_p2wsh"
+     ]
+    },
+    "fee_sats": 669,
+    "fee_rate_sat_vb": 0.95,
+    "outputs": [
+     {
+      "n": 0,
+      "sats": 5000000972,
+      "type": "v0_p2wsh",
+      "address": "bc1qltw55688n06skz0a9fg6g5pcl30avy53v8sayjmygnvkn26f0qzqrgfkfq",
+      "address_funded_txos": 1,
+      "address_spent_txos": 0,
+      "fresh_address": true,
+      "key_after_move": "hidden"
+     }
+    ],
+    "checked_at": "2026-12-05T12:36:34Z",
+    "followed_at": "2026-12-05T12:47:28Z"
    },
    "confirmations": 2,
    "source": "Movement Watch (verified block)"
   }
  ],
  "sources": {
-  "ledger (Electrum two-server agreement)": 124,
-  "Movement Watch (verified block)": 53
+  "Movement Watch (verified block)": 180
  }
 }

@@ -259,6 +259,7 @@ X-WATAM-Signature: sha256=&lt;HMAC-SHA256(secret, raw body)&gt;
         '<div class="ob-tile"><b>'+btc(w.destination_sats_moved_again,2)+' BTC</b><small>moved again after arriving (second hop)</small></div>';
       $("mgTbl").innerHTML='<table><thead><tr><th>Construction (version · locktime · RBF · outputs · type)</th><th>Transactions</th><th>BTC</th><th>Blocks</th></tr></thead><tbody>'+
         fps.map(function(k){var g=w.fingerprints[k];return "<tr><td><code>"+esc(k.replace(/\|/g," · "))+"</code></td><td>"+n(g.transactions)+"</td><td>"+btc(g.sats,2)+"</td><td>"+n(g.first_block)+(g.last_block!==g.first_block?"–"+n(g.last_block):"")+"</td></tr>"}).join("")+"</tbody></table>"+
+        (w.destination_watch?'<p class="small" style="margin-top:8px"><b>Destination Watch:</b> '+n(w.destination_watch.still_unspent)+" of "+n(w.destination_watch.destinations)+" destination outputs still unspent (longest "+w.destination_watch.unspent_hours_max+" h); "+n(w.destination_watch.consolidations)+" consolidations; "+btc(w.destination_watch.to_high_activity_sats,2)+' BTC to high-activity (exchange-like) addresses. <a href="/research/p2pk-wave-2026-12/">Scenarios and method</a></p>':"")+
         (w.enriched_movements<w.of_movements?'<p class="small">'+n(w.of_movements-w.enriched_movements)+" movements are still being read.</p>":"");
     }
     $("mvNote").textContent=(live?"Live feed, generated "+f.generated_at+". ":"Snapshot from "+f.generated_at+" (the live feed could not be reached). ")+f.coverage+" "+f.disclaimer;
