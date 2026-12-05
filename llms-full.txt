@@ -3,7 +3,7 @@
 > On-chain DEX analytics for token teams, exchange listing and risk teams and funds. Swaps are decoded directly from the
 > chain on Arbitrum One, OP Mainnet, Ethereum, Base, BNB Smart Chain, Monad, Avalanche C-Chain, Solana, TON. Every anomaly finding carries an Evidence Card that answers five questions. Independent analytics; not affiliated with the projects or exchanges listed.
 
-Data as of 05 Dec 2026, 14:34 UTC. Source: https://app.wearetheartmakers.com/api/public/catalog (refreshed every 12 h on EVM networks, every 3 h on TON, every 1 h on Solana).
+Data as of 05 Dec 2026, 22:00 UTC. Source: https://app.wearetheartmakers.com/api/public/catalog (refreshed every 12 h on EVM networks, every 3 h on TON, every 1 h on Solana).
 
 ## The five evidence questions
 
@@ -27,48 +27,48 @@ USD values are not part of the evidence.
 
 ### Arbitrum One
 
-- [ARB (Arbitrum) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x912ce59144191c1204e64559fe8253a0e49e6548/): 1,129,866 verified swaps, 8 pools, history from 14 Oct 2026, 115 anomaly findings
+- [ARB (Arbitrum) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x912ce59144191c1204e64559fe8253a0e49e6548/): 1,129,866 verified swaps, 8 pools, history from 14 Oct 2026, 118 anomaly findings
 - [ETHFI (ether.fi governance token) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x7189fb5b6504bbff6a852b13b7b82a3c118fdc27/): 18,808 verified swaps, 1 pools, history from 23 Oct 2026, 19 anomaly findings
-- [GMX (GMX) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a/): 75,568 verified swaps, 5 pools, history from 23 Oct 2026, 50 anomaly findings
-- [LDO (Lido DAO Token) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x13ad51ed4f1b7e9dc168d8a00cb3f4ddd85efa60/): 11,467 verified swaps, 3 pools, history from 23 Oct 2026, 29 anomaly findings
+- [GMX (GMX) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a/): 75,568 verified swaps, 5 pools, history from 23 Oct 2026, 51 anomaly findings
+- [LDO (Lido DAO Token) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x13ad51ed4f1b7e9dc168d8a00cb3f4ddd85efa60/): 11,467 verified swaps, 3 pools, history from 23 Oct 2026, 33 anomaly findings
 - [LINK (ChainLink Token) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0xf97f4df75117a78c1a5a0dbb814af92458539fb4/): 121,991 verified swaps, 6 pools, history from 23 Oct 2026, 23 anomaly findings
 - [LPT (Livepeer Token) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x289ba1701c2f088cf0faf8b3705246331cb8a839/): 12,866 verified swaps, 1 pools, history from 22 Oct 2026, 21 anomaly findings
 - [NST (Ninja Squad Token) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x88a269df8fe7f53e590c561954c52fccc8ec0cfb/): 9,916 verified swaps, 1 pools, history from 26 Oct 2026, 10 anomaly findings
-- [PENDLE (Pendle) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8/): 159,525 verified swaps, 4 pools, history from 23 Oct 2026, 46 anomaly findings
+- [PENDLE (Pendle) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8/): 159,525 verified swaps, 4 pools, history from 23 Oct 2026, 47 anomaly findings
 - [UNI (Uniswap) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0xfa7f8980b0f1e64a2062791cc3b0871572f1f7f0/): 67,222 verified swaps, 4 pools, history from 23 Oct 2026, 36 anomaly findings
 - [ZRO (LayerZero) on Arbitrum One](https://defi.wearetheartmakers.com/tokens/arbitrum/0x6985884c4392d348587b19cb9eaaf157f13271cd/): 54,931 verified swaps, 5 pools, history from 23 Oct 2026, 28 anomaly findings
 
 ### OP Mainnet
 
-- [AAVE (Aave Token) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x76fb31fb4af56892a25e32cfc43de717950c9278/): 23,442 verified swaps, 4 pools, history from 23 Oct 2026, 44 anomaly findings
+- [AAVE (Aave Token) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x76fb31fb4af56892a25e32cfc43de717950c9278/): 23,442 verified swaps, 4 pools, history from 23 Oct 2026, 46 anomaly findings
 - [ETHFI (ether.fi governance token) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0xe0080d2f853ecddbd81a643dc10da075df26fd3f/): 60,494 verified swaps, 3 pools, history from 23 Oct 2026, 60 anomaly findings
 - [LDO (Lido DAO Token) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0xfdb794692724153d1488ccdbe0c56c252596735f/): 2,423 verified swaps, 2 pools, history from 23 Oct 2026, 7 anomaly findings
-- [OP (Optimism) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x4200000000000000000000000000000000000042/): 1,562,985 verified swaps, 6 pools, history from 14 Oct 2026, 80 anomaly findings
-- [SNX (Synthetix Network Token) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x8700daec35af8ff88c16bdf0418774cb3d7599b4/): 30,740 verified swaps, 1 pools, history from 22 Oct 2026, 67 anomaly findings
+- [OP (Optimism) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x4200000000000000000000000000000000000042/): 1,562,985 verified swaps, 6 pools, history from 14 Oct 2026, 81 anomaly findings
+- [SNX (Synthetix Network Token) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x8700daec35af8ff88c16bdf0418774cb3d7599b4/): 30,740 verified swaps, 1 pools, history from 22 Oct 2026, 68 anomaly findings
 - [UNI (Uniswap) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x6fd9d7ad17242c41f7131d257212c54a0e816691/): 50,329 verified swaps, 6 pools, history from 23 Oct 2026, 64 anomaly findings
-- [VELO (VelodromeV2) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x9560e827af36c94d2ac33a39bce1fe78631088db/): 1,070,014 verified swaps, 6 pools, history from 15 Oct 2026, 44 anomaly findings
+- [VELO (VelodromeV2) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0x9560e827af36c94d2ac33a39bce1fe78631088db/): 1,070,014 verified swaps, 6 pools, history from 15 Oct 2026, 46 anomaly findings
 - [WLD (Worldcoin) on OP Mainnet](https://defi.wearetheartmakers.com/tokens/optimism/0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1/): 62,734 verified swaps, 7 pools, history from 23 Oct 2026, 111 anomaly findings
 
 ### Ethereum
 
-- [COMP (Compound) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xc00e94cb662c3520282e6f5717214004a7f26888/): 13,903 verified swaps, 4 pools, history from 23 Oct 2026, 34 anomaly findings
+- [COMP (Compound) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xc00e94cb662c3520282e6f5717214004a7f26888/): 13,903 verified swaps, 4 pools, history from 23 Oct 2026, 42 anomaly findings
 - [COW (CoW Protocol Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xdef1ca1fb7fbcdc777520aa7f396b4e015f497ab/): 10,363 verified swaps, 4 pools, history from 22 Oct 2026, 35 anomaly findings
 - [ENA (ENA) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x57e114b691db790c35207b2e685d4a43181e6061/): 34,608 verified swaps, 6 pools, history from 23 Oct 2026, 45 anomaly findings
 - [ETHFI (ether.fi governance token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb/): 26,509 verified swaps, 3 pools, history from 23 Oct 2026, 36 anomaly findings
 - [FF (Falcon Finance) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xfa1c09fc8b491b6a4d3ff53a10cad29381b3f949/): 119 verified swaps, 4 pools, history from 25 Oct 2026
 - [FLUID (Fluid) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x6f40d4a6237c257fff2db00fa0510deeecd303eb/): 10,847 verified swaps, 2 pools, history from 22 Oct 2026, 33 anomaly findings
 - [LDO (Lido DAO Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x5a98fcbea516cf06857215779fd812ca3bef1b32/): 22,759 verified swaps, 4 pools, history from 23 Oct 2026, 38 anomaly findings
-- [LINK (ChainLink Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca/): 105,171 verified swaps, 8 pools, history from 23 Oct 2026, 19 anomaly findings
-- [ONDO (Ondo) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3/): 30,338 verified swaps, 3 pools, history from 23 Oct 2026, 28 anomaly findings
-- [PENDLE (Pendle) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x808507121b80c02388fad14726482e061b8da827/): 14,253 verified swaps, 3 pools, history from 23 Oct 2026, 42 anomaly findings
-- [REZ (Renzo) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x3b50805453023a91a8bf641e279401a0b23fa6f9/): 3,331 verified swaps, 3 pools, history from 25 Oct 2026, 24 anomaly findings
+- [LINK (ChainLink Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca/): 105,171 verified swaps, 8 pools, history from 23 Oct 2026, 20 anomaly findings
+- [ONDO (Ondo) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3/): 30,338 verified swaps, 3 pools, history from 23 Oct 2026, 29 anomaly findings
+- [PENDLE (Pendle) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x808507121b80c02388fad14726482e061b8da827/): 14,253 verified swaps, 3 pools, history from 23 Oct 2026, 44 anomaly findings
+- [REZ (Renzo) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x3b50805453023a91a8bf641e279401a0b23fa6f9/): 3,331 verified swaps, 3 pools, history from 25 Oct 2026, 26 anomaly findings
 - [SERV (OpenServ) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x40e3d1a4b2c47d9aa61261f5606136ef73e28042/): 4,007 verified swaps, 2 pools, history from 27 Oct 2026, 10 anomaly findings
-- [SNX (Synthetix Network Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f/): 4,645 verified swaps, 2 pools, history from 22 Oct 2026, 26 anomaly findings
+- [SNX (Synthetix Network Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f/): 4,645 verified swaps, 2 pools, history from 22 Oct 2026, 27 anomaly findings
 - [SUSHI (SushiToken) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x6b3595068778dd592e39a122f4f5a5cf09c90fe2/): 2,738 verified swaps, 1 pools, history from 22 Oct 2026, 22 anomaly findings
 - [TREE (Treehouse Token) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x77146784315ba81904d654466968e3a7c196d1f3/): 1,087 verified swaps, 2 pools, history from 25 Oct 2026, 12 anomaly findings
 - [UNI (Uniswap) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984/): 150,171 verified swaps, 8 pools, history from 14 Oct 2026, 63 anomaly findings
-- [WLD (Worldcoin) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x163f8c2467924be0ae7b5347228cabf260318753/): 7,778 verified swaps, 3 pools, history from 23 Oct 2026, 11 anomaly findings
-- [ZRO (LayerZero) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x6985884c4392d348587b19cb9eaaf157f13271cd/): 13,352 verified swaps, 1 pools, history from 23 Oct 2026, 27 anomaly findings
+- [WLD (Worldcoin) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x163f8c2467924be0ae7b5347228cabf260318753/): 7,778 verified swaps, 3 pools, history from 23 Oct 2026, 12 anomaly findings
+- [ZRO (LayerZero) on Ethereum](https://defi.wearetheartmakers.com/tokens/ethereum/0x6985884c4392d348587b19cb9eaaf157f13271cd/): 13,352 verified swaps, 1 pools, history from 23 Oct 2026, 28 anomaly findings
 
 ### Base
 
@@ -76,7 +76,7 @@ USD values are not part of the evidence.
 - [CTR (CTR) on Base](https://defi.wearetheartmakers.com/tokens/base/0x11030f79109269d796fd0fb956d6244e502757f7/): 408,403 verified swaps, 1 pools, history from 25 Oct 2026, 19 anomaly findings
 - [PLAY (Play) on Base](https://defi.wearetheartmakers.com/tokens/base/0x853a7c99227499dba9db8c3a02aa691afdebf841/): 566,359 verified swaps, 3 pools, history from 28 Oct 2026, 25 anomaly findings
 - [SERV (OpenServ) on Base](https://defi.wearetheartmakers.com/tokens/base/0x5576d6ed9181f2225aff5282ac0ed29f755437ea/): 3,269 verified swaps, 2 pools, history from 27 Oct 2026, 15 anomaly findings
-- [XDP (Doppler) on Base](https://defi.wearetheartmakers.com/tokens/base/0x07b3d902783c3c12b077508c3b5c00113d1291d0/): 5,809,581 verified swaps, 2 pools, history from 13 Oct 2026, 71 anomaly findings
+- [XDP (Doppler) on Base](https://defi.wearetheartmakers.com/tokens/base/0x07b3d902783c3c12b077508c3b5c00113d1291d0/): 5,809,581 verified swaps, 2 pools, history from 13 Oct 2026, 72 anomaly findings
 
 ### BNB Smart Chain
 
@@ -87,7 +87,7 @@ USD values are not part of the evidence.
 - [AOP (Ark Of Panda) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xd5df4d260d7a0145f655bcbf3b398076f21016c7/): 176,101 verified swaps, 1 pools, history from 29 Oct 2026, 64 anomaly findings
 - [ARIA (ARIA.AI) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238/): 1,934,855 verified swaps, 1 pools, history from 04 Nov 2026, 20 anomaly findings
 - [ASTER (Aster) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x000ae314e2a2172a039b26378814c252734f556a/): 665,874 verified swaps, 8 pools, history from 23 Oct 2026, 84 anomaly findings
-- [BILL (Billions Network Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xdf24f8c21cb404b3031a450d8e049d6e39fc1fa5/): 9,485 verified swaps, 2 pools, history from 23 Oct 2026, 47 anomaly findings
+- [BILL (Billions Network Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xdf24f8c21cb404b3031a450d8e049d6e39fc1fa5/): 9,485 verified swaps, 2 pools, history from 23 Oct 2026, 48 anomaly findings
 - [BSB (Block Street) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x595deaad1eb5476ff1e649fdb7efc36f1e4679cc/): 11,417 verified swaps, 2 pools, history from 23 Oct 2026, 31 anomaly findings
 - [BULLA (BULLA) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x595e21b20e78674f8a64c1566a20b2b316bc3511/): 560,752 verified swaps, 3 pools, history from 14 Nov 2026, 39 anomaly findings
 - [Cake (PancakeSwap Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82/): 655,176 verified swaps, 8 pools, history from 23 Oct 2026, 29 anomaly findings
@@ -107,7 +107,7 @@ USD values are not part of the evidence.
 - [JCT (JANCTION) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xea37a8de1de2d9d10772eeb569e28bfa5cb17707/): 2,804,654 verified swaps, 3 pools, history from 23 Oct 2026, 58 anomaly findings
 - [LAB (LAB) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x7ec43cf65f1663f820427c62a5780b8f2e25593a/): 113,280 verified swaps, 3 pools, history from 23 Oct 2026, 73 anomaly findings
 - [LIGHT (LIGHT) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x477c2c0459004e3354ba427fa285d7c053203c0e/): 482,993 verified swaps, 1 pools, history from 29 Oct 2026, 19 anomaly findings
-- [LINK (ChainLink Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd/): 115,889 verified swaps, 6 pools, history from 23 Oct 2026, 27 anomaly findings
+- [LINK (ChainLink Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd/): 115,889 verified swaps, 6 pools, history from 23 Oct 2026, 28 anomaly findings
 - [MERL (MERL) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xa0c56a8c0692bd10b3fa8f8ba79cf5332b7107f9/): 241,574 verified swaps, 1 pools, history from 04 Nov 2026, 30 anomaly findings
 - [NAORIS (Naoris Protocol) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x1b379a79c91a540b2bcd612b4d713f31de1b80cc/): 16,882 verified swaps, 1 pools, history from 29 Oct 2026, 28 anomaly findings
 - [ON (Orochi Network Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x0e4f6209ed984b21edea43ace6e09559ed051d48/): 968,282 verified swaps, 1 pools, history from 23 Oct 2026, 33 anomaly findings
@@ -124,7 +124,7 @@ USD values are not part of the evidence.
 - [UP (Unitas) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0x000008d2175f9aeaddb2430c26f8a6f73c5a0000/): 1,740,907 verified swaps, 2 pools, history from 23 Oct 2026, 23 anomaly findings
 - [WoD (World of Dypians) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8/): 235,490 verified swaps, 2 pools, history from 23 Oct 2026, 118 anomaly findings
 - [XPIN (XPIN Token) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xd955c9ba56fb1ab30e34766e252a97ccce3d31a6/): 245,745 verified swaps, 1 pools, history from 29 Oct 2026, 20 anomaly findings
-- [XVS (Venus) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63/): 32,468 verified swaps, 3 pools, history from 23 Oct 2026, 16 anomaly findings
+- [XVS (Venus) on BNB Smart Chain](https://defi.wearetheartmakers.com/tokens/bsc/0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63/): 32,468 verified swaps, 3 pools, history from 23 Oct 2026, 17 anomaly findings
 
 ### Monad
 
@@ -139,16 +139,15 @@ USD values are not part of the evidence.
 
 ### TON
 
-- [ATF on TON](https://defi.wearetheartmakers.com/tokens/ton/0-0d716e395b44e9f756f3bc76b268f3bafba85fd4b9b85e5599e2b37a2f9a1f3d/): 116,281 verified swaps, 2 pools, history from 30 Nov 2026
-- [CATI on TON](https://defi.wearetheartmakers.com/tokens/ton/0-fe72f474373e97032441bdb873f9a6d3ad10bab08e6dbc7befa5e42b695f5400/): 5,193 verified swaps, 2 pools, history from 25 Oct 2026
-- [DOGS on TON](https://defi.wearetheartmakers.com/tokens/ton/0-afc49cb8786f21c87045b19ede78fc6b46c51048513f8e9a6d44060199c1bf0c/): 13,710 verified swaps, 4 pools, history from 30 Nov 2026
-- [EVAA on TON](https://defi.wearetheartmakers.com/tokens/ton/0-4a31f8d7fdafddb0e2e6fa3bb1c95672b453fbfca2a7cc6bfa274d6419cef681/): 165,732 verified swaps, 2 pools, history from 30 Nov 2026
-- [LOOT on TON](https://defi.wearetheartmakers.com/tokens/ton/0-8ce031330d514babb91a4a87505fef3ebbf685f4cf430ded4478f5acb8ca33a8/): 237,073 verified swaps, 1 pools, history from 30 Nov 2026
-- [MAJOR on TON](https://defi.wearetheartmakers.com/tokens/ton/0-ae3e6d351e576276e439e7168117fd64696fd6014cb90c77b2f2cbaacd4fcc00/): 10,477 verified swaps, 2 pools, history from 25 Oct 2026
-- [NOT on TON](https://defi.wearetheartmakers.com/tokens/ton/0-2f956143c461769579baef2e32cc2d7bc18283f40d20bb03e432cd603ac33ffc/): 33,766 verified swaps, 4 pools, history from 04 Nov 2026
-- [REDO on TON](https://defi.wearetheartmakers.com/tokens/ton/0-59fdc69f3f20ebe4a513b3468dc61d194c3864a4464e3662c903648d1a52e6e0/): 10,903 verified swaps, 2 pools, history from 01 Dec 2026
-- [STON on TON](https://defi.wearetheartmakers.com/tokens/ton/0-3690254dc15b2297610cda60744a45f2b710aa4234b89adb630e99d79b01bd4f/): 9,821 verified swaps, 3 pools, history from 25 Oct 2026
-- [UTYA on TON](https://defi.wearetheartmakers.com/tokens/ton/0-5a0a05303a873a80708d967fe82736f4995b3bf581bbc18a1abe1fa8d48b5a9d/): 22,575 verified swaps, 4 pools, history from 05 Nov 2026
+- [ATF on TON](https://defi.wearetheartmakers.com/tokens/ton/0-0d716e395b44e9f756f3bc76b268f3bafba85fd4b9b85e5599e2b37a2f9a1f3d/): 116,775 verified swaps, 2 pools, history from 30 Nov 2026
+- [DOGS on TON](https://defi.wearetheartmakers.com/tokens/ton/0-afc49cb8786f21c87045b19ede78fc6b46c51048513f8e9a6d44060199c1bf0c/): 13,849 verified swaps, 4 pools, history from 30 Nov 2026
+- [EVAA on TON](https://defi.wearetheartmakers.com/tokens/ton/0-4a31f8d7fdafddb0e2e6fa3bb1c95672b453fbfca2a7cc6bfa274d6419cef681/): 166,138 verified swaps, 2 pools, history from 30 Nov 2026
+- [LOOT on TON](https://defi.wearetheartmakers.com/tokens/ton/0-8ce031330d514babb91a4a87505fef3ebbf685f4cf430ded4478f5acb8ca33a8/): 237,430 verified swaps, 1 pools, history from 30 Nov 2026
+- [MAJOR on TON](https://defi.wearetheartmakers.com/tokens/ton/0-ae3e6d351e576276e439e7168117fd64696fd6014cb90c77b2f2cbaacd4fcc00/): 10,495 verified swaps, 2 pools, history from 25 Oct 2026
+- [NOT on TON](https://defi.wearetheartmakers.com/tokens/ton/0-2f956143c461769579baef2e32cc2d7bc18283f40d20bb03e432cd603ac33ffc/): 34,109 verified swaps, 4 pools, history from 04 Nov 2026
+- [REDO on TON](https://defi.wearetheartmakers.com/tokens/ton/0-59fdc69f3f20ebe4a513b3468dc61d194c3864a4464e3662c903648d1a52e6e0/): 10,968 verified swaps, 2 pools, history from 01 Dec 2026
+- [STON on TON](https://defi.wearetheartmakers.com/tokens/ton/0-3690254dc15b2297610cda60744a45f2b710aa4234b89adb630e99d79b01bd4f/): 10,012 verified swaps, 3 pools, history from 25 Oct 2026
+- [UTYA on TON](https://defi.wearetheartmakers.com/tokens/ton/0-5a0a05303a873a80708d967fe82736f4995b3bf581bbc18a1abe1fa8d48b5a9d/): 22,701 verified swaps, 4 pools, history from 05 Nov 2026
 
 ## Links
 
