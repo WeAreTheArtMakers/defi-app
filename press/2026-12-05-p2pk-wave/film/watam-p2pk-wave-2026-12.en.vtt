@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:16.840
+Between the third and the fifth of December 2026, 8,450 bitcoin moved from 169 pay-to-public-key coins mined in 2009 and 2010, untouched for up to 17 years. We read every spending transaction.
+
+00:00:18.040 --> 00:00:32.848
+Each transaction spends exactly one 50 bitcoin coin. 163 of 169 are built the same way, and sweep dust that had been sent to the same key's address. That is a software pattern, not proof of a single owner.
+
+00:00:34.048 --> 00:00:47.944
+The coins moved in 69 blocks over three days. Every coin went to its own address, 169 in all, and 100 percent of the value now sits behind keys that are not on chain yet. None of it has moved again.
+
+00:00:49.144 --> 00:00:59.752
+Every movement is listed with its block, age, the dust it swept and where it went, linked to the transaction. The evidence file and a CSV are free to download and cite.
+
+00:01:00.952 --> 00:01:12.088
+What it does not mean: it is not evidence of an attack, and it does not identify anyone. Satoshi era means mined in 2009 and 2010, not owned by Satoshi.
+
+00:01:13.288 --> 00:01:21.688
+Our Movement Watch verifies every new block, proof of work, hash links and merkle root, and checks it against every unspent early coin.
+
+00:01:22.888 --> 00:01:29.080
+Migration Intelligence shows how each coin was moved, and whether its new key is hidden or exposed.
+
+00:01:30.280 --> 00:01:37.720
+Get the next movement by email, Telegram or a signed webhook, in the block it happens, for USD 49 a month.
+
+00:01:38.920 --> 00:01:43.480
+Verify before you trust. WATAM Intelligence.
+

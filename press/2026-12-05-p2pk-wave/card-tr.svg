@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Helvetica Neue, Arial, sans-serif">
+<rect width="1200" height="675" fill="#0b0d12"/>
+<text x="60" y="70" font-size="22" font-weight="700" letter-spacing="3" fill="#c4862a">WATAM INTELLIGENCE · BASIN BÜLTENİ · 5 ARALIK 2026</text>
+<text x="60" y="130" font-size="44" font-weight="800" fill="#fff">2009–2010 coinlerinden 9.000 BTC 3 günde taşındı</text>
+<text x="60" y="172" font-size="24" fill="#b5bccb">180 madencilik ödülü · ~17 yıl hareketsiz · 3 Temmuz 2013'ten beri en büyük gün · *13:46 UTC</text>
+<g transform="translate(0,140)"><rect x="90" y="341" width="150" height="79" rx="6" fill="#1f9fc4"/><text x="165" y="331" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">1.350 BTC</text><text x="165" y="460" text-anchor="middle" font-size="24" fill="#8b93a6">03.12</text><rect x="350" y="120" width="150" height="300" rx="6" fill="#1f9fc4"/><text x="425" y="110" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">5.150 BTC</text><text x="425" y="460" text-anchor="middle" font-size="24" fill="#8b93a6">04.12</text><rect x="610" y="274" width="150" height="146" rx="6" fill="#1f9fc4"/><text x="685" y="264" text-anchor="middle" font-size="30" font-weight="800" fill="#fff">2.500 BTC</text><text x="685" y="460" text-anchor="middle" font-size="24" fill="#8b93a6">05.12*</text></g>
+<g font-size="24" fill="#e8ebf2">
+<text x="900" y="300">174 / 180</text><text x="900" y="330" font-size="18" fill="#8b93a6">işlem aynı şekilde kurulmuş</text>
+<text x="900" y="390">180 / 180</text><text x="900" y="420" font-size="18" fill="#8b93a6">taşındığı yerde duruyor</text>
+<text x="900" y="480">0 BTC</text><text x="900" y="510" font-size="18" fill="#8b93a6">borsa benzeri adreslere</text>
+</g>
+<text x="60" y="640" font-size="20" fill="#8b93a6">Saldırı iddiası yok · sahip adı yok · kanıt: defi.wearetheartmakers.com/research/p2pk-wave-2026-12/tr</text>
+</svg>
