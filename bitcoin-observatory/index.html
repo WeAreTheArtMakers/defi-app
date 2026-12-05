@@ -177,6 +177,10 @@ main.ob{padding-top:0}
       <div class="ob-tbl" id="mvTbl" style="margin-top:14px"></div>
       <p class="ob-note" id="mvNote"></p>
       <p class="small">Feeds: <a href="https://app.wearetheartmakers.com/api/public/p2pk/movements" rel="noopener">JSON</a> · <a href="https://app.wearetheartmakers.com/api/public/p2pk/movements.atom" rel="noopener">Atom (RSS readers)</a>. Free while in beta. Large moves (100 BTC or more in a block) are also posted to our Telegram channel <a href="https://t.me/watam_intelligence" rel="noopener">@watam_intelligence</a>.</p>
+      <h3 style="margin:26px 0 6px" id="migration">Migration Intelligence: where did the moved coins go?</h3>
+      <p class="ob-note" style="margin:0 0 10px">For every movement we read the spending transaction: what else it swept, how it was built, and whether the destination keeps its public key hidden behind a hash (a hash-type address that has never spent) or exposed (P2PK, Taproot or an address that has already spent). A shared construction is a software pattern, not proof of a single owner.</p>
+      <div class="ob-tiles" id="mgTiles" aria-live="polite"></div>
+      <div class="ob-tbl" id="mgTbl" style="margin-top:12px"></div>
       <div class="ob-card" style="border-color:var(--c2)"><h3>Be told the block it happens: P2PK Movement Alert</h3>
         <p>The same verified events, pushed to you: one message per block by <b>email</b>, <b>Telegram</b> (a private chat or your team group) and/or <b>HTTPS webhook</b> signed with HMAC-SHA256, with your own minimum size and dormancy, confirmations, and a retraction message if a reorg replaces the block. <b>USD 49 for 30 days</b>, paid in USDC or USDT; alerts start within one business day of payment.</p>
         <div class="ob-ctas" style="margin:10px 0 14px"><a class="ob-btn primary" style="display:inline-flex" data-sym="P2PKALERT" href="https://app.wearetheartmakers.com/checkout?plan=p2pk_movement_alert">Get alerts · USD 49 / 30 days</a><a class="ob-btn" style="display:inline-flex" href="mailto:admin@wearetheartmakers.com?subject=P2PK%20Movement%20Alert%20question">Ask a question</a></div>
@@ -246,6 +250,17 @@ X-WATAM-Signature: sha256=&lt;HMAC-SHA256(secret, raw body)&gt;
       '<div class="ob-tile"><b>'+btc(f.watched_sats,0)+' BTC</b><small>still watched in '+n(f.watched_outputs)+' outputs</small></div>';
     $("mvTbl").innerHTML=ev.length?'<table><thead><tr><th>Block</th><th>Time (UTC)</th><th>BTC</th><th>Created</th><th>Dormant</th><th>Key</th><th>Spent by</th></tr></thead><tbody>'+
       ev.slice(0,25).map(function(e){var conf=f.tip_height-e.height+1;return "<tr><td>"+n(e.height)+" <small>("+conf+" conf.)</small></td><td>"+esc(e.block_time.replace("T"," ").slice(0,16))+"</td><td>"+btc(e.sats,8)+"</td><td>"+esc(e.created_date)+" · block "+n(e.created_height)+"</td><td>"+(e.dormant_days/365.25).toFixed(1)+' y</td><td>'+esc(e.key_fmt)+'</td><td><a href="https://mempool.space/tx/'+esc(e.spent_txid)+'" rel="noopener">'+short(e.spent_txid)+"</a></td></tr>"}).join("")+"</tbody></table>":"<p>No watched output has moved since the watch started.</p>";
+    var w=f.wave;
+    if(w&&w.enriched_movements){
+      var ks=w.destination_sats_by_key_status, dt=ks.hidden+ks.exposed+ks.unknown, fps=Object.keys(w.fingerprints);
+      $("mgTiles").innerHTML='<div class="ob-tile"><b>'+(dt?(100*ks.hidden/dt).toFixed(1):"0")+'%</b><small>of the moved value now sits behind a hidden key</small></div>'+
+        '<div class="ob-tile"><b>'+n(fps.length)+'</b><small>transaction construction'+(fps.length===1?"":"s")+' across '+n(w.enriched_movements)+' movements</small></div>'+
+        '<div class="ob-tile"><b>'+n(w.same_key_dust_inputs_swept)+'</b><small>dust inputs swept from the same keys\' addresses</small></div>'+
+        '<div class="ob-tile"><b>'+btc(w.destination_sats_moved_again,2)+' BTC</b><small>moved again after arriving (second hop)</small></div>';
+      $("mgTbl").innerHTML='<table><thead><tr><th>Construction (version · locktime · RBF · outputs · type)</th><th>Transactions</th><th>BTC</th><th>Blocks</th></tr></thead><tbody>'+
+        fps.map(function(k){var g=w.fingerprints[k];return "<tr><td><code>"+esc(k.replace(/\|/g," · "))+"</code></td><td>"+n(g.transactions)+"</td><td>"+btc(g.sats,2)+"</td><td>"+n(g.first_block)+(g.last_block!==g.first_block?"–"+n(g.last_block):"")+"</td></tr>"}).join("")+"</tbody></table>"+
+        (w.enriched_movements<w.of_movements?'<p class="small">'+n(w.of_movements-w.enriched_movements)+" movements are still being read.</p>":"");
+    }
     $("mvNote").textContent=(live?"Live feed, generated "+f.generated_at+". ":"Snapshot from "+f.generated_at+" (the live feed could not be reached). ")+f.coverage+" "+f.disclaimer;
   }
   fetch("https://app.wearetheartmakers.com/api/public/p2pk/movements",{credentials:"omit"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(f){mvRender(f,true)})
