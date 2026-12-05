@@ -244,7 +244,7 @@ main.pricing{padding:0}
 .site details.menu[open] summary::after{content:" \25B4"}
 .site details.menu nav.main{position:absolute;left:0;right:0;top:100%;z-index:30;display:flex;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:6px var(--gut) 12px}
 .site details.menu nav.main a{padding:11px 8px;font-size:15px}
-@media (max-width:1100px){.site nav.main.dk{display:none}.site details.menu{display:block}.site .signin{margin-left:0}}
+@media (max-width:1280px){.site nav.main.dk{display:none}.site details.menu{display:block}.site .signin{margin-left:0}}
 @media (max-width:480px){.site .in{gap:8px}.logo{height:26px}.site .signin{padding:7px 12px}}
 .sitefoot{border-top:1px solid var(--line);margin-top:0;background:var(--surface);color:var(--ink-3)}
 .sitefoot .in{max-width:var(--max);margin:0 auto;padding:30px var(--gut) 34px;display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
