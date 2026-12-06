@@ -1,0 +1,318 @@
+{
+ "generated_at": "2026-12-06T11:11:13+00:00",
+ "fork_copies": {
+  "bitcoin_cash": {
+   "coins": 256,
+   "unspent": 256,
+   "spent": 0,
+   "unverified": 0,
+   "checked_at": "2026-12-06T10:32:32+00:00",
+   "servers": [
+    "bch.loping.net",
+    "fulcrum.criptolayer.net"
+   ],
+   "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py"
+  },
+  "ecash": {
+   "coins": 256,
+   "unspent": 256,
+   "spent": 0,
+   "unverified": 0,
+   "checked_at": "2026-12-06T10:46:32+00:00"
+  },
+  "bitcoin_sv": {
+   "coins": 256,
+   "unspent": 256,
+   "spent": 0,
+   "unverified": 0,
+   "checked_at": "2026-12-06T10:46:32+00:00"
+  },
+  "bitcoin_gold": {
+   "status": "not checked: no public Bitcoin Gold index answered on 2026-12-06"
+  },
+  "other_forks_method": "The other fork copies of the moved coins: eCash (XEC, split from Bitcoin Cash in November 2020) and Bitcoin SV (BSV, split from Bitcoin Cash in November 2018). A coin unspent on Bitcoin Cash at those splits also exists on them, same outpoint, same key. eCash: two Fulcrum/Electrum servers of different operators (fulcrum.pepipierre.fr, electrum.bitcoinabc.org), utxo.get_info. BSV: sv.satoshi.io (ElectrumR, scripthash.listunspent of the P2PK script) and the WhatsOnChain API (script unspent list). Each server's chain is identified by a block hash after the split (they differ from Bitcoin Cash's). A status counts only when both sources agree. Writes forks/other_forks.json.",
+  "baseline_bch": {
+   "coins": 1768,
+   "bch_unspent": 611,
+   "bch_spent": 1157,
+   "unverified": 0
+  },
+  "baseline_bch_by_btc_spend_year": {
+   "2017": {
+    "coins": 518,
+    "bch_unspent": 50,
+    "bch_spent": 468,
+    "unverified": 0
+   },
+   "2018": {
+    "coins": 160,
+    "bch_unspent": 62,
+    "bch_spent": 98,
+    "unverified": 0
+   },
+   "2019": {
+    "coins": 87,
+    "bch_unspent": 51,
+    "bch_spent": 36,
+    "unverified": 0
+   },
+   "2020": {
+    "coins": 132,
+    "bch_unspent": 20,
+    "bch_spent": 112,
+    "unverified": 0
+   },
+   "2021": {
+    "coins": 246,
+    "bch_unspent": 59,
+    "bch_spent": 187,
+    "unverified": 0
+   },
+   "2022": {
+    "coins": 28,
+    "bch_unspent": 21,
+    "bch_spent": 7,
+    "unverified": 0
+   },
+   "2023": {
+    "coins": 40,
+    "bch_unspent": 16,
+    "bch_spent": 24,
+    "unverified": 0
+   },
+   "2024": {
+    "coins": 264,
+    "bch_unspent": 82,
+    "bch_spent": 182,
+    "unverified": 0
+   },
+   "2025": {
+    "coins": 85,
+    "bch_unspent": 85,
+    "bch_spent": 0,
+    "unverified": 0
+   },
+   "2026": {
+    "coins": 208,
+    "bch_unspent": 165,
+    "bch_spent": 43,
+    "unverified": 0
+   }
+  },
+  "baseline_method": "Baseline for forks/bch_check.py: of the 2009\u20132010 coinbase P2PK coins that were spent on BTC AFTER the August 2017 fork and BEFORE the December 2026 wave (ledger.sqlite, spent_height 478559..978788), how many are still unspent on Bitcoin Cash? Same two Fulcrum servers, same agreement rule. Writes forks/bch_baseline.json grouped by the year of the BTC spend."
+ },
+ "key_history": {
+  "keys": 256,
+  "keys_signed_before_wave": 0,
+  "method": "Did any key of the moved coins sign anything BEFORE the December 2026 wave? A key's signature appears on chain only when something locked to that key is spent. For each moved coin's public key we look for an earlier spend (block < 978,789) of anything locked to it: (1) any P2PK output of the same key in ledger.sqlite, and (2) the key's standard addresses \u2014 P2PKH of the key as stored, P2PKH and P2WPKH of its compressed form \u2014 via the Esplora address index of mempool.space; any earlier spend found is re-checked on blockstream.info. No earlier spend = no earlier signature by that key exists on chain, so the key cannot have been recovered from a flawed old signature (e.g. a reused nonce): the first signatures are the wave's own. Writes forks/key_history.json.",
+  "note": "Corrected 2026-12-06: the wave began at block 978,573 (1 Dec); an earlier spend counts only if it is not one of the wave's own transactions and precedes the coin's own spend. Each key locks exactly one P2PK output. Not checked: P2SH-wrapped and Taproot forms."
+ },
+ "signatures": {
+  "wave": {
+   "signatures": 256,
+   "unparsed": 0,
+   "low_r": 126,
+   "low_s": 256,
+   "sighash": {
+    "0x1": 256
+   },
+   "sig_len": {
+    "70": 127,
+    "71": 129
+   },
+   "repeated_r_values": 0
+  },
+  "baseline_2024_2025": {
+   "signatures": 557,
+   "unparsed": 0,
+   "low_r": 500,
+   "low_s": 557,
+   "sighash": {
+    "0x1": 557
+   },
+   "sig_len": {
+    "69": 4,
+    "70": 496,
+    "71": 57
+   },
+   "repeated_r_values": 0
+  },
+  "method": "For every moved coin, the spending transaction is fetched raw from mempool.space and accepted only if its double-SHA-256 equals the txid (the bytes are self-verifying). The input that spends the P2PK coin carries one DER signature. We record: its length, whether R is \"low\" (R < 2^255, i.e. a 32-byte R with no padding byte \u2014 Bitcoin Core since 0.17 grinds nonces until R is low, so low R on every signature is a software fingerprint; independent random nonces give low R about half the time), low S (a relay policy rule, expected everywhere), the sighash type, and whether any R value repeats (a repeated R with the same key would leak the key). The same is measured for the 2024\u20132025 P2PK spends in ledger.sqlite. Writes forks/sig_fingerprint.json."
+ },
+ "construction": {
+  "wave_dominant": {
+   "version": 1,
+   "locktime_zero": true,
+   "rbf": true,
+   "outputs": 1,
+   "output_types": "p2wsh"
+  },
+  "wave": {
+   "coins": 258,
+   "transactions": 258,
+   "coins_with_wave_construction": 252,
+   "low_r": 127
+  },
+  "earlier_2025_2026": {
+   "coins": 179,
+   "transactions": 137,
+   "with_wave_construction": 0,
+   "low_r": 179
+  },
+  "by_month": {
+   "2025-02": {
+    "coins": 1,
+    "transactions": 1,
+    "coins_with_wave_construction": 0,
+    "low_r": 1
+   },
+   "2025-03": {
+    "coins": 13,
+    "transactions": 13,
+    "coins_with_wave_construction": 0,
+    "low_r": 13
+   },
+   "2025-04": {
+    "coins": 11,
+    "transactions": 11,
+    "coins_with_wave_construction": 0,
+    "low_r": 11
+   },
+   "2025-05": {
+    "coins": 16,
+    "transactions": 16,
+    "coins_with_wave_construction": 0,
+    "low_r": 16
+   },
+   "2025-06": {
+    "coins": 1,
+    "transactions": 1,
+    "coins_with_wave_construction": 0,
+    "low_r": 1
+   },
+   "2025-07": {
+    "coins": 25,
+    "transactions": 22,
+    "coins_with_wave_construction": 0,
+    "low_r": 25
+   },
+   "2025-08": {
+    "coins": 16,
+    "transactions": 16,
+    "coins_with_wave_construction": 0,
+    "low_r": 16
+   },
+   "2025-12": {
+    "coins": 2,
+    "transactions": 2,
+    "coins_with_wave_construction": 0,
+    "low_r": 2
+   },
+   "2026-01": {
+    "coins": 40,
+    "transactions": 1,
+    "coins_with_wave_construction": 0,
+    "low_r": 40
+   },
+   "2026-02": {
+    "coins": 1,
+    "transactions": 1,
+    "coins_with_wave_construction": 0,
+    "low_r": 1
+   },
+   "2026-04": {
+    "coins": 16,
+    "transactions": 16,
+    "coins_with_wave_construction": 0,
+    "low_r": 16
+   },
+   "2026-07": {
+    "coins": 1,
+    "transactions": 1,
+    "coins_with_wave_construction": 0,
+    "low_r": 1
+   },
+   "2026-08": {
+    "coins": 1,
+    "transactions": 1,
+    "coins_with_wave_construction": 0,
+    "low_r": 1
+   },
+   "2026-09": {
+    "coins": 32,
+    "transactions": 32,
+    "coins_with_wave_construction": 0,
+    "low_r": 32
+   },
+   "2026-11": {
+    "coins": 3,
+    "transactions": 3,
+    "coins_with_wave_construction": 0,
+    "low_r": 3
+   },
+   "wave": {
+    "coins": 258,
+    "transactions": 258,
+    "coins_with_wave_construction": 252,
+    "low_r": 127
+   }
+  },
+  "method": "For every spend of a 2009\u20132010 coinbase P2PK coin from 2025-01-01 until the wave (ledger.sqlite) and for every wave spend (watch/state.json), the raw spending transaction is fetched from mempool.space and accepted only when its hash equals the txid. Its construction is read from the bytes: version, locktime zero or not, RBF signalled, number of inputs, number and types of outputs, plus the P2PK input's signature fingerprint (low R, sighash). Months are compared on the share of transactions with the wave's dominant construction. Shared construction is a software pattern, not proof of a single owner. Writes forks/construction_link.json."
+ },
+ "software_defaults": [
+  {
+   "software": "Bitcoin Core",
+   "tx_version": 2,
+   "locktime": "set to the current height (anti-fee-sniping)",
+   "low_r_grinding": true,
+   "sources": [
+    "https://github.com/bitcoin/bitcoin/blob/master/src/primitives/transaction.h (CURRENT_VERSION{2})",
+    "https://github.com/bitcoin/bitcoin/blob/master/src/wallet/spend.cpp (DiscourageFeeSniping)",
+    "https://github.com/bitcoin/bitcoin/blob/master/src/key.cpp (Grind for low R)"
+   ]
+  },
+  {
+   "software": "Electrum",
+   "tx_version": 2,
+   "low_r_grinding": true,
+   "sources": [
+    "https://github.com/spesmilo/electrum/blob/master/electrum/transaction.py (self._version = 2)",
+    "https://github.com/spesmilo/electrum-ecc/blob/master/src/electrum_ecc/__init__.py (ENABLE_ECDSA_R_VALUE_GRINDING = True)"
+   ]
+  },
+  {
+   "software": "btcd (Go library)",
+   "tx_version": 1,
+   "low_r_grinding": false,
+   "sources": [
+    "https://github.com/btcsuite/btcd/blob/master/wire/msgtx.go (TxVersion = 1)"
+   ]
+  },
+  {
+   "software": "bitcoinjs-lib Transaction + ecpair (JavaScript library)",
+   "tx_version": 1,
+   "low_r_grinding": false,
+   "sources": [
+    "https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/ts_src/transaction.ts (version: number = 1; Psbt sets 2)",
+    "https://github.com/bitcoinjs/ecpair/blob/master/ts_src/ecpair.ts (lowR = false)"
+   ]
+  },
+  {
+   "software": "python-bitcoinlib",
+   "tx_version": 1,
+   "locktime": "0",
+   "low_r_grinding": false,
+   "sources": [
+    "https://github.com/petertodd/python-bitcoinlib/blob/master/bitcoin/core/__init__.py (nLockTime=0, nVersion=1)"
+   ]
+  }
+ ],
+ "reading": [
+  "No key of the moved coins had signed anything on chain before the wave, so no key could have been recovered from a flawed earlier signature.",
+  "The wave's signatures contain no repeated R value.",
+  "The wave's transactions do not match the default output of Bitcoin Core or Electrum (version 2, low-R grinding); they match the defaults of low-level libraries (version 1, locktime 0, no low-R grinding). Several libraries share these defaults, so no single one is named.",
+  "None of the 2025\u20132026 earlier movers used the wave's construction, and all of them ground low R: the wave is a different signer.",
+  "The fork copies (BCH, XEC, BSV) are untouched. Whoever signed on BTC could also sign them; untouched copies fit a holder who has not claimed them and do not identify who holds the keys.",
+  "None of this is evidence of an attack or identifies anyone."
+ ]
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cross-Chain Forensics: who moved the 2009–2010 coins, and with what? | WATAM Research</title>
+<meta name="description" content="256 keys, 0 earlier signatures; a library-built signer, not Bitcoin Core or Electrum; the BCH, XEC and BSV copies untouched. Evidence file included.">
+<link rel="canonical" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/">
+<link rel="alternate" hreflang="en" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/">
+<link rel="alternate" hreflang="tr" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/tr/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WATAM DeFi Intelligence">
+<meta property="og:url" content="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/">
+<meta property="og:title" content="Cross-Chain Forensics: who moved the 2009–2010 coins, and with what? | WATAM Research">
+<meta property="og:description" content="256 keys, 0 earlier signatures; a library-built signer, not Bitcoin Core or Electrum; the BCH, XEC and BSV copies untouched. Evidence file included.">
+<meta property="og:image" content="https://defi.wearetheartmakers.com/bitcoin-observatory/og-bitcoin-observatory.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Cross-Chain Forensics: who moved the 2009\u20132010 coins, and with what? | WATAM Research", "description": "256 keys, 0 earlier signatures; a library-built signer, not Bitcoin Core or Electrum; the BCH, XEC and BSV copies untouched. Evidence file included.", "url": "https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/", "inLanguage": "en", "creator": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-12-06T11:11:13+00:00", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/forensics.json"}]}</script>
+<style>
+.fx-hero{background:radial-gradient(1000px 480px at 80% -20%,rgba(196,134,42,.18),transparent 60%),#0b0d12;color:#e8ebf2;border-bottom:1px solid #1a1e29}
+.fx-hero .wrap{padding-top:56px;padding-bottom:44px}.fx-k{color:#38d3f0;font-weight:700;letter-spacing:.16em;font-size:12.5px;text-transform:uppercase;margin:0 0 12px}
+.fx-hero h1{font:800 clamp(30px,4.4vw,54px)/1.06 var(--display);margin:0 0 14px;color:#fff;letter-spacing:-.02em}.fx-sub{color:#b5bccb;font-size:clamp(16px,1.5vw,19px);max-width:72ch;margin:0}
+.fx-tiles{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));margin:26px 0 0}@media(min-width:900px){.fx-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fx-tiles div{border:1px solid #2b3142;border-radius:14px;padding:14px 16px;background:rgba(18,21,29,.8)}.fx-tiles b{display:block;font:800 clamp(22px,2.6vw,32px)/1.05 var(--display);color:#fff}.fx-tiles small{color:#8b93a6;font-size:13px}
+.fx-sec{padding:46px 0;border-bottom:1px solid var(--line-soft)}.fx-sec.alt{background:var(--bg-2)}.fx-sec h2{margin-top:0}
+.fx-q{border-left:3px solid #c4862a;padding:4px 0 4px 16px;color:var(--ink-2);font-style:italic;max-width:78ch}
+.fx-tbl{overflow:auto;border:1px solid var(--line);border-radius:12px}.fx-tbl table{border-collapse:collapse;width:100%;font-size:13.5px}
+.fx-tbl th,.fx-tbl td{padding:8px 10px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}.fx-tbl tr.hl td{background:rgba(56,211,240,.08);font-weight:600}
+.fx-chart{width:100%;max-width:680px;height:auto;margin:10px 0}.fx-chart .fx-b{fill:#38d3f0}.fx-chart .fx-l,.fx-chart .fx-v{fill:var(--ink,#e8ebf2);font-size:13px}
+.fx-chart .fx-50{stroke:#8b93a6;stroke-dasharray:4 4}.fx-chart .fx-n{fill:#8b93a6;font-size:11.5px}
+.small{font-size:13px;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="top"><div class="in"><a class="brand" href="/" aria-label="WATAM DeFi Intelligence"><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg1)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg></a><nav class="main dk" aria-label="Main"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav><details class="menu"><summary>Menu</summary><nav class="main" aria-label="Menu"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav></details><a class="btn primary signin" href="https://app.wearetheartmakers.com/login">Sign in</a></div></header>
+
+<main id="main">
+  <section class="fx-hero"><div class="wrap">
+    <p class="fx-k">WATAM Research · Cross-Chain Forensics · 2026-12-06 11:11 UTC</p>
+    <h1>Who moved the 2009–2010 coins, and with what?</h1>
+    <p class="fx-sub">A reader asked whether the Bitcoin Cash copies of the moved coins had stayed put, and what that says about who signed.
+      We checked every coin on four chains, read every signature, and compared the wave with everyone who moved such coins before it.</p>
+    <div class="fx-tiles">
+      <div><b>0 / 256</b><small>keys that had signed anything before the wave</small></div>
+      <div><b>0</b><small>repeated nonces (R values) in the wave's 256 signatures</small></div>
+      <div><b>0 / 179</b><small>earlier 2025–2026 movers using the wave's construction</small></div>
+      <div><b>256 / 256</b><small>Bitcoin Cash copies still unspent (also XEC 256, BSV 256)</small></div>
+    </div>
+  </div></section>
+
+  <section class="fx-sec"><div class="wrap">
+    <h2 id="question">The question</h2>
+    <p class="fx-q">"If those BCH outputs are still unspent, is that evidence of a deliberate BTC-only migration by the holder, or equally consistent
+      with someone who obtained the keys, for example through a weakness in an old signature, and left the BCH untouched? Is there on-chain
+      evidence that helps distinguish the two?" (a reader, 6 December 2026, paraphrased)</p>
+    <p>No on-chain fact can say who holds a key. But three checks narrow what is possible.</p>
+  </div></section>
+
+  <section class="fx-sec alt"><div class="wrap">
+    <h2 id="keys">1. Could the keys have leaked from old signatures? No.</h2>
+    <p>A key's signature appears on chain only when something locked to it is spent. We looked for any spend before each coin moved: the coin's
+      own P2PK output and the key's standard addresses (P2PKH of the key as stored, P2PKH and P2WPKH of its compressed form), on two Esplora
+      operators. <b>0 of 256 keys</b> had signed anything before their coin moved. With no earlier signature, there is nothing a nonce
+      flaw could have leaked: the first signatures by these keys are the wave's own, and those contain <b>0</b> repeated R
+      values. What remains possible is the owner signing, or someone deriving the key from the exposed public key alone, which no public
+      technique can do today.</p>
+    <p class="small">Not checked: P2SH-wrapped and Taproot forms of the keys. Each key locks exactly one P2PK output.</p>
+  </div></section>
+
+  <section class="fx-sec"><div class="wrap">
+    <h2 id="software">2. Who signed: the software fingerprint</h2>
+    <p><b>252 of 258</b> wave transactions share one construction: version 1,
+      locktime 0, replace-by-fee signalled, one P2WSH output. Only <b>126 of 256</b> signatures
+      (49%) have a "low R", what independent random nonces give. Bitcoin Core and Electrum grind every
+      signature to low R and build version-2 transactions, so neither produced the wave with its default settings. Low-level libraries
+      default to exactly the wave's settings. Several share them, so we name none.</p>
+    <svg viewBox="0 0 640 172" role="img" class="fx-chart" aria-label="Share of low-R signatures"><text x="0" y="29" class="fx-l">December 2026 wave</text><rect x="210" y="14" width="176.4" height="22" rx="4" class="fx-b"><title>126 of 256</title></rect><text x="394.4" y="30" class="fx-v">49%</text><text x="0" y="75" class="fx-l">2025–2026 earlier movers</text><rect x="210" y="60" width="360.0" height="22" rx="4" class="fx-b"><title>179 of 179</title></rect><text x="578.0" y="76" class="fx-v">100%</text><text x="0" y="121" class="fx-l">2024–2025 P2PK spends</text><rect x="210" y="106" width="324.0" height="22" rx="4" class="fx-b"><title>500 of 557</title></rect><text x="542.0" y="122" class="fx-v">90%</text><line x1="390.0" x2="390.0" y1="6" y2="146" class="fx-50"/><text x="394.0" y="164" class="fx-n">50% = random nonces, no grinding</text></svg>
+    <div class="fx-tbl"><table><thead><tr><th>Software (default settings)</th><th>Tx version</th><th>Grinds low R</th><th>Source code</th></tr></thead>
+      <tbody><tr class="hl"><td>The wave (252 transactions)</td><td>1</td><td>no (49% low R)</td><td class=small>measured</td></tr><tr><td>Bitcoin Core</td><td>2</td><td>yes</td><td class=small>https://github.com/bitcoin/bitcoin/blob/master/src/primitives/transaction.h (CURRENT_VERSION{2})<br>https://github.com/bitcoin/bitcoin/blob/master/src/wallet/spend.cpp (DiscourageFeeSniping)<br>https://github.com/bitcoin/bitcoin/blob/master/src/key.cpp (Grind for low R)</td></tr><tr><td>Electrum</td><td>2</td><td>yes</td><td class=small>https://github.com/spesmilo/electrum/blob/master/electrum/transaction.py (self._version = 2)<br>https://github.com/spesmilo/electrum-ecc/blob/master/src/electrum_ecc/__init__.py (ENABLE_ECDSA_R_VALUE_GRINDING = True)</td></tr><tr><td>btcd (Go library)</td><td>1</td><td>no</td><td class=small>https://github.com/btcsuite/btcd/blob/master/wire/msgtx.go (TxVersion = 1)</td></tr><tr><td>bitcoinjs-lib Transaction + ecpair (JavaScript library)</td><td>1</td><td>no</td><td class=small>https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/ts_src/transaction.ts (version: number = 1; Psbt sets 2)<br>https://github.com/bitcoinjs/ecpair/blob/master/ts_src/ecpair.ts (lowR = false)</td></tr><tr><td>python-bitcoinlib</td><td>1</td><td>no</td><td class=small>https://github.com/petertodd/python-bitcoinlib/blob/master/bitcoin/core/__init__.py (nLockTime=0, nVersion=1)</td></tr></tbody></table></div>
+  </div></section>
+
+  <section class="fx-sec alt"><div class="wrap">
+    <h2 id="earlier">3. The same operation as earlier movers? No.</h2>
+    <p>From January 2025 until the wave, 179 early coinbase P2PK coins moved in 137 transactions. <b>None</b> used the
+      wave's construction, and <b>all 179</b> signatures had low R, the mark of standard wallets. The wave is a new signer that
+      appeared in December 2026, not the continuation of the 2025 moves.</p>
+  </div></section>
+
+  <section class="fx-sec"><div class="wrap">
+    <h2 id="forks">4. The fork copies: untouched on every chain we could read</h2>
+    <div class="fx-tbl"><table><thead><tr><th>Chain (split)</th><th>Copies of the moved coins</th><th>Still unspent</th></tr></thead><tbody>
+      <tr><td>Bitcoin Cash (2017, from BTC)</td><td>256</td><td><b>256</b></td></tr>
+      <tr><td>eCash (2020, from BCH)</td><td>256</td><td><b>256</b></td></tr>
+      <tr><td>Bitcoin SV (2018, from BCH)</td><td>256</td><td><b>256</b></td></tr>
+      <tr><td>Bitcoin Gold (2017, from BTC)</td><td colspan=2 class=small>not checked: no public Bitcoin Gold index answered on 2026-12-06</td></tr>
+    </tbody></table></div>
+    <p>A BTC signature cannot be replayed on these chains (their signatures commit to a fork ID), so moving a copy needs a new signature from the
+      same key, and whoever signed on BTC could sign there too. For comparison, of 1,768 early coins spent on BTC after 2017 and
+      before the wave, 1,157 have had their BCH spent too; of the 85 moved in 2025, 85
+      still have it. Untouched copies fit a holder who has not claimed them; they cannot tell who holds the keys.</p>
+  </div></section>
+
+  <section class="fx-sec alt"><div class="wrap">
+    <h2 id="notmean">What it does not mean</h2>
+    <ul>
+      <li>It is not evidence of an attack and it identifies no one. "Satoshi-era" means created in 2009–2010, not owned by Satoshi.</li>
+      <li>A shared construction is a software pattern, not proof of a single owner.</li>
+      <li>No public quantum computer can derive a key from a public key today; the exposure of these keys is why they are watched.</li>
+    </ul>
+    <p>Data: <a href="forensics.json">forensics.json</a> (every number on this page, with methods, servers and source-code references) ·
+      the live <a href="/research/p2pk-wave-2026-12/">research note</a> · <a href="/bitcoin-observatory/">Bitcoin Observatory</a>. Free to quote with attribution
+      (CC BY 4.0). The next move of these coins: <a href="https://t.me/watam_intelligenceBot?start=trial">7-day free Telegram alert</a>.</p>
+  </div></section>
+<style>.xr{padding:40px 0 48px;border-top:1px solid var(--line-soft,#232838)}.xr h2{margin:0 0 14px;font-size:22px}.xr .g{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.xr a.c{display:block;border:1px solid var(--line,#2b3142);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink,inherit);background:var(--bg-2,transparent);transition:border-color .15s}.xr a.c:hover,.xr a.c:focus-visible{border-color:#38d3f0}.xr .t{font-size:11px;font-weight:800;letter-spacing:.12em;color:#38d3f0}.xr b{display:block;margin:4px 0;font-size:16px}.xr span.l{color:var(--ink-2,#8b93a6);font-size:14px;line-height:1.4}</style><section class="xr" aria-label="Continue exploring"><div class="wrap"><h2>Continue exploring</h2><div class="g"><a class="c" href="/research/p2pk-wave-2026-12/"><span class="t">DATA</span><b>Research: the December 2026 wave</b><span class="l">9,000 BTC of 2009–2010 coins moved. Where did they go?</span></a><a class="c" href="/bitcoin-observatory/"><span class="t">LIVE</span><b>Bitcoin Observatory</b><span class="l">Every early Bitcoin coin since 2009, live, block by block.</span></a><a class="c" href="https://t.me/watam_intelligenceBot?start=trial" rel="noopener"><span class="t">TRY</span><b>Movement alerts, 7 days free</b><span class="l">The next early-coin move in your Telegram, in the block it happens.</span></a><a class="c" href="/quantum-check/"><span class="t">FREE</span><b>Quantum Exposure Check</b><span class="l">Is your Bitcoin or Ethereum address exposed? Free, in your browser.</span></a><a class="c" href="/quantum-readiness/"><span class="t">USD 490</span><b>Quantum Readiness Assessment</b><span class="l">Your whole treasury: exposed keys, multisig signers, what to move first. USD 490.</span></a><a class="c" href="/press/"><span class="t">PRESS</span><b>Press releases</b><span class="l">Monthly releases in plain language, charts and media kit.</span></a></div></div></section>
+</main><script src="/assets/hit.js" defer></script>
+<footer class="sitefoot"><div class="in"><div><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg><p>WATAM Intelligence measures public market data and publishes verifiable aggregates.</p><p>Independent analytics; not affiliated with the projects or exchanges listed. Token and network names are trademarks of their owners. Informational, not investment advice.</p></div><ul><li><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a></li><li><a href="https://app.wearetheartmakers.com/tr-atlas">Türkiye Stress Atlas</a></li><li></li><li><a href="https://app.wearetheartmakers.com/platform">Data platform</a></li><li><a href="/tokens/">Token catalog</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="mailto:admin@wearetheartmakers.com">Contact: admin@wearetheartmakers.com</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/legal/">Legal</a></li></ul><div class="legal"><span>© 2026 WATAM Intelligence</span><span>Not investment advice</span></div></div></footer>
+</body>
+</html>
