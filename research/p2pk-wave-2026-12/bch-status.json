@@ -1,0 +1,2320 @@
+{
+ "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
+ "generated_at": "2026-12-06T10:32:32+00:00",
+ "servers": [
+  "bch.loping.net",
+  "fulcrum.criptolayer.net"
+ ],
+ "bch_tip_height": 980507,
+ "coins": 256,
+ "agreed": 256,
+ "bch_unspent": 256,
+ "bch_spent": 0,
+ "unverified": 0,
+ "rows": [
+  {
+   "outpoint": "4300cd7ccae53d2c7c8716fad1210aca6c1c26c8802eb78d623324392be1cfa3:0",
+   "btc_spent_height": 978999,
+   "btc_block_time": "2026-12-06T10:31:07Z",
+   "created_height": 33802,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "a20829de15d593da0557d6a7be0294cfbbe8f22d3d727a01f80e9f359f566627:0",
+   "btc_spent_height": 978997,
+   "btc_block_time": "2026-12-06T10:11:41Z",
+   "created_height": 30317,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "b3bfe73ab679ac471115d8959ae0ae6073d372645b9696f0a39525c824d5dd6f:0",
+   "btc_spent_height": 978995,
+   "btc_block_time": "2026-12-06T09:58:54Z",
+   "created_height": 31724,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "448f2a72c78a2196bb362c8fa7ee722ee52f1581ee64db8eb28ad285aac07d0b:0",
+   "btc_spent_height": 978994,
+   "btc_block_time": "2026-12-06T09:45:18Z",
+   "created_height": 33276,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c9adef98d029c49cd1a0b3e684c4e96892d1ba5ec7b6cedab800cce8e851481b:0",
+   "btc_spent_height": 978992,
+   "btc_block_time": "2026-12-06T09:07:32Z",
+   "created_height": 32134,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d5d477b6b699dc3c67dd690371ebaccfb296623a4b8df3bfb87a2cbb5594eea2:0",
+   "btc_spent_height": 978992,
+   "btc_block_time": "2026-12-06T09:07:32Z",
+   "created_height": 33335,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "940fc5e5e7971310639792c21dfb607ce09bd2dbc7eb34a09735c4662e032e1d:0",
+   "btc_spent_height": 978990,
+   "btc_block_time": "2026-12-06T08:21:10Z",
+   "created_height": 29930,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "05f97486dc72d44696ea76bf51f409bb343e6af444de8279fb394031facab146:0",
+   "btc_spent_height": 978990,
+   "btc_block_time": "2026-12-06T08:21:10Z",
+   "created_height": 30172,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "8c07216b27b9b5139eaf21769cf766f5aec9843f0bb4eda9f53f5de6f7857447:0",
+   "btc_spent_height": 978989,
+   "btc_block_time": "2026-12-06T08:06:57Z",
+   "created_height": 32529,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "36562330759aa0bf7c35f58641cb12ced2dbe90e2f5d40b418c311fd2f3b9828:0",
+   "btc_spent_height": 978988,
+   "btc_block_time": "2026-12-06T08:03:37Z",
+   "created_height": 30874,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "8eaa36d2f36986433cafb0d6af2b4917d2376276c676fb8e59b5fa9f0db4bd56:0",
+   "btc_spent_height": 978988,
+   "btc_block_time": "2026-12-06T08:03:37Z",
+   "created_height": 30145,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "9b550512314265139a6befa8a9704e23827cebd71a8ddb6e6b272d1595a7593d:0",
+   "btc_spent_height": 978987,
+   "btc_block_time": "2026-12-06T07:59:08Z",
+   "created_height": 33659,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "e7f0852737b140574f99793d7853b31679803c263eea8f40be1e15cb99e7fa56:0",
+   "btc_spent_height": 978987,
+   "btc_block_time": "2026-12-06T07:59:08Z",
+   "created_height": 33708,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "8477d0548ab2ecbd18d4f1e386b3409e60ed1081bded1666a21826c09e701c0e:0",
+   "btc_spent_height": 978985,
+   "btc_block_time": "2026-12-06T07:42:23Z",
+   "created_height": 30531,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c5497d669fcf681b8f037465598ce90e2aaf5611d9ca2fc268c11a8b7ec50618:0",
+   "btc_spent_height": 978984,
+   "btc_block_time": "2026-12-06T07:31:23Z",
+   "created_height": 30288,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "53fcdec67923a69a43d904c6aa9fb1fc31da88077fb206fa873774d95196c72b:0",
+   "btc_spent_height": 978982,
+   "btc_block_time": "2026-12-06T06:59:11Z",
+   "created_height": 31510,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "431205a1e16aead1cd22cfd46f30342c830ab7294b2343d1dc5c4540813f63b3:0",
+   "btc_spent_height": 978981,
+   "btc_block_time": "2026-12-06T06:44:18Z",
+   "created_height": 32537,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "680c6154cbbaa527caaa35a3d221311caa77467caf5ac1cd08d23dc5af530aa2:0",
+   "btc_spent_height": 978979,
+   "btc_block_time": "2026-12-06T06:04:08Z",
+   "created_height": 32432,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "53f7d335bfa89e18cd33863ded09650e048052f8caf33dceef9475797606f7b1:0",
+   "btc_spent_height": 978976,
+   "btc_block_time": "2026-12-06T05:27:48Z",
+   "created_height": 30930,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "85cd6d8d3be979483ef8aa25ba9954eb167a37381a1f9aa941134b587f1e5e48:0",
+   "btc_spent_height": 978976,
+   "btc_block_time": "2026-12-06T05:27:48Z",
+   "created_height": 33911,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "900b889a52e3615d8da2c3cc837e7d723ff9524edcae166984131031b94f260b:0",
+   "btc_spent_height": 978974,
+   "btc_block_time": "2026-12-06T05:13:14Z",
+   "created_height": 33408,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "07d3cbc41d811b613106d3b7f4aaa08736ae654d08258f539f587e6a24576b77:0",
+   "btc_spent_height": 978974,
+   "btc_block_time": "2026-12-06T05:13:14Z",
+   "created_height": 33754,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "2246ba64c360717f4215be370eb0bf1e70b43575d085eae06a0b75c6e99ace82:0",
+   "btc_spent_height": 978973,
+   "btc_block_time": "2026-12-06T05:02:06Z",
+   "created_height": 31040,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "ccf483bb0b6effdf791713e94724a6371787c6bcd4ea145093ae26d9c7cf1d73:0",
+   "btc_spent_height": 978964,
+   "btc_block_time": "2026-12-06T03:45:53Z",
+   "created_height": 33753,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "f2a68c8de25eea665e5c9558758d0e2f1b7625f8e1a723641fa4f175861a8d72:0",
+   "btc_spent_height": 978964,
+   "btc_block_time": "2026-12-06T03:45:53Z",
+   "created_height": 33399,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6e9bf9b0aca011493772e327aee1711bbae596a760e8ed011829422ad9a9f71f:0",
+   "btc_spent_height": 978960,
+   "btc_block_time": "2026-12-06T03:24:12Z",
+   "created_height": 30731,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d1e99b436e60861688b43efe10fe1a2295700ecbcb46df0645cc9a9d32a2293c:0",
+   "btc_spent_height": 978960,
+   "btc_block_time": "2026-12-06T03:24:12Z",
+   "created_height": 31264,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "1927d88bdf21c6f8360d866880931ef24988c4b2c3895944333588c732e8fa6d:0",
+   "btc_spent_height": 978959,
+   "btc_block_time": "2026-12-06T02:50:32Z",
+   "created_height": 33119,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5ee215ccf802dcb160a82d7b9ada3b466c820b02b223d8f45dacd6d1df2fea5d:0",
+   "btc_spent_height": 978958,
+   "btc_block_time": "2026-12-06T02:41:38Z",
+   "created_height": 33669,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5d5e49e6875420c1e039ead02b81de7aa49568f23ded75f83e10dd8033c618a8:0",
+   "btc_spent_height": 978957,
+   "btc_block_time": "2026-12-06T02:40:28Z",
+   "created_height": 32477,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d18d18266b1be597da969bbccb0f0d813ecb2b1389174463d81d62fcaa07d051:0",
+   "btc_spent_height": 978955,
+   "btc_block_time": "2026-12-06T02:18:09Z",
+   "created_height": 30513,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "f2c82f4b480655160674e28894c51c083ff29a1575321d40fbc76bd76545e962:0",
+   "btc_spent_height": 978955,
+   "btc_block_time": "2026-12-06T02:18:09Z",
+   "created_height": 30141,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "1527a6dfacf973f01b9b80cef55c1fec2c81416c1faa76cbbe4c37ead9bec492:0",
+   "btc_spent_height": 978954,
+   "btc_block_time": "2026-12-06T01:51:45Z",
+   "created_height": 32994,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "a28db46d01e7fb9ef785691d231e76086333999f0dde078e9da1e5bac4264507:0",
+   "btc_spent_height": 978953,
+   "btc_block_time": "2026-12-06T01:34:06Z",
+   "created_height": 32226,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c0878b7127f3c1c3ae47d5afbc16fa52c8193a8cf87495431fb47bf63daac600:0",
+   "btc_spent_height": 978953,
+   "btc_block_time": "2026-12-06T01:34:06Z",
+   "created_height": 32362,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d8ddd40c3df0a850626ceab895a5f4d475fa39135616018f3a17208c85430257:0",
+   "btc_spent_height": 978951,
+   "btc_block_time": "2026-12-06T01:00:53Z",
+   "created_height": 32661,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "0c3e692cc0a96cdc469115000918a77856bd2963a2a26371c2860469ef761041:0",
+   "btc_spent_height": 978947,
+   "btc_block_time": "2026-12-06T00:30:50Z",
+   "created_height": 30790,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "da1c5618b1a3c0f654f834eadcd6dc9bfac9e9c9620dd8314f7c2255b78bc353:0",
+   "btc_spent_height": 978944,
+   "btc_block_time": "2026-12-06T00:04:57Z",
+   "created_height": 30886,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "7f44ce363e12f95aa050c56be7f34c5929a8bc3ec4ff3c0c6098c1cf89b91d8f:0",
+   "btc_spent_height": 978944,
+   "btc_block_time": "2026-12-06T00:04:57Z",
+   "created_height": 32031,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "a7908df51db89b49846a1cc09b005039ccfbb3f6f9f7d2064d806e06fda35e69:0",
+   "btc_spent_height": 978942,
+   "btc_block_time": "2026-12-05T23:32:48Z",
+   "created_height": 32065,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "a09ce9694d0bd4bd657c46b94620a366b4a26b4b2f3834fe276f4dbc914ad76d:0",
+   "btc_spent_height": 978941,
+   "btc_block_time": "2026-12-05T23:30:38Z",
+   "created_height": 31852,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d81213c7579c14478b3bd1a9aff83a9e665440045f8ca542a618c4eec2a43539:0",
+   "btc_spent_height": 978939,
+   "btc_block_time": "2026-12-05T23:19:06Z",
+   "created_height": 30150,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "b3a6e794130657d5009167b1871f1501b5f92adbc8c69a7e160c6ad458984952:0",
+   "btc_spent_height": 978938,
+   "btc_block_time": "2026-12-05T23:11:07Z",
+   "created_height": 33632,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "2fdc63733cc31625d229e350f96d4b5028d88c818b564a16e31379efc216d665:0",
+   "btc_spent_height": 978938,
+   "btc_block_time": "2026-12-05T23:11:07Z",
+   "created_height": 30384,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6d586224a5ecbb87c8ac26adac3ad24f9baa719f2ba5a56431b7fee935fa706d:0",
+   "btc_spent_height": 978937,
+   "btc_block_time": "2026-12-05T23:04:22Z",
+   "created_height": 31458,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "e3d0f2ff4edd52a00e02c303f55376f251e34d2a8be720b8feec79a6034e1946:0",
+   "btc_spent_height": 978937,
+   "btc_block_time": "2026-12-05T23:04:22Z",
+   "created_height": 32521,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "296995bc793d45c232e6bf2c4de80989ee5803409e80871d48c227c417b56152:0",
+   "btc_spent_height": 978936,
+   "btc_block_time": "2026-12-05T22:50:46Z",
+   "created_height": 31093,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "618e4b1381fb28562bfdb530a69336c0606b6ef5f4a684ef978ac0c6dd605e5f:0",
+   "btc_spent_height": 978936,
+   "btc_block_time": "2026-12-05T22:50:46Z",
+   "created_height": 33186,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "4b4681880517b6424ab24a4157f32814fa3f6a70befbb35b90ed422f85762008:0",
+   "btc_spent_height": 978933,
+   "btc_block_time": "2026-12-05T21:51:23Z",
+   "created_height": 31268,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "a80b65162136c33a4fadd6b28454f4188966fea90224b536be0f2e40d4c7b582:0",
+   "btc_spent_height": 978931,
+   "btc_block_time": "2026-12-05T20:52:16Z",
+   "created_height": 31305,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d1bcaefd2b8e8dcb33adce30ce518b1e3f008145dc32a95524385c1815fd7587:0",
+   "btc_spent_height": 978931,
+   "btc_block_time": "2026-12-05T20:52:16Z",
+   "created_height": 32133,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d684119260ddfa91db143ff8f56ea433671597c9a2f3c0b5e6fd6338a7660d3c:0",
+   "btc_spent_height": 978928,
+   "btc_block_time": "2026-12-05T20:10:00Z",
+   "created_height": 33757,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "9d7d3ac70da0f97c09383d63ace7ac84ff0678dfef0df92ceea630c4ea20576e:0",
+   "btc_spent_height": 978924,
+   "btc_block_time": "2026-12-05T19:40:51Z",
+   "created_height": 32159,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "1725ca8578d688b3c1935a1e967204cd54bd6f99c17f8fc3394a1d3b9d52a319:0",
+   "btc_spent_height": 978922,
+   "btc_block_time": "2026-12-05T19:24:41Z",
+   "created_height": 33010,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "e4c0b9ff08b7a23406e4f52a4d68bf6cb479de1a610ee72122db3f2e2b7ba456:0",
+   "btc_spent_height": 978922,
+   "btc_block_time": "2026-12-05T19:24:41Z",
+   "created_height": 32888,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "664627c84835c64d0cfbef2ab8cc925779e2ef18093df1c1896a54752144e600:0",
+   "btc_spent_height": 978921,
+   "btc_block_time": "2026-12-05T19:23:48Z",
+   "created_height": 31686,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "84bf078c26005e1d19983a957704f5ca7b635f65c170350ca12677841860714f:0",
+   "btc_spent_height": 978921,
+   "btc_block_time": "2026-12-05T19:23:48Z",
+   "created_height": 31706,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "461a59ee83d0f275191f51fce01f1f85c4da30494e44c699f81dbc25f544963f:0",
+   "btc_spent_height": 978921,
+   "btc_block_time": "2026-12-05T19:23:48Z",
+   "created_height": 32996,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c61769d249941333f973d2db48f215c9da79c91224281c7a935fca3883c3aa18:0",
+   "btc_spent_height": 978920,
+   "btc_block_time": "2026-12-05T19:08:53Z",
+   "created_height": 33713,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "8b6451ebf7da9378f6258113e89d822fffbf1f7dfaa65b1c3ace76109c77b1a5:0",
+   "btc_spent_height": 978919,
+   "btc_block_time": "2026-12-05T18:58:24Z",
+   "created_height": 33233,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "708c2b37bde718c25167823aa26b31437cadb08a7286552400ddce618ba9b51a:0",
+   "btc_spent_height": 978918,
+   "btc_block_time": "2026-12-05T18:43:47Z",
+   "created_height": 32229,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6c855470dedd0c984e1f3d57e611f097b2299794289f739f7689dcf3e50e8915:0",
+   "btc_spent_height": 978914,
+   "btc_block_time": "2026-12-05T17:42:06Z",
+   "created_height": 33556,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6340d6f9b13481f8e4b8960d7f489c67c1bf5b2092566a3387d0e8148a1b806a:0",
+   "btc_spent_height": 978913,
+   "btc_block_time": "2026-12-05T17:26:43Z",
+   "created_height": 33346,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "22070a863fb6b42c26959994376f6587eba1e23ac1c43a4a5c46edf6814406a0:0",
+   "btc_spent_height": 978912,
+   "btc_block_time": "2026-12-05T17:04:48Z",
+   "created_height": 33733,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "23769d618873ea13e96b9247739ca0e16ec50d36f4930a4e3990a1a6c1decc53:0",
+   "btc_spent_height": 978910,
+   "btc_block_time": "2026-12-05T16:54:50Z",
+   "created_height": 33910,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "8831d8ac1058b8a71703bcce162eb558e48d349fc59ba8e78fb67c258467e152:0",
+   "btc_spent_height": 978908,
+   "btc_block_time": "2026-12-05T16:22:41Z",
+   "created_height": 30703,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "18ac04b0b8894e8f961ba5d66d10acd974ec3f94250bcd827d3678e524c76659:0",
+   "btc_spent_height": 978902,
+   "btc_block_time": "2026-12-05T15:56:49Z",
+   "created_height": 32003,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3186f650f9a551ade9ee83e30c0cb4da85f74794b70d4cbdea7263fb6c88ed73:0",
+   "btc_spent_height": 978900,
+   "btc_block_time": "2026-12-05T15:35:06Z",
+   "created_height": 31521,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "2ad861c64160c1aa8661894c27af7d41340721f6c6326af73aa06acb57b11176:0",
+   "btc_spent_height": 978899,
+   "btc_block_time": "2026-12-05T15:39:08Z",
+   "created_height": 31895,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c642da5755e917616d89c82aa413c8860bff3733dcecd8216e9696e72dca9d76:0",
+   "btc_spent_height": 978896,
+   "btc_block_time": "2026-12-05T14:43:09Z",
+   "created_height": 31446,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "db64ea1b2e8663ddd1e810f96283c8abdc819370e8a03d095db1ef74d992db28:0",
+   "btc_spent_height": 978896,
+   "btc_block_time": "2026-12-05T14:43:09Z",
+   "created_height": 31177,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "eb655112dd453027daa7d351872b26cb55c1d6f95c3a31a229496d7fabba2846:0",
+   "btc_spent_height": 978891,
+   "btc_block_time": "2026-12-05T14:04:03Z",
+   "created_height": 32513,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "dd39909ab4e9e404ab0e9a57e16277e328c0640e5c30ee1fa1ff403947989b16:0",
+   "btc_spent_height": 978891,
+   "btc_block_time": "2026-12-05T14:04:03Z",
+   "created_height": 32556,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c2931c715f3c4c8d1397e4c10b14e5eb2d485303973a1fe77ae4c5be84a2c53c:0",
+   "btc_spent_height": 978891,
+   "btc_block_time": "2026-12-05T14:04:03Z",
+   "created_height": 30764,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "de97f4a4870d58c9b4af9eca8661fb86dfe770ca50761fb54b4060a1c339ab6e:0",
+   "btc_spent_height": 978891,
+   "btc_block_time": "2026-12-05T14:04:03Z",
+   "created_height": 33223,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "11370e44de6ab08540af1159b7fc1ac7fbbec6ad67eb1f85760fdc8e110d724b:0",
+   "btc_spent_height": 978891,
+   "btc_block_time": "2026-12-05T14:04:03Z",
+   "created_height": 30650,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "425989c1a97896f28fe9677535015849823f433105e00980826392795c5b7676:0",
+   "btc_spent_height": 978882,
+   "btc_block_time": "2026-12-05T12:35:09Z",
+   "created_height": 32225,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "b059f9daad0f7703f371c15d458d51afc39278874396b662713f0fcb30418e13:0",
+   "btc_spent_height": 978881,
+   "btc_block_time": "2026-12-05T12:28:11Z",
+   "created_height": 30258,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "44a05ff0085d9a971145b0ac4f8c42374a054b6ceb9f08a361e92651ae63b493:0",
+   "btc_spent_height": 978881,
+   "btc_block_time": "2026-12-05T12:28:11Z",
+   "created_height": 31955,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "655b1346043d77c3bba884631572cf3ba5e897cf1bf3835ae0162326fb182b02:0",
+   "btc_spent_height": 978878,
+   "btc_block_time": "2026-12-05T11:54:03Z",
+   "created_height": 31749,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "523ea62b8e08e6307acdea76ffb4b0144e93cb00e336e73b7315901d858c0c37:0",
+   "btc_spent_height": 978878,
+   "btc_block_time": "2026-12-05T11:54:03Z",
+   "created_height": 30747,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "2d2176286bc2b10e834ce36ffc95aecd61307c630a4016c3cf8fbc564cd98725:0",
+   "btc_spent_height": 978878,
+   "btc_block_time": "2026-12-05T11:54:03Z",
+   "created_height": 30414,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "9fe3851a29a0c6894da4b2404ec737a16cf1e0fb1bb4c10e4dd8bcde5042297f:0",
+   "btc_spent_height": 978877,
+   "btc_block_time": "2026-12-05T11:42:17Z",
+   "created_height": 33786,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "784d378d4f8065cd4f473e74eb2b1cc24084c619d2d2d558035eecc9502ad427:0",
+   "btc_spent_height": 978873,
+   "btc_block_time": "2026-12-05T10:59:13Z",
+   "created_height": 31114,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "dc8439aaa56d0b1046ead384c8fb4aed3c601d45c152c13695a5795ceba76051:0",
+   "btc_spent_height": 978871,
+   "btc_block_time": "2026-12-05T10:53:51Z",
+   "created_height": 30178,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "378c0645fa4d1104eeccf51bcef2cc8bd19026dc22d9ac620b3efabe83b93533:0",
+   "btc_spent_height": 978871,
+   "btc_block_time": "2026-12-05T10:53:51Z",
+   "created_height": 30808,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5904b8d9e7432fb35c8f923901405dfb71a2d765c792d1b33cb642b953cd32c1:0",
+   "btc_spent_height": 978868,
+   "btc_block_time": "2026-12-05T10:19:38Z",
+   "created_height": 31742,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "e06a43cce026b6162bf06c226dc49c09dbc562a3551d08f23a2861940f032961:0",
+   "btc_spent_height": 978866,
+   "btc_block_time": "2026-12-05T09:56:02Z",
+   "created_height": 31505,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "253feee1e2de86f0c78f579796385aa626f00bdc93d66363f41ec9799be24c98:0",
+   "btc_spent_height": 978866,
+   "btc_block_time": "2026-12-05T09:56:02Z",
+   "created_height": 31980,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "1e396b6e289429a9fa8c9beb72354be5d4f1eb757f9d4944f86424f5c1734268:0",
+   "btc_spent_height": 978863,
+   "btc_block_time": "2026-12-05T09:37:56Z",
+   "created_height": 30582,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "4d1488981f08b3037878193297dbac701a2054e0f803d4424fe6a4d763d62334:0",
+   "btc_spent_height": 978862,
+   "btc_block_time": "2026-12-05T09:32:33Z",
+   "created_height": 32257,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c2c482b1ab970094b118b6e570803e84e1976f568127d02a8b249277e3815626:0",
+   "btc_spent_height": 978861,
+   "btc_block_time": "2026-12-05T09:31:21Z",
+   "created_height": 32487,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3b58249f9a3a0b4cfdbfe83748aa8e35a006c3195560ca5da4a425a0c9a577ba:0",
+   "btc_spent_height": 978861,
+   "btc_block_time": "2026-12-05T09:31:21Z",
+   "created_height": 33672,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "4cf3a312ee3c4f3798f1518b8ebbc0bede2c9f537b2bb838a423ac97470bdb8d:0",
+   "btc_spent_height": 978858,
+   "btc_block_time": "2026-12-05T08:57:31Z",
+   "created_height": 33599,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "42630a97bff22c14d5da8a12c3ebf02a135d29fa7c09263fd775c6633a32c5c0:0",
+   "btc_spent_height": 978857,
+   "btc_block_time": "2026-12-05T08:42:33Z",
+   "created_height": 32880,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "51542e49d34e294af049a1cb5d33abad0f9577581c2324fd64359df4339a7f6c:0",
+   "btc_spent_height": 978856,
+   "btc_block_time": "2026-12-05T08:26:27Z",
+   "created_height": 33020,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "f36000380707a91b1ebd7abb5368a3af8e12b25f446376ff6c61e7c635cfc442:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 32392,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "b74f8e87f7f9257634f862ef241b691e78fbf178883fa6cd900c2e5a9a399a89:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 31494,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "b231a2c6e8064c3ac50e678bdae6c2b1235e28e712a784d96e41d596647007ba:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 33174,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "780d4ee2d5abf3f796073e0c4f329b96e9954e2953c455a6f491f7553e74c22b:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 32642,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "753dc2cd2a34dc1d2320673b80876cea7e44192fa95eb3392bb00436b0a66b51:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 30255,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3263c93fd0cd7ed44b4a52f82cad170d137472ad18d48c19d21d08593ff2d70a:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 32094,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "241f88f09d61501a6c2a61f8d64fbd199f6d89c903c05c44927b79a9598d2922:0",
+   "btc_spent_height": 978852,
+   "btc_block_time": "2026-12-05T07:57:15Z",
+   "created_height": 30774,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "be34d669b35fb4b667e5c3e816960c2699cd348ea3e77d94fb1ad6c359358867:0",
+   "btc_spent_height": 978851,
+   "btc_block_time": "2026-12-05T07:51:53Z",
+   "created_height": 30346,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6901a5bbfe0dc6d1eef3a96574f8dd8836e10d2f94a38fdf3505d01ace4a688f:0",
+   "btc_spent_height": 978847,
+   "btc_block_time": "2026-12-05T07:10:25Z",
+   "created_height": 32897,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "1f4aef6ffc31d1346ab05577b8400404b86b1e4630e4c9dacad18c822249db06:0",
+   "btc_spent_height": 978847,
+   "btc_block_time": "2026-12-05T07:10:25Z",
+   "created_height": 30752,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "f07110d3529a22bc0c15cbc5a675ce058adfe6c64a099f676535ff2782a61b58:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 33671,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c308b09c2d03273a5bc48f38ff758eabd217ad125361828e0c621d4477dfa110:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 32828,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c104ad4d3f88cf44eb748d44b70529245515ffe5bae1a1afb02ea5f3a63b8393:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 32575,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "a03b2015206566f8e04ed8be886169f030c865c226ff568eadec7a9147bc4a10:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 30090,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6f3081b4b9d644b7fb9f577f72368d8fc3a6fdcf564de1a6ef28123162e69196:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 30434,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "60e8b4c446e11510aaf0fde866d1d93d7e6936b75d0ff6bde23fe59518eae52a:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 33929,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "48c3d055700162f271e5954469fade8dc5c9fb444127b9ada453b4f6d513da74:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 31160,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "01cb97a30d70d0614c579a39128dd8727433d434fc0f0d980f1f82144aa0e917:0",
+   "btc_spent_height": 978846,
+   "btc_block_time": "2026-12-05T07:03:50Z",
+   "created_height": 31890,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "bdf35334f9457d08c7f52a3f949f38334ba2baaa38fa931424810641ec58dca9:0",
+   "btc_spent_height": 978844,
+   "btc_block_time": "2026-12-05T06:40:48Z",
+   "created_height": 29817,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "83294990ccaf3b2a7d6a15c792a7c2c44679f29dfdfa57c9a64bb3bb4b3f9303:0",
+   "btc_spent_height": 978844,
+   "btc_block_time": "2026-12-05T06:40:48Z",
+   "created_height": 32277,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "77b42a661c5c1b3e9fd367f1ba32573b4a1173a895549d8f515273a3c69b7d93:0",
+   "btc_spent_height": 978844,
+   "btc_block_time": "2026-12-05T06:40:48Z",
+   "created_height": 33646,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "97c4336516cc5b772ade2a031eae6314ad2d841c9e5797db0955c89d6e3d130e:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 31596,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "8f8b0de01c7febcc821db9cb8c54b5fc2c73c4ab82b880922a6ceec27a26ee50:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 32230,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "33d13da2a0ac24434af350c2fb6ec789ef36c9723b6b9e352912ec75c865ce8d:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 31848,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "30de3d5192f3a3c776db5d714335d7347b953933dc9b11d95eebba9db7d745b0:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 31097,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "2e09f67e17e2983e136706f725a3e8ebfd080f0c3fb3c93012397fcc39190541:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 33582,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "28689f7e99ea77e84ac996d5b26bbd88a25f88b2fb814f789f385f1a31879158:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 33548,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "130b11c17381f95b90bb0c96fadd027bfd688b8525e4eee15cc7ea2f379bde6d:0",
+   "btc_spent_height": 978834,
+   "btc_block_time": "2026-12-05T04:00:33Z",
+   "created_height": 31522,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c7e2088948da90a50a3686203d8f3e4a4075e7ae5f45f9b693a89fe5a9d8ae16:0",
+   "btc_spent_height": 978828,
+   "btc_block_time": "2026-12-05T02:48:48Z",
+   "created_height": 33721,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d41ef056fe1e48874beca4fe1d557a85ecf3f9f0ca7267fb7f8a4a41f2989370:0",
+   "btc_spent_height": 978826,
+   "btc_block_time": "2026-12-05T02:33:15Z",
+   "created_height": 30944,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c786828c32c981e2add7dec864e864ca21c0c46d6d8ed669fadcbd329073d33a:0",
+   "btc_spent_height": 978806,
+   "btc_block_time": "2026-12-04T23:53:41Z",
+   "created_height": 30539,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "baec2020ba4d0479cc0b186de5abfe028b22202fc24453602f7f15cf78853a6f:0",
+   "btc_spent_height": 978806,
+   "btc_block_time": "2026-12-04T23:53:41Z",
+   "created_height": 61175,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "80245e4cd21a3455b3e9b94a3b0740972a2e60831748754b91a43e4817c5df90:0",
+   "btc_spent_height": 978804,
+   "btc_block_time": "2026-12-04T22:53:29Z",
+   "created_height": 33312,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5f340cb13a3c57f6f50eef6e3693c4b1ccd3574e489e7704f916baca31c74e7b:0",
+   "btc_spent_height": 978799,
+   "btc_block_time": "2026-12-04T21:59:50Z",
+   "created_height": 33945,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5cfaed2811c24ba0252484337a1663f4e29a3e1b7745660a86a287f0f71e43a5:0",
+   "btc_spent_height": 978799,
+   "btc_block_time": "2026-12-04T21:59:50Z",
+   "created_height": 30176,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "58bac77e62f0020641bfa167d0fd417ce169c3a86ead3b46375c30cb9058f959:0",
+   "btc_spent_height": 978799,
+   "btc_block_time": "2026-12-04T21:59:50Z",
+   "created_height": 33254,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "e8cd107957a5db361962c86f2d10f0bba86a64161e9a595c9d3e0933c6fd1a89:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 31509,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "e68a87b547222569d48fdeaeabb6481478fc19898e18f1e245d1e2f3e32b50d4:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 32673,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "e026243183f2ceb26f9e11347b623240e79e7a66f3589f09a82fa0547fc9f467:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 32676,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "c51a3bd28e07d5b08fc360591419107cef734bf198f6ed3aed04c0319979db14:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 30083,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "c2da6f12444ee7cc754e84dee9e53e73b5fc9d23619d696cf588f9685db02269:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 30879,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "bf238194a4e73a164f247a8f3642619ce89e22c0bde69337df136ba01b698a8d:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 30116,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "bb12f05672e210649f71613d9944b59e81af32ff2f4bb8485e18fba8c88b6312:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 33731,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "b435f0e64cb241fc156ec116c2c442d454010d6e0c1d6bea83b1bf8dd23f1995:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 30783,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ab0dd7a161d5bd838dc6856b0bbcecbbfe3cec7982aedbbcaadd9b3989e12d2a:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 32899,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "1796b5939dd1860b673b5863753a0aeff6daf48d3d1f77bcdbc1a95b24a35908:0",
+   "btc_spent_height": 978792,
+   "btc_block_time": "2026-12-04T20:56:43Z",
+   "created_height": 31959,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "7d0ee5910827ffa7e6aa9324408365d6252344e522e79fb7a4687e4f40de0a2e:0",
+   "btc_spent_height": 978774,
+   "btc_block_time": "2026-12-04T17:27:03Z",
+   "created_height": 33676,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6eab638a910d0a142d78a6cf45a98d6fe213c54d8c688100f62ba171c025f94b:0",
+   "btc_spent_height": 978774,
+   "btc_block_time": "2026-12-04T17:27:03Z",
+   "created_height": 30693,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "0137267ffd7673c41f02ee43451f21ebead871a981d55a6c1e8c94fb677e786c:0",
+   "btc_spent_height": 978774,
+   "btc_block_time": "2026-12-04T17:27:03Z",
+   "created_height": 31853,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "f1a3f7eecdc4c767db4bdaaff88bcddbadfc2e56b3e856ac63a5809cb2f64175:0",
+   "btc_spent_height": 978773,
+   "btc_block_time": "2026-12-04T17:25:16Z",
+   "created_height": 33907,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "cb509a842987e15abe2d75af1fc3ae872deda1d4df505668e4582764e1e8db73:0",
+   "btc_spent_height": 978773,
+   "btc_block_time": "2026-12-04T17:25:16Z",
+   "created_height": 31290,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6b4c11254e97175bb10b789727900c921d623f6e19c0166777a13665e1d485b7:0",
+   "btc_spent_height": 978773,
+   "btc_block_time": "2026-12-04T17:25:16Z",
+   "created_height": 31560,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "67c984e7be86dc68acdf41c2d72689192ac21f0dbb92cf3900702378b457b485:0",
+   "btc_spent_height": 978773,
+   "btc_block_time": "2026-12-04T17:25:16Z",
+   "created_height": 32043,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "5443ee579f9977cf414aba8a607e36b28256481a9c683d3b2005d51f6fa16363:0",
+   "btc_spent_height": 978773,
+   "btc_block_time": "2026-12-04T17:25:16Z",
+   "created_height": 31947,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "181276c9a8ad0792e6ee75bfffebebc6769a150d972311bdd38bfa981336db3b:0",
+   "btc_spent_height": 978773,
+   "btc_block_time": "2026-12-04T17:25:16Z",
+   "created_height": 32515,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "fded203a39f469f9baacd4b594df00a7766f40df62f1248842cc80184f9ead1a:0",
+   "btc_spent_height": 978770,
+   "btc_block_time": "2026-12-04T17:08:46Z",
+   "created_height": 30139,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "db240e42db647ed61931bde71477371427530234958e523c459ecb41e6a9b383:0",
+   "btc_spent_height": 978770,
+   "btc_block_time": "2026-12-04T17:08:46Z",
+   "created_height": 31704,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "d86b822e2d2b20f364028d4426aa68565e10415253ea17aa8565243341132460:0",
+   "btc_spent_height": 978770,
+   "btc_block_time": "2026-12-04T17:08:46Z",
+   "created_height": 33901,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "55ec8263a63bb0a872fee8183326c40d58184eb687d773c67595857b14c0d4ae:0",
+   "btc_spent_height": 978770,
+   "btc_block_time": "2026-12-04T17:08:46Z",
+   "created_height": 33270,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "1c9f5a8af64b4d4e1193b9c882dde47afbce734c399e9fa82d6d0dee09e7e215:0",
+   "btc_spent_height": 978770,
+   "btc_block_time": "2026-12-04T17:08:46Z",
+   "created_height": 30179,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "17ea75929a1ce7bccf1c245fb1e8bf3a4fc52c3b4b2053ca76c6fda0ad13e049:0",
+   "btc_spent_height": 978770,
+   "btc_block_time": "2026-12-04T17:08:46Z",
+   "created_height": 30272,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "f3d62e3f2030e259a10e299a0b469474812f0bb7b35e21bf1dfebf9379540c37:0",
+   "btc_spent_height": 978759,
+   "btc_block_time": "2026-12-04T14:39:01Z",
+   "created_height": 31371,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "fbecd66b1bfceb4cc3728cc304c0f57e91978c28b9c17a7f2dc92f829a317254:0",
+   "btc_spent_height": 978756,
+   "btc_block_time": "2026-12-04T13:54:36Z",
+   "created_height": 33007,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "9c13e9e1cac1113c89704e3cafbf34dedaf68cbd892f0bf35bdd7d69640d1557:0",
+   "btc_spent_height": 978756,
+   "btc_block_time": "2026-12-04T13:54:36Z",
+   "created_height": 33070,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "7a1771c0cad2bf990518f8c833e72f3f643cf8902aac5afd018ddec05ceb289f:0",
+   "btc_spent_height": 978756,
+   "btc_block_time": "2026-12-04T13:54:36Z",
+   "created_height": 33937,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "a056d1e4565dda2dc433622b957cb632f0e170d38ecbac8e0f09028260071632:0",
+   "btc_spent_height": 978752,
+   "btc_block_time": "2026-12-04T13:06:17Z",
+   "created_height": 29822,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "91a78d29435a10d571601c46ffea6b3af973e9ea344beb7744c9b9e390d6a408:0",
+   "btc_spent_height": 978750,
+   "btc_block_time": "2026-12-04T12:42:42Z",
+   "created_height": 33855,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "4ffd913515efa671643249196333cf27fd73023967a7e65c97a6ac3fb795f80e:0",
+   "btc_spent_height": 978750,
+   "btc_block_time": "2026-12-04T12:42:42Z",
+   "created_height": 30515,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "00fc61c312d8907287c26d957a310a5936b3cbdb62c728e2e1a6515ed2c99eb5:0",
+   "btc_spent_height": 978750,
+   "btc_block_time": "2026-12-04T12:42:42Z",
+   "created_height": 32213,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ed985a1b822a2596d48ba518e1a5cc028b1e7b392057140171c41da034e43b45:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 32771,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ce7ab867cb82923e409d50856037d521e06512edb3d7e587991507535ccd2553:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 32179,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "c8a091d5163e969f901a42fe11f2046e8d592e5b1e80917e63531c5eda06fbbb:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 31553,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "88dd2b6d43d389636838e76c8a1ec87c1b64dfe314ff9ab9c4eee28a50313767:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 33759,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6f8313f0939731ce1beab7e2362a81e2a95457ae6678c1e1b3b590c5830e1959:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 31367,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "2d91fb7b8339ead314bdabb591eb9a78399af4e53cb730847d405c925002d00d:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 33861,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "084a0af1a1b5691882f8a14815b06327ef73ac43b910e323647fd788a8c69c80:0",
+   "btc_spent_height": 978749,
+   "btc_block_time": "2026-12-04T12:38:45Z",
+   "created_height": 30827,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "03b0cc0d4c049748c27d74bd1756a0d33fb5ec4c282b059eccee4a816e7d7dac:0",
+   "btc_spent_height": 978748,
+   "btc_block_time": "2026-12-04T12:36:58Z",
+   "created_height": 30265,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "e14f448a426d68a5fc0c5317133c06ad764192a703de4a4798d4e95a5fc90e6b:0",
+   "btc_spent_height": 978747,
+   "btc_block_time": "2026-12-04T12:29:52Z",
+   "created_height": 31524,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "28f21ec9f750825760b3bfcf032f629899bb9575ea84ce79d158fcf7f1486d97:0",
+   "btc_spent_height": 978743,
+   "btc_block_time": "2026-12-04T11:21:02Z",
+   "created_height": 31883,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "b628a07666ef963abeab07d3a6f8f6fe689ce5a06a68de5d9a58a2cb6bc3570d:0",
+   "btc_spent_height": 978738,
+   "btc_block_time": "2026-12-04T10:06:34Z",
+   "created_height": 32769,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "609b717cb13de90c477805b6c7fc2767054f9a171ebb59000515175706675b1f:0",
+   "btc_spent_height": 978738,
+   "btc_block_time": "2026-12-04T10:06:34Z",
+   "created_height": 29829,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "334ecbc3bd781bada1543c0c02587d3d4fae5379d58ed7526c4dfd6803fd1689:0",
+   "btc_spent_height": 978738,
+   "btc_block_time": "2026-12-04T10:06:34Z",
+   "created_height": 33787,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "f126b5146ed472c565debde0d3d91079408d20f6cb9bc613e4b44839d07f5e3c:0",
+   "btc_spent_height": 978731,
+   "btc_block_time": "2026-12-04T08:03:29Z",
+   "created_height": 32251,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "36e748f572689dcbc3c638fccb56f63ca0a717677ec65fef909332c70ef5e10a:0",
+   "btc_spent_height": 978731,
+   "btc_block_time": "2026-12-04T08:03:29Z",
+   "created_height": 33034,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "bf144cb3da875a8d44a4edd9b37cf3dbba953832e2c39f65e3205e36e3c3327d:0",
+   "btc_spent_height": 978730,
+   "btc_block_time": "2026-12-04T07:49:05Z",
+   "created_height": 31075,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "c36529904025a2f97641e2156611e057e3d674a83e9636d0f031d4c70cae0dc0:0",
+   "btc_spent_height": 978726,
+   "btc_block_time": "2026-12-04T07:24:17Z",
+   "created_height": 33372,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "088850bcde26accbf7cfd08992ed5a69c93b91cc388475bdb25512693af1fb59:0",
+   "btc_spent_height": 978724,
+   "btc_block_time": "2026-12-04T07:18:49Z",
+   "created_height": 32619,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "4c9672baaa1ccacae272c297fe485a5137efdde6597793232ca011d4080a206f:0",
+   "btc_spent_height": 978721,
+   "btc_block_time": "2026-12-04T06:49:29Z",
+   "created_height": 31692,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "eed1ff9fb4c6b965ccf59e80f165b12682daf3e178ccaa0c87f4cc7a115ef82d:0",
+   "btc_spent_height": 978718,
+   "btc_block_time": "2026-12-04T06:34:59Z",
+   "created_height": 30418,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "cb3b40224ccef7dfafe842af809bfe403b18534e561564a39ec33d14bf43fb30:0",
+   "btc_spent_height": 978714,
+   "btc_block_time": "2026-12-04T06:01:06Z",
+   "created_height": 33551,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "2fb44743263335951d65e203c04b6a3281eeaec96fd0962db4d5244e5faa6954:0",
+   "btc_spent_height": 978713,
+   "btc_block_time": "2026-12-04T05:52:43Z",
+   "created_height": 29778,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "d1fbcba5b0c16c7d726958ef0bda17c61030a3b97d823222240efa5cb383695e:0",
+   "btc_spent_height": 978712,
+   "btc_block_time": "2026-12-04T05:49:17Z",
+   "created_height": 30958,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "a21783b5dcf0819bfee26de383085ac6ba2b756ab6cde2ebbf92a0a5fe07a0a6:0",
+   "btc_spent_height": 978710,
+   "btc_block_time": "2026-12-04T05:18:47Z",
+   "created_height": 30844,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6c3d388d9d6767363978f3918ee00a786aefeb717dd02e00cbb4a65f95e4fe70:0",
+   "btc_spent_height": 978710,
+   "btc_block_time": "2026-12-04T05:18:47Z",
+   "created_height": 31143,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "18eee92ecf98d802820f6b2ec9fc82137559042fee025f5097120a0a73d6e668:0",
+   "btc_spent_height": 978710,
+   "btc_block_time": "2026-12-04T05:18:47Z",
+   "created_height": 32388,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ae26f535371eda809a77c958f6f7d3da8697d592de670db7c160cc174e1ffc8a:0",
+   "btc_spent_height": 978708,
+   "btc_block_time": "2026-12-04T04:40:31Z",
+   "created_height": 32624,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "b05e19439ce1efa7d5bc38c47af0226f476978496f1ee13ca3c07d59097c29b2:0",
+   "btc_spent_height": 978705,
+   "btc_block_time": "2026-12-04T04:14:53Z",
+   "created_height": 32018,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "bc0b672be19d5975a58b8135d94b7e2957d0734c7a54581ea23c440058d59962:0",
+   "btc_spent_height": 978704,
+   "btc_block_time": "2026-12-04T04:03:54Z",
+   "created_height": 33098,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "a1ae602b2464130e7b50bffc7c32e99e352ee5e055b40282c2ceb16adad95051:0",
+   "btc_spent_height": 978704,
+   "btc_block_time": "2026-12-04T04:03:54Z",
+   "created_height": 33387,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "7df0ccc4b3687f83b8948a6b1826fed40b878deac5b28eb8fbd326d4cb04245d:0",
+   "btc_spent_height": 978704,
+   "btc_block_time": "2026-12-04T04:03:54Z",
+   "created_height": 33524,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "0827684ce1a49b0c3e17431a240bd1b664ba75b9483c872033c3a1759484c87b:0",
+   "btc_spent_height": 978704,
+   "btc_block_time": "2026-12-04T04:03:54Z",
+   "created_height": 31933,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "9b5c340675f7191eadf1b2683e2ac0aa9f0bf355d020b602922500a341444c89:0",
+   "btc_spent_height": 978701,
+   "btc_block_time": "2026-12-04T03:32:06Z",
+   "created_height": 61941,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "56da5e9165d84fa547a00df5e5e4bebea39d2f6cc6a6b7c5942030ed6c4f1e72:0",
+   "btc_spent_height": 978695,
+   "btc_block_time": "2026-12-04T02:31:55Z",
+   "created_height": 30690,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ff968943037c2ea64232de014470386d5a7b8aa41c6b6f8c2afcddf3675bde6b:0",
+   "btc_spent_height": 978694,
+   "btc_block_time": "2026-12-04T02:26:31Z",
+   "created_height": 32815,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ec63192cd89e2ac43ee623363e81181556e963d9d96b6bfba98bc42d8bab8f92:0",
+   "btc_spent_height": 978690,
+   "btc_block_time": "2026-12-04T01:55:27Z",
+   "created_height": 30636,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "d36acb5dda16b6ec53f8bea0c16ce8016f92c7682e3908b9036b69af0e02cdfc:0",
+   "btc_spent_height": 978690,
+   "btc_block_time": "2026-12-04T01:55:27Z",
+   "created_height": 31391,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "9f2a9a0eb2d6957746d45ea81278c90c83b570d75de06f906854011dafb75507:0",
+   "btc_spent_height": 978690,
+   "btc_block_time": "2026-12-04T01:55:27Z",
+   "created_height": 62413,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "445faa5b0f9b7ace9a0f12919557aee1a1e047a9b49a6b59140b7b8930b3b3a9:0",
+   "btc_spent_height": 978690,
+   "btc_block_time": "2026-12-04T01:55:27Z",
+   "created_height": 28704,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "9d0413cba650847f3a54447e9cb00802c1edbfddd539d719161c33f0156e7a4b:0",
+   "btc_spent_height": 978689,
+   "btc_block_time": "2026-12-04T01:49:24Z",
+   "created_height": 32248,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "fdef0fe68d41e6a395eef777d323c28507baa3882f2b1173d73740853166b053:0",
+   "btc_spent_height": 978688,
+   "btc_block_time": "2026-12-04T01:39:43Z",
+   "created_height": 32138,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "eba4b851e8885eee0b57e16123f93b641efe725d25acce14b0955ad3b26109a7:0",
+   "btc_spent_height": 978688,
+   "btc_block_time": "2026-12-04T01:39:43Z",
+   "created_height": 33666,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "8183bfc2d98086a7d4f1c659fb77bbcc35e967d16eaa6b6a9e362b8b52fc7037:0",
+   "btc_spent_height": 978688,
+   "btc_block_time": "2026-12-04T01:39:43Z",
+   "created_height": 33743,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "776ef3dfab29feff9c81efc2838f1106c76a6d70891b0166eb771d765aa48505:0",
+   "btc_spent_height": 978688,
+   "btc_block_time": "2026-12-04T01:39:43Z",
+   "created_height": 33043,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "762a0034d65249f907e0d35425fcb4fc4a7e58a750c91a44c283a462e55ae76a:0",
+   "btc_spent_height": 978688,
+   "btc_block_time": "2026-12-04T01:39:43Z",
+   "created_height": 33579,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "7a8a5c8acc3ed51923dc0041779674f0285e7214219ac73d52d62b6292bbb64e:0",
+   "btc_spent_height": 978686,
+   "btc_block_time": "2026-12-04T01:25:14Z",
+   "created_height": 30051,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "eddec85ec9ff384fead9a93f485b0e5d107a904b436f11bb9b292413cd52a92a:0",
+   "btc_spent_height": 978685,
+   "btc_block_time": "2026-12-04T01:19:10Z",
+   "created_height": 32981,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "7fe0f3fbd762ce8fd3c5904cea31655c7d47e5ffc8360592b255ca504350f4b1:0",
+   "btc_spent_height": 978685,
+   "btc_block_time": "2026-12-04T01:19:10Z",
+   "created_height": 31998,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "15bfe3a044c5dbb7456c3354f5cd870e7a332981f767362666eaf4cef8c92b7f:0",
+   "btc_spent_height": 978685,
+   "btc_block_time": "2026-12-04T01:19:10Z",
+   "created_height": 30082,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "fd23387a9818de76a242576a25bc2497d1600b0febbabb1b565e9173f948b1b3:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 30758,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "fb50d550ff77223e26d2bdcb06952908cd6c6d4a6f361de47706bad38846b225:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 32799,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "f7d7403f06d79b0b86352880d7b3c8822f4b1053bddbac95c272e0e0377197f8:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 33268,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "acc3a6701b581312858077fe95b34f46aef7e3277c16419907a54a4809b93e1f:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 30685,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "7519b5a1489fb2491768adf972f2ecbd06bf0decf811842f5409f06a98acf99a:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 30201,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "746771ac0a7829635af3dfa06e9cd9f2a0ed296bd3774ceac5865f080cfb3024:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 32220,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6770da9c006116e2a5740620dd60f91c3139bfaec88f5f4b001c46f597848c5b:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 33592,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "644fd2c449962352f2df9357e0a46e526a8c9d9937783f9afe8a72347a2f652e:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 33381,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "4db0dbcc48f645d421f8fa5245799bfdec811fa4486cb352e10a481f5e920650:0",
+   "btc_spent_height": 978684,
+   "btc_block_time": "2026-12-04T01:14:04Z",
+   "created_height": 30089,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "f6d241146cdd3fb31945d1327f89b86fd89ec89a2ebe63fab5e5e8bbe9d4d631:0",
+   "btc_spent_height": 978683,
+   "btc_block_time": "2026-12-04T01:13:41Z",
+   "created_height": 30393,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "f3de63564cdfada248bb3ff66cc0ceb9d78dfd54fd77b9806d6d83f7a1c0f331:0",
+   "btc_spent_height": 978683,
+   "btc_block_time": "2026-12-04T01:13:41Z",
+   "created_height": 33736,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "95962c306903246da4cd5363278f1f24b1ac88eca235b6aad3f0af384bea5f59:0",
+   "btc_spent_height": 978683,
+   "btc_block_time": "2026-12-04T01:13:41Z",
+   "created_height": 32737,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6b463d5a5df98ea57a321d568222dc878198d324b73e2f3ad902517d1a8b7941:0",
+   "btc_spent_height": 978683,
+   "btc_block_time": "2026-12-04T01:13:41Z",
+   "created_height": 30107,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6729e05599be26dd2dd9df8adced0d2174577fa5933e0011a0f0534a1b0f1750:0",
+   "btc_spent_height": 978683,
+   "btc_block_time": "2026-12-04T01:13:41Z",
+   "created_height": 32616,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "34f2d9c5d283e8b878b78e1357350125a93fcdc5e7fd9508dbebeef57c341932:0",
+   "btc_spent_height": 978683,
+   "btc_block_time": "2026-12-04T01:13:41Z",
+   "created_height": 33013,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "660e473bd747d9dc867843f31920810269f5b2e238810ea292ca1c11d5815837:0",
+   "btc_spent_height": 978656,
+   "btc_block_time": "2026-12-03T18:28:10Z",
+   "created_height": 30880,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "792595f3ca918fe87cf92b2e32ec0610d11768559707ac525597722daeed2f34:0",
+   "btc_spent_height": 978647,
+   "btc_block_time": "2026-12-03T16:49:32Z",
+   "created_height": 32254,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "b71061762eb25a4567fc6c5bbe5ac0fa9b0405fa440356eaf2e432a447d9c100:0",
+   "btc_spent_height": 978646,
+   "btc_block_time": "2026-12-03T16:43:43Z",
+   "created_height": 31349,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "84be5140196f52c7e5a9ab2c930878dcd95bb15ba0fcfb5c4d45e149dc78fa03:0",
+   "btc_spent_height": 978646,
+   "btc_block_time": "2026-12-03T16:43:43Z",
+   "created_height": 30681,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "4291949d7a8d82e218f61215e24f08d96e8eb07a91781ff78f5e33d8afd1f107:0",
+   "btc_spent_height": 978646,
+   "btc_block_time": "2026-12-03T16:43:43Z",
+   "created_height": 32098,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "028fdea4a4cde01fe5397a221c36079dc7876cbac3ac3a8d63cd03a715fc4e49:0",
+   "btc_spent_height": 978646,
+   "btc_block_time": "2026-12-03T16:43:43Z",
+   "created_height": 30123,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "dfc647bf1b4ffbb5d5a39a4ad2bfdc14ebe4991cc1013553737055fda3c19f61:0",
+   "btc_spent_height": 978644,
+   "btc_block_time": "2026-12-03T16:34:43Z",
+   "created_height": 30415,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "a3300302cf3ffb134c0df88978481006bcfe807229b8d3f5a15d75e89540fc90:0",
+   "btc_spent_height": 978644,
+   "btc_block_time": "2026-12-03T16:34:43Z",
+   "created_height": 32062,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "3b7641262ff5f6eb42fe984dd35cf40d877cbebbcc0a0c6ca33f8c5d2270cd48:0",
+   "btc_spent_height": 978644,
+   "btc_block_time": "2026-12-03T16:34:43Z",
+   "created_height": 31884,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "96d718d650a330d7557226a608a495aee01aa81ae6beff47e9f9a70970226070:0",
+   "btc_spent_height": 978640,
+   "btc_block_time": "2026-12-03T15:56:00Z",
+   "created_height": 33621,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "27dcb0fa15e43c5be9231304fe484117341f8011dc1d32cc33f9ada8a0eed754:0",
+   "btc_spent_height": 978640,
+   "btc_block_time": "2026-12-03T15:56:00Z",
+   "created_height": 32168,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "46b19d8eb1cc7a89249e4a405a23830ed8b88914be48024d21ec7f9cb1f77e56:0",
+   "btc_spent_height": 978598,
+   "btc_block_time": "2026-12-03T09:03:53Z",
+   "created_height": 33572,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "4563aa4f05ec95e3fe5e66119c47677463994e9bbfdfd884fb721fa470c79675:0",
+   "btc_spent_height": 978598,
+   "btc_block_time": "2026-12-03T09:03:53Z",
+   "created_height": 30458,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "1c3a769dac84a08f544d422a9372e94868a8f0688b43b51b788cd3b9522aa638:0",
+   "btc_spent_height": 978598,
+   "btc_block_time": "2026-12-03T09:03:53Z",
+   "created_height": 32170,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "5056d4e22459422b3d46bc2f868b6e543fa4a175f7cbef9cf90fdfd60a66975f:0",
+   "btc_spent_height": 978594,
+   "btc_block_time": "2026-12-03T08:18:37Z",
+   "created_height": 33576,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "de9759a84ba887de849709a129505b5baaea3672e78321c110d5123748dc9e07:0",
+   "btc_spent_height": 978593,
+   "btc_block_time": "2026-12-03T07:59:26Z",
+   "created_height": 33935,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "d4c6adf146340c9ee1b63d5b18e240ad187324c7a8549d33f6489f99456c6401:0",
+   "btc_spent_height": 978593,
+   "btc_block_time": "2026-12-03T07:59:26Z",
+   "created_height": 30477,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "3d3aa733fac567dbd06ffea38a25716d84572c9a3435dbf72f7755d8d0dcde22:0",
+   "btc_spent_height": 978593,
+   "btc_block_time": "2026-12-03T07:59:26Z",
+   "created_height": 33029,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "1026f578d45bf4c925883506860cde3dae6c89e926ba92e27475dc57fd895817:0",
+   "btc_spent_height": 978593,
+   "btc_block_time": "2026-12-03T07:59:26Z",
+   "created_height": 33278,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "d4602fc07701102e5ae82081ac1b2722859eb37e806699fefe592c4b20a0c115:0",
+   "btc_spent_height": 978592,
+   "btc_block_time": "2026-12-03T07:58:34Z",
+   "created_height": 32454,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "a7cbe4194fe2d6459efb7f02fd017faf2ee4ae72df398594bde0ad34e5a562b3:0",
+   "btc_spent_height": 978592,
+   "btc_block_time": "2026-12-03T07:58:34Z",
+   "created_height": 29989,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "ba7d7852b79766a1c9158b7bc2ede4b0123c804188d71b21c650051a71a9e820:0",
+   "btc_spent_height": 978586,
+   "btc_block_time": "2026-12-03T06:18:45Z",
+   "created_height": 33888,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "569093825152be1b96ee047143771135a63ba43b2ce4bdb6d3d2f0a1f8463855:0",
+   "btc_spent_height": 978584,
+   "btc_block_time": "2026-12-03T05:59:02Z",
+   "created_height": 30629,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "1132e7b0e7816b00d77e6762ec35eea76a5b63e3bfa80bb643ded46192f264ba:0",
+   "btc_spent_height": 978583,
+   "btc_block_time": "2026-12-03T05:50:51Z",
+   "created_height": 32512,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "d3dbd91a8d9a081f3a2f92b097ddf0afbe7919016c0499080bf2c957622c2ea4:0",
+   "btc_spent_height": 978580,
+   "btc_block_time": "2026-12-03T05:28:32Z",
+   "created_height": 32552,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "6b4e78a6bec193e42e8fafe6f5e79eec78acfbba8fec3411991a1c95f5481040:0",
+   "btc_spent_height": 978576,
+   "btc_block_time": "2026-12-03T04:50:00Z",
+   "created_height": 30102,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  },
+  {
+   "outpoint": "4beb350b2563175427d36c6924bea4faa5fc2f1b251f3ae53e7ba60b3fdc679b:0",
+   "btc_spent_height": 978573,
+   "btc_block_time": "2026-12-03T04:27:35Z",
+   "created_height": 30692,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "ledger (spent status agreed by two Electrum servers; spending block read from Esplora, not re-verified here)"
+  }
+ ]
+}
