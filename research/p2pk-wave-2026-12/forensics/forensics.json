@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T11:11:13+00:00",
+ "generated_at": "2026-12-06T12:06:26+00:00",
  "fork_copies": {
   "bitcoin_cash": {
-   "coins": 256,
-   "unspent": 256,
+   "coins": 258,
+   "unspent": 258,
    "spent": 0,
    "unverified": 0,
-   "checked_at": "2026-12-06T10:32:32+00:00",
+   "checked_at": "2026-12-06T11:52:57+00:00",
    "servers": [
     "bch.loping.net",
     "fulcrum.criptolayer.net"
@@ -14,18 +14,18 @@
    "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py"
   },
   "ecash": {
-   "coins": 256,
-   "unspent": 256,
+   "coins": 258,
+   "unspent": 258,
    "spent": 0,
    "unverified": 0,
-   "checked_at": "2026-12-06T10:46:32+00:00"
+   "checked_at": "2026-12-06T11:16:10+00:00"
   },
   "bitcoin_sv": {
-   "coins": 256,
-   "unspent": 256,
+   "coins": 258,
+   "unspent": 258,
    "spent": 0,
    "unverified": 0,
-   "checked_at": "2026-12-06T10:46:32+00:00"
+   "checked_at": "2026-12-06T11:16:10+00:00"
   },
   "bitcoin_gold": {
    "status": "not checked: no public Bitcoin Gold index answered on 2026-12-06"
@@ -102,23 +102,23 @@
   "baseline_method": "Baseline for forks/bch_check.py: of the 2009\u20132010 coinbase P2PK coins that were spent on BTC AFTER the August 2017 fork and BEFORE the December 2026 wave (ledger.sqlite, spent_height 478559..978788), how many are still unspent on Bitcoin Cash? Same two Fulcrum servers, same agreement rule. Writes forks/bch_baseline.json grouped by the year of the BTC spend."
  },
  "key_history": {
-  "keys": 256,
+  "keys": 258,
   "keys_signed_before_wave": 0,
   "method": "Did any key of the moved coins sign anything BEFORE the December 2026 wave? A key's signature appears on chain only when something locked to that key is spent. For each moved coin's public key we look for an earlier spend (block < 978,789) of anything locked to it: (1) any P2PK output of the same key in ledger.sqlite, and (2) the key's standard addresses \u2014 P2PKH of the key as stored, P2PKH and P2WPKH of its compressed form \u2014 via the Esplora address index of mempool.space; any earlier spend found is re-checked on blockstream.info. No earlier spend = no earlier signature by that key exists on chain, so the key cannot have been recovered from a flawed old signature (e.g. a reused nonce): the first signatures are the wave's own. Writes forks/key_history.json.",
-  "note": "Corrected 2026-12-06: the wave began at block 978,573 (1 Dec); an earlier spend counts only if it is not one of the wave's own transactions and precedes the coin's own spend. Each key locks exactly one P2PK output. Not checked: P2SH-wrapped and Taproot forms."
+  "note": null
  },
  "signatures": {
   "wave": {
-   "signatures": 256,
+   "signatures": 258,
    "unparsed": 0,
-   "low_r": 126,
-   "low_s": 256,
+   "low_r": 127,
+   "low_s": 258,
    "sighash": {
-    "0x1": 256
+    "0x1": 258
    },
    "sig_len": {
-    "70": 127,
-    "71": 129
+    "70": 128,
+    "71": 130
    },
    "repeated_r_values": 0
   },

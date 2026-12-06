@@ -1,6 +1,6 @@
 {
  "title": "The December 2026 P2PK wave",
- "generated_at": "2026-12-06T11:52:44Z",
+ "generated_at": "2026-12-06T12:06:57Z",
  "snapshot_block": 979007,
  "snapshot_block_hash": "000000000000000000016f4c821d36f0a216dfe957fa4c27c624956cd3de598b",
  "method": "p2pk-movement-watch/0.1-beta",
@@ -90,8 +90,8 @@
  "destination_watch": {
   "destinations": 260,
   "still_unspent": 260,
-  "unspent_hours_median": 36.0,
-  "unspent_hours_max": 79.4,
+  "unspent_hours_median": 36.2,
+  "unspent_hours_max": 79.7,
   "next_transactions": 0,
   "consolidations": 0,
   "outputs_consolidated": 0,
@@ -12326,14 +12326,14 @@
   "Movement Watch (verified block)": 260
  },
  "bitcoin_cash_copies": {
-  "checked_at": "2026-12-06T11:52:57+00:00",
+  "checked_at": "2026-12-06T12:07:37+00:00",
   "servers": [
    "bch.loping.net",
    "fulcrum.criptolayer.net"
   ],
-  "bch_tip_height": 980520,
-  "coins": 258,
-  "bch_unspent": 258,
+  "bch_tip_height": 980521,
+  "coins": 260,
+  "bch_unspent": 260,
   "bch_spent": 0,
   "unverified": 0,
   "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
