@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:53:31Z",
+ "generated_at": "2026-12-06T15:27:22Z",
  "coverage": {
   "blocks": [
    0,
@@ -9,9 +9,9 @@
   "last_block_time": "2014-01-01T00:30:26Z"
  },
  "chain_tip_at_export": {
-  "height": 979025,
-  "hash": "00000000000000000000bf4a8cafa69fd07b102d48fcc5a5901a38ed0aa306ac",
-  "read_at": "2026-12-06T14:53:33Z",
+  "height": 979027,
+  "hash": "000000000000000000002df9fb316334b3aeede51f556354c3467e38f7d42aff",
+  "read_at": "2026-12-06T15:27:24Z",
   "source": "mempool.space"
  },
  "methods": {

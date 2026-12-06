@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:14.248
+Aralık 2026'da, 2009 ve 2010 yıllarında madencilikle oluşturulmuş 258 bitcoin coini 17 yıl sonra ilk kez hareket etti. Bir okurumuz sordu: taşıyan sahibi mi, yoksa anahtarları ele geçiren biri mi?
+
+00:00:15.448 --> 00:00:24.688
+Hiçbir zincir kaydı bir anahtarın kimde olduğunu söyleyemez. Ama zincir, nelerin mümkün olduğunu daraltabilir. Her coin için dört kontrol yaptık.
+
+00:00:25.888 --> 00:00:41.872
+Birincisi: bir anahtar, eski ve hatalı bir imzadan sızmış olabilir mi? 258 anahtarın 0 tanesi, coini taşınmadan önce hiç imza atmamış. Önceki imza yoksa, sızacak bir şey de yok. Yeni imzalarda da tekrarlanan nonce yok.
+
+00:00:43.072 --> 00:01:00.712
+İkincisi: yazılım. 258 işlemin 252 tanesi aynı yapıda ve imzaların yalnızca %49'i low R. Bitcoin Core ve Electrum her imzayı low R'ye zorlar. Yani bu onların varsayılan çıktısı değil; düşük seviye bir kütüphaneyle yazılmış özel bir imzalayıcıya uyuyor.
+
+00:01:01.912 --> 00:01:13.360
+Üçüncüsü: önceki taşıyıcılarla aynı operasyon mu? 2025 ve 2026'da taşınan 179 erken coinin hiçbiri bu yapıyı kullanmadı ve hepsi low R. Bu yeni bir imzalayıcı.
+
+00:01:14.560 --> 00:01:30.064
+Dördüncüsü: çatal kopyaları. Bitcoin Cash, eCash ve Bitcoin SV'de 258 kopyanın 258 tanesi yerinde. Bitcoin'de imzalayan orada da imzalayabilir. Yerinde duran kopyalar anahtarların kimde olduğunu göstermez.
+
+00:01:31.264 --> 00:01:42.808
+Bu bir saldırı kanıtı değil ve kimseyi işaret etmiyor. Her rakam tek bir açık kanıt dosyasından geliyor. Bir sonraki hareketi Telegram'da 7 gün ücretsiz izleyin. WATAM Intelligence.
+
+00:01:44.008 --> 00:01:45.880
+Güvenmeden önce doğrula.
+
