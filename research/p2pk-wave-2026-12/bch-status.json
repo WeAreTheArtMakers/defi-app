@@ -1,17 +1,53 @@
 {
  "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
- "generated_at": "2026-12-06T16:27:50+00:00",
+ "generated_at": "2026-12-06T16:47:37+00:00",
  "servers": [
   "bch.loping.net",
   "fulcrum.criptolayer.net"
  ],
- "bch_tip_height": 980537,
- "coins": 270,
- "agreed": 270,
- "bch_unspent": 270,
+ "bch_tip_height": 980539,
+ "coins": 274,
+ "agreed": 274,
+ "bch_unspent": 274,
  "bch_spent": 0,
  "unverified": 0,
  "rows": [
+  {
+   "outpoint": "639f390a174c19a5f8b22e75c5e502a993eee47fa332a527f46048b90ff61313:0",
+   "btc_spent_height": 979033,
+   "btc_block_time": "2026-12-06T16:43:41Z",
+   "created_height": 30331,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "f83e57c9278045904ba11f5cdb5009a22ffb54960b7bb73d819f29dc07d4c706:0",
+   "btc_spent_height": 979032,
+   "btc_block_time": "2026-12-06T16:36:45Z",
+   "created_height": 33739,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3c2657d502a8705382d185ef37b221025e10866bae168c78248869411e1ee991:0",
+   "btc_spent_height": 979032,
+   "btc_block_time": "2026-12-06T16:36:45Z",
+   "created_height": 30580,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "7ae08359319c1cf4440a06d24d6d7f450e0262b8d3c5c9f621170300f851425a:0",
+   "btc_spent_height": 979032,
+   "btc_block_time": "2026-12-06T16:36:45Z",
+   "created_height": 32900,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
   {
    "outpoint": "e66274445cccf80ee3de3308653e1b423d9ac39c0f19b6099e7fbdeec9158508:0",
    "btc_spent_height": 979027,
