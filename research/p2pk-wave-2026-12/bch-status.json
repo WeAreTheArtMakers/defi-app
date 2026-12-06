@@ -1,17 +1,35 @@
 {
  "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
- "generated_at": "2026-12-06T11:52:57+00:00",
+ "generated_at": "2026-12-06T12:07:37+00:00",
  "servers": [
   "bch.loping.net",
   "fulcrum.criptolayer.net"
  ],
- "bch_tip_height": 980520,
- "coins": 258,
- "agreed": 258,
- "bch_unspent": 258,
+ "bch_tip_height": 980521,
+ "coins": 260,
+ "agreed": 260,
+ "bch_unspent": 260,
  "bch_spent": 0,
  "unverified": 0,
  "rows": [
+  {
+   "outpoint": "8d52a49e7c34b3fe8837e51ea000ebe8d07a8a91b1099082901bf32ac246a15c:0",
+   "btc_spent_height": 979007,
+   "btc_block_time": "2026-12-06T11:40:22Z",
+   "created_height": 33183,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3fc565e0842760f34f15b9cc746c8852b8e3023c5f2e99dcc28921510c06f7a6:0",
+   "btc_spent_height": 979005,
+   "btc_block_time": "2026-12-06T11:16:16Z",
+   "created_height": 33529,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
   {
    "outpoint": "c43536d709e17e0060896afc4b0215b84d002a41af7eb82abae021eee191b8ac:0",
    "btc_spent_height": 979001,
