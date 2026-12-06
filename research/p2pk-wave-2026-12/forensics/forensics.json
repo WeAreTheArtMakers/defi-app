@@ -1,12 +1,23 @@
 {
- "generated_at": "2026-12-06T12:06:26+00:00",
+ "generated_at": "2026-12-06T16:15:50+00:00",
+ "snapshot": {
+  "file": "forks/snapshot_state_20261206.json",
+  "coins": 258,
+  "sats_moved": 1290000000000,
+  "first_spend_height": 978573,
+  "last_spend_height": 979001,
+  "created_years": [
+   "2009",
+   "2010"
+  ]
+ },
  "fork_copies": {
   "bitcoin_cash": {
    "coins": 258,
    "unspent": 258,
    "spent": 0,
    "unverified": 0,
-   "checked_at": "2026-12-06T11:52:57+00:00",
+   "checked_at": "2026-12-06T16:15:49+00:00",
    "servers": [
     "bch.loping.net",
     "fulcrum.criptolayer.net"
