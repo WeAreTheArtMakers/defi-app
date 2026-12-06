@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.234
+For 17 years, they did not move.
+
+00:00:06.950 --> 00:00:16.478
+Then, in December 2026, 258 coins mined in 2009 and 2010 woke up. 12,900 bitcoin.
+
+00:00:17.780 --> 00:00:28.508
+A reader asked us the hard question: was it the owner, or someone who took the keys? A blockchain cannot name a key holder. But it can rule things out. We ran four checks.
+
+00:00:29.810 --> 00:00:42.866
+Check one. A key can leak from a flawed old signature. So we searched the history of every key. 0 of 258 had ever signed before its coin moved. No old signature. Nothing to leak.
+
+00:00:44.170 --> 00:00:59.674
+Check two. Every signature carries a fingerprint. Bitcoin Core and Electrum force a low R value, every time. Here, only 49%. This is not their default output. It is a custom signer, built on a low-level library.
+
+00:01:00.970 --> 00:01:10.954
+Check three. 179 early coins moved in 2025 and 2026. None used this construction. This is a new signer.
+
+00:01:12.250 --> 00:01:28.882
+Check four. In 2017, Bitcoin split. The same coins live on Bitcoin Cash, then Bitcoin SV and eCash. On all three, 258 of 258 copies are untouched. Whoever signed on Bitcoin could sign there too.
+
+00:01:30.180 --> 00:01:36.852
+None of this is evidence of an attack, and it identifies no one. Every number comes from one public evidence file.
+
+00:01:38.150 --> 00:01:41.726
+WATAM Intelligence. Verify before you trust.
+
