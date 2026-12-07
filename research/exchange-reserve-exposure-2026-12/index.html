@@ -87,7 +87,7 @@
   <section class="xr-sec alt"><div class="wrap">
     <h2>Method, coverage and caveats</h2>
     <p>Addresses: DefiLlama-Adapters <code>projects/helper/bitcoin-book</code> at commit <code>a387dda0c974</code>, read as text.
-      1,907 of 1,907 addresses read; balances are confirmed chain state from public Esplora servers
+      1,907 of 1,907 addresses in the book read, 1,371 of them attributed to exchanges and 19 to wrapped-BTC reserves; balances are confirmed chain state from public Esplora servers
       (blockstream.info, mempool.emzy.de, mempool.space), 210 of 210 sampled addresses read from both servers agreed.
       Exposed = Taproot output, or an address that has spent before.</p>
     <ul><li>Covers only the addresses DefiLlama lists for each exchange; exchanges hold BTC elsewhere too, and some (e.g. Coinbase) publish no addresses.</li><li>A public key on chain matters only if a cryptographically relevant quantum computer exists; it is not a vulnerability today.</li><li>Multisig (P2SH/P2WSH) needs several keys; exposure means the keys are visible, not that any key is weak.</li><li>No exchange is accused of anything; address reuse is a common, documented operating practice.</li></ul>

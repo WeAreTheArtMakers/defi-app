@@ -22,6 +22,8 @@
   "agreed": 210
  },
  "addresses_in_book": 1907,
+ "exchange_addresses_listed": 1371,
+ "wrapped_reserve_addresses_listed": 19,
  "addresses_scanned": 1907,
  "addresses_not_scanned": [],
  "exchanges": {
