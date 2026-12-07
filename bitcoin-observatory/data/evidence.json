@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:27:21Z",
+ "generated_at": "2026-12-07T14:28:43Z",
  "coverage": {
   "blocks": [
    0,
@@ -12,9 +12,9 @@
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 979153,
-  "hash": "00000000000000000000cea04e468c43e8f9527097d5f7217c32e32a399b4a0e",
-  "read_at": "2026-12-07T11:27:23Z",
+  "height": 979165,
+  "hash": "000000000000000000001bb014178f7e2ea0b02ae6ead6c3458e89ce1e8a87b3",
+  "read_at": "2026-12-07T14:28:44Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -33,16 +33,16 @@
  },
  "status_counts": {
   "spent": {
-   "outputs": 864773,
-   "sats": 2999503634899106
+   "outputs": 864782,
+   "sats": 2999548634899106
   },
   "unspendable": {
    "outputs": 3,
    "sats": 15000000000
   },
   "unspent": {
-   "outputs": 37121,
-   "sats": 169730658386179
+   "outputs": 37112,
+   "sats": 169685658386179
   },
   "unverified": {
    "outputs": 2,
@@ -55,9 +55,9 @@
   "note": "spent (two Electrum servers agree they are not in the UTXO set) after 31 Dec 2013; spending transaction not resolved; left out of the Time Machine and the CAI; included in nothing unspent"
  },
  "unspent": {
-  "outputs": 37121,
-  "sats": 169730658386179,
-  "keys": 36945,
+  "outputs": 37112,
+  "sats": 169685658386179,
+  "keys": 36936,
   "by_key_format": {
    "compressed": {
     "outputs": 2941,
@@ -72,8 +72,8 @@
     "sats": 20427
    },
    "uncompressed": {
-    "outputs": 33742,
-    "sats": 169168223112083
+    "outputs": 33733,
+    "sats": 169123223112083
    }
   }
  },
@@ -196,16 +196,16 @@
   "by_year": [
    {
     "year": 2009,
-    "watam_unspent_sats": 106746553000000,
+    "watam_unspent_sats": 106711553000000,
     "reference_unspent_sats": 106911553000000,
-    "ratio": 0.998457,
+    "ratio": 0.998129,
     "year_fully_in_coverage": true
    },
    {
     "year": 2010,
-    "watam_unspent_sats": 57391863748326,
+    "watam_unspent_sats": 57381863748326,
     "reference_unspent_sats": 58481863173759,
-    "ratio": 0.981362,
+    "ratio": 0.981191,
     "year_fully_in_coverage": true
    },
    {

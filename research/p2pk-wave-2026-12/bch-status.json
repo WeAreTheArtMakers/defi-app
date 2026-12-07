@@ -1,17 +1,98 @@
 {
  "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
- "generated_at": "2026-12-07T11:27:54+00:00",
+ "generated_at": "2026-12-07T14:29:20+00:00",
  "servers": [
   "bch.loping.net",
   "fulcrum.criptolayer.net"
  ],
- "bch_tip_height": 980660,
- "coins": 344,
- "agreed": 344,
- "bch_unspent": 344,
+ "bch_tip_height": 980675,
+ "coins": 353,
+ "agreed": 353,
+ "bch_unspent": 353,
  "bch_spent": 0,
  "unverified": 0,
  "rows": [
+  {
+   "outpoint": "307b99201b5dd4a633a65f576e8909d9778cf15db0e1bd686e7847db1822012a:0",
+   "btc_spent_height": 979165,
+   "btc_block_time": "2026-12-07T14:23:52Z",
+   "created_height": 29961,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "510f34bdf648c4317aa52f7d87f9b95f018d267c8ee3443fe9b31ea354bfbd04:0",
+   "btc_spent_height": 979165,
+   "btc_block_time": "2026-12-07T14:23:52Z",
+   "created_height": 30161,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "e58bb590d46a723ed98f71c047280078577a8cfea86a1ed2817540432b966e56:0",
+   "btc_spent_height": 979165,
+   "btc_block_time": "2026-12-07T14:23:52Z",
+   "created_height": 30019,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c3e493e6c76deefbfa8f437646d35dd0ecf2d14ae92c44a307a27553ee005c6b:0",
+   "btc_spent_height": 979161,
+   "btc_block_time": "2026-12-07T13:20:56Z",
+   "created_height": 33581,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3a9dc5397bcea03b72caa332c40af7704e76d0cef24d98fee6753595bac59d2e:0",
+   "btc_spent_height": 979158,
+   "btc_block_time": "2026-12-07T13:00:05Z",
+   "created_height": 32306,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "15b8cd78f18591fdf3bc5412b15866655bd41bb1ad837625534725243238681d:0",
+   "btc_spent_height": 979158,
+   "btc_block_time": "2026-12-07T13:00:05Z",
+   "created_height": 32063,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "34b24eec71543364f6d5ae9f8a3bbe3f8d870c213b7670d3b7c94e4b005abb5e:0",
+   "btc_spent_height": 979157,
+   "btc_block_time": "2026-12-07T12:53:47Z",
+   "created_height": 30765,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "9997c388dd73231586a2386819a380cc20cd1566adf03852265df2f73b72d130:0",
+   "btc_spent_height": 979157,
+   "btc_block_time": "2026-12-07T12:53:47Z",
+   "created_height": 32234,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "ab35b0ee5ce5407a333dae4c86cbbe295490a99d29aa95925228ed7299b28161:0",
+   "btc_spent_height": 979155,
+   "btc_block_time": "2026-12-07T12:00:19Z",
+   "created_height": 32682,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
   {
    "outpoint": "2a3cacc5857e84d95747c61b67e938465782036b4e7cef119a34b39de7442729:0",
    "btc_spent_height": 979153,
