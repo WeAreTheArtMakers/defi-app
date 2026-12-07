@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:01:07Z",
+ "generated_at": "2026-12-07T05:16:32Z",
  "coverage": {
   "blocks": [
    0,
@@ -12,9 +12,9 @@
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 979115,
-  "hash": "00000000000000000000db7b64f6b7bd82df75e72caa3431a6c71f06c85693f6",
-  "read_at": "2026-12-07T05:01:08Z",
+  "height": 979116,
+  "hash": "00000000000000000000ebc3c1c5afcbaf503044e001db8d2349d333b37246f9",
+  "read_at": "2026-12-07T05:16:34Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -33,16 +33,16 @@
  },
  "status_counts": {
   "spent": {
-   "outputs": 864557,
-   "sats": 2998423634899106
+   "outputs": 864754,
+   "sats": 2999408634899106
   },
   "unspendable": {
    "outputs": 3,
    "sats": 15000000000
   },
   "unspent": {
-   "outputs": 37337,
-   "sats": 170810658386179
+   "outputs": 37140,
+   "sats": 169825658386179
   },
   "unverified": {
    "outputs": 2,
@@ -55,9 +55,9 @@
   "note": "spent (two Electrum servers agree they are not in the UTXO set) after 31 Dec 2013; spending transaction not resolved; left out of the Time Machine and the CAI; included in nothing unspent"
  },
  "unspent": {
-  "outputs": 37337,
-  "sats": 170810658386179,
-  "keys": 37161,
+  "outputs": 37140,
+  "sats": 169825658386179,
+  "keys": 36964,
   "by_key_format": {
    "compressed": {
     "outputs": 2941,
@@ -72,8 +72,8 @@
     "sats": 20427
    },
    "uncompressed": {
-    "outputs": 33958,
-    "sats": 170248223112083
+    "outputs": 33761,
+    "sats": 169263223112083
    }
   }
  },
@@ -196,16 +196,16 @@
   "by_year": [
    {
     "year": 2009,
-    "watam_unspent_sats": 107446553000000,
+    "watam_unspent_sats": 106826553000000,
     "reference_unspent_sats": 106911553000000,
-    "ratio": 1.005004,
+    "ratio": 0.999205,
     "year_fully_in_coverage": true
    },
    {
     "year": 2010,
-    "watam_unspent_sats": 57771863748326,
+    "watam_unspent_sats": 57406863748326,
     "reference_unspent_sats": 58481863173759,
-    "ratio": 0.987859,
+    "ratio": 0.981618,
     "year_fully_in_coverage": true
    },
    {
@@ -309,12 +309,12 @@
  ],
  "cai_top_day": {
   "day": "2026-12-04",
-  "btc_moved_sats": 485000000000,
-  "outputs": 97,
-  "coin_years": 82075.23,
+  "btc_moved_sats": 515000000000,
+  "outputs": 103,
+  "coin_years": 87131.07,
   "oldest_days": 6208,
-  "z365": 6.63,
-  "z30": 6.63,
+  "z365": 6.66,
+  "z30": 6.66,
   "pct_all_prior": 1.0
  }
 }
