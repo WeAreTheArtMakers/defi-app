@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>WATAM DeFi Intelligence — Liquidity you can verify</title>
-<meta name="description" content="Independent liquidity data for token teams, exchanges and market makers: every order book of your token on 23 exchanges and its on-chain DEX pools, every five minutes, verified on chain.">
+<meta name="description" content="Independent liquidity data for token teams, exchanges and market makers: order books of your token on the exchanges where it is listed and verified (up to 23) and its on-chain DEX pools, sampled about every five minutes.">
 <link rel="canonical" href="https://defi.wearetheartmakers.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WATAM DeFi Intelligence">
 <meta property="og:url" content="https://defi.wearetheartmakers.com/">
 <meta property="og:title" content="WATAM DeFi Intelligence — Liquidity you can verify">
-<meta property="og:description" content="Liquidity you can verify, not liquidity you are told about. Every book on 23 exchanges and on-chain DEX pools, every five minutes, history kept.">
+<meta property="og:description" content="Liquidity you can verify, not liquidity you are told about. Order books on up to 23 exchanges and on-chain DEX pools, sampled about every five minutes, history kept.">
 <meta property="og:image" content="https://defi.wearetheartmakers.com/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -320,7 +320,7 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
       <div class="lede">
         <p class="kicker">Independent liquidity data for token teams, exchanges and market makers</p>
         <h1><span class="line"><span>Liquidity you can verify.</span></span><span class="line"><span>Not liquidity you are told about.</span></span></h1>
-        <p class="sub">WATAM DeFi Intelligence reads every order book of your token on 23 exchanges and its on-chain DEX pools at the same moment, every five minutes, keeps the history, and counts a pair only after verifying it on chain. Depth from $1,000 to $500,000 within 1% and 2%, hour by hour, including the minutes that matter.</p>
+        <p class="sub">WATAM DeFi Intelligence samples the order books of your token on the exchanges where it is listed and verified (up to 23; the catalog and app show each token's coverage) and its on-chain DEX pools, about every five minutes, keeps the history, and counts a trading pair only after checking its identity on chain. Exchange books are exchange data, sampled to a fixed depth per venue (top levels), with truncation flagged. Depth from $1,000 to $500,000 within 1% and 2%, hour by hour, including the minutes that matter.</p>
         <div class="ctas">
           <a class="btn primary" href="#film">Watch the 2-minute film</a>
           <a class="btn" href="https://app.wearetheartmakers.com/s/8qX1Dg-Cs-l6">See a live Scorecard</a>
@@ -355,12 +355,12 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
     <div class="wrap">
       <h2 id="h-wat">What makes WATAM different</h2>
       <ul class="why" style="margin-top:36px">
-        <li><h3>Every book, the same moment</h3><p>23 exchanges and on-chain DEX pools, every five minutes, with the history kept. A snapshot shows now; we show every five minutes, including the minutes that mattered.</p></li>
-        <li><h3>Verified on chain</h3><p>A trading pair counts only when its price matches the token's on-chain price. Contract-level identity, not ticker guesses.</p></li>
+        <li><h3>Books and pools, sampled together</h3><p>Up to 23 exchanges and on-chain DEX pools, sampled about every five minutes, with the history kept; coverage depends on where a token is listed. A snapshot shows now; we show every five minutes, including the minutes that mattered.</p></li>
+        <li><h3>Pair identity checked on chain</h3><p>A trading pair counts only when its price matches the token's on-chain price. Contract-level identity, not ticker guesses. The order books themselves are exchange data.</p></li>
         <li><h3>What a sale really returns</h3><p>What a real sell of your token would receive, next to every book.</p></li>
         <li><h3>Stress and unlock receipts</h3><p>Liquidation cascades, open interest, funding and upcoming unlocks, measured against your depth.</p></li>
         <li><h3>Independent</h3><p>No data from your market maker and nothing to integrate. A book is the total of every maker on the pair.</p></li>
-        <li><h3>Twelve months of context</h3><p>Monthly history for every token we track, so your first 30 days start with a year behind them.</p></li>
+        <li><h3>Twelve months of context</h3><p>Monthly history snapshots (one day per month, to 1 November 2026) for the 50 tokens and 13 exchanges in our history set, so your first 30 days can start with a year behind them where a token is covered.</p></li>
       </ul>
       <p class="range">Depth levels from $1,000 to $500,000 · within 1% and 2% · per exchange, per hour.</p>
       <div class="vision">
@@ -581,7 +581,7 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
         <li><h3><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="8.5" fill="none" stroke="var(--brass)" stroke-width="1.5"/><path d="M11 6v5l3.5 2" fill="none" stroke="var(--brass)" stroke-width="1.5" stroke-linecap="round"/></svg>Shorter research</h3><p>A finding arrives with its pools, block range, largest transactions and method, so your analyst starts from the evidence instead of collecting it.</p></li>
         <li><h3><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2.5l7.5 3v5.5c0 4.4-3.2 7.6-7.5 8.5-4.3-.9-7.5-4.1-7.5-8.5V5.5z" fill="none" stroke="var(--brass)" stroke-width="1.5"/><path d="M7.5 11l2.5 2.5 4.5-5" fill="none" stroke="var(--brass)" stroke-width="1.5" stroke-linecap="round"/></svg>Quality checks before numbers</h3><p>Coverage, decoding and uniqueness gates run before anything is published. Swaps without a usable price stay unvalued, never counted as zero.</p></li>
         <li><h3><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M4 7h11l-3-3M18 15H7l3 3" fill="none" stroke="var(--brass)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Reproducible findings</h3><p>Detection SQL with its hash, a public-node recipe, method and code versions. Your team or auditor can arrive at the same numbers without us.</p></li>
-        <li><h3><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M2.5 12h4l2-5 4 9 2-4h5" fill="none" stroke="var(--brass)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Monitoring that keeps running</h3><p>Catalog tokens are refreshed on a schedule (EVM every 12 hours, TON every 3, Solana hourly) and audited for data quality, with anomaly alerts by email on the EVM networks.</p></li>
+        <li><h3><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M2.5 12h4l2-5 4 9 2-4h5" fill="none" stroke="var(--brass)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Scheduled monitoring</h3><p>Catalog tokens are refreshed on a schedule (EVM every 12 hours, TON every 3, Solana hourly) and audited for data quality, with anomaly alerts by email on the EVM networks. Some tokens can be stale or on hold; the token catalog shows each token's status.</p></li>
       </ul>
       <p class="vs">With a query platform such as Dune you write and check the SQL yourself; with an in-house build you also run and maintain the pipeline. Here the checks, the evidence trail and the monitoring come with every finding, and Dune remains an optional cross-check.</p>
     </div>
@@ -605,7 +605,7 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
         <ul class="exit-facts">
           <li><h3>DEX pools, every hour</h3><p>±2&nbsp;% depth read from on-chain pool state, hour by hour, for the tokens in our catalog. An hour that was not measured stays a gap, never a zero.</p></li>
           <li><h3>Each exchange on its own</h3><p>Once a token is tracked, its order book on each covered exchange is sampled every 5 minutes. One order only meets one book, so a sum across exchanges is never the verdict. A verdict needs 24 tracked hours.</p></li>
-          <li><h3>Perpetuals and liquidations</h3><p>A linear perpetual contract counts only when its price is within 3&nbsp;% of the DEX price; open interest where the venue states it. Liquidations from the public streams of Binance, Bybit and OKX; Binance and OKX publish only part of theirs, so those sums are lower bounds.</p></li>
+          <li><h3>Perpetuals and liquidations</h3><p>A linear perpetual contract counts only when its price is within 3&nbsp;% of the DEX price; open interest where the venue states it. Liquidations from public streams (venues listed under Liquidation streams below); Binance and OKX publish only part of theirs, so those sums are lower bounds.</p></li>
         </ul>
       </div>
       <!-- scorecard:begin (generated by scripts/build_token_pages.py from /api/public/scorecard-coverage; edit the script, not this block) -->
