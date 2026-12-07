@@ -1,22 +1,22 @@
 {
  "title": "The December 2026 P2PK wave",
- "generated_at": "2026-12-06T23:55:34Z",
- "snapshot_block": 979085,
- "snapshot_block_hash": "0000000000000000000176547d39fedc9996423b349b0b73c07277094f67bc52",
+ "generated_at": "2026-12-07T00:53:33Z",
+ "snapshot_block": 979091,
+ "snapshot_block_hash": "0000000000000000000051599192a8c833f4be7b73d8c435e15aae3f30d93235",
  "method": "p2pk-movement-watch/0.1-beta",
  "verification": "Block hash agreed by two Esplora operators; raw block verified locally (header hash, proof of work, prev-hash linkage, merkle root). Inputs matched by outpoint, so compressed and uncompressed keys are both seen.",
  "coverage": "Unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK Ledger (status read 2026-12-04 from two Electrum servers in agreement). P2PK outputs created after 2013 are not watched.",
  "disclaimer": "A movement is not an attack and says nothing about who moved the coins. Patoshi-style or 'Satoshi-era' labels are not proof of ownership.",
  "source_feed": "https://app.wearetheartmakers.com/api/public/p2pk/movements",
  "summary": {
-  "movements": 302,
-  "sats_moved": 1510000000000,
-  "spending_transactions": 302,
-  "blocks": 166,
+  "movements": 304,
+  "sats_moved": 1520000000000,
+  "spending_transactions": 304,
+  "blocks": 168,
   "first_block": 978573,
-  "last_block": 979085,
+  "last_block": 979088,
   "first_time": "2026-12-03T04:27:35Z",
-  "last_time": "2026-12-06T23:46:05Z",
+  "last_time": "2026-12-07T00:35:20Z",
   "created_first": "2009-12-04",
   "created_last": "2010-06-24",
   "created_height_min": 28704,
@@ -24,12 +24,12 @@
   "dormant_years_min": 16.4,
   "dormant_years_max": 17.0,
   "key_formats": {
-   "uncompressed": 302
+   "uncompressed": 304
   },
   "output_values_sats": {
-   "5000000000": 302
+   "5000000000": 304
   },
-  "transactions_with_dominant_construction": 296,
+  "transactions_with_dominant_construction": 298,
   "dominant_construction": {
    "version": 1,
    "locktime_zero": true,
@@ -40,18 +40,18 @@
    ]
   },
   "constructions": 2,
-  "same_key_dust_inputs_swept": 1063,
-  "transactions_sweeping_same_key_dust": 296,
-  "other_inputs": 1063,
-  "destination_outputs": 302,
-  "destination_sats": 1510000339022,
+  "same_key_dust_inputs_swept": 1069,
+  "transactions_sweeping_same_key_dust": 298,
+  "other_inputs": 1069,
+  "destination_outputs": 304,
+  "destination_sats": 1520000339384,
   "destination_sats_by_key_status": {
-   "hidden": 1510000339022
+   "hidden": 1520000339384
   },
-  "destination_fresh_addresses": 236,
-  "destination_unique_addresses": 302,
+  "destination_fresh_addresses": 238,
+  "destination_unique_addresses": 304,
   "destination_types": {
-   "v0_p2wsh": 296,
+   "v0_p2wsh": 298,
    "v0_p2wpkh": 6
   },
   "destination_outputs_moved_again": 0,
@@ -65,11 +65,11 @@
   "peak_day": "2026-12-04",
   "peak_day_sats": 515000000000,
   "last_day_at_least_as_large_before": "2013-07-03",
-  "window_days": 4,
-  "window_sats": 1510000000000,
+  "window_days": 5,
+  "window_sats": 1520000000000,
   "last_window_at_least_as_large_before": "2013-07-01",
   "year": "2026",
-  "year_sats": 1795000000000,
+  "year_sats": 1805000000000,
   "last_year_at_least_as_large": "2017",
   "by_year_sats": {
    "2014": 2757939000000,
@@ -84,14 +84,14 @@
    "2023": 160000000000,
    "2024": 984700000000,
    "2025": 40000000000,
-   "2026": 1795000000000
+   "2026": 1805000000000
   }
  },
  "destination_watch": {
-  "destinations": 302,
-  "still_unspent": 302,
-  "unspent_hours_median": 40.8,
-  "unspent_hours_max": 91.5,
+  "destinations": 304,
+  "still_unspent": 304,
+  "unspent_hours_median": 41.7,
+  "unspent_hours_max": 92.4,
   "next_transactions": 0,
   "consolidations": 0,
   "outputs_consolidated": 0,
@@ -144,9 +144,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:03Z",
-    "followed_at": "2026-12-06T23:19:43Z"
+    "followed_at": "2026-12-07T00:23:15Z"
    },
-   "confirmations": 513
+   "confirmations": 519
   },
   {
    "outpoint": "6b4e78a6bec193e42e8fafe6f5e79eec78acfbba8fec3411991a1c95f5481040:0",
@@ -191,9 +191,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:06Z",
-    "followed_at": "2026-12-06T23:19:42Z"
+    "followed_at": "2026-12-07T00:23:15Z"
    },
-   "confirmations": 510
+   "confirmations": 516
   },
   {
    "outpoint": "d3dbd91a8d9a081f3a2f92b097ddf0afbe7919016c0499080bf2c957622c2ea4:0",
@@ -238,9 +238,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:10Z",
-    "followed_at": "2026-12-06T23:19:42Z"
+    "followed_at": "2026-12-07T00:23:14Z"
    },
-   "confirmations": 506
+   "confirmations": 512
   },
   {
    "outpoint": "1132e7b0e7816b00d77e6762ec35eea76a5b63e3bfa80bb643ded46192f264ba:0",
@@ -285,9 +285,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:13Z",
-    "followed_at": "2026-12-06T23:19:41Z"
+    "followed_at": "2026-12-07T00:23:14Z"
    },
-   "confirmations": 503
+   "confirmations": 509
   },
   {
    "outpoint": "569093825152be1b96ee047143771135a63ba43b2ce4bdb6d3d2f0a1f8463855:0",
@@ -332,9 +332,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:15Z",
-    "followed_at": "2026-12-06T23:19:41Z"
+    "followed_at": "2026-12-07T00:23:13Z"
    },
-   "confirmations": 502
+   "confirmations": 508
   },
   {
    "outpoint": "ba7d7852b79766a1c9158b7bc2ede4b0123c804188d71b21c650051a71a9e820:0",
@@ -379,9 +379,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:19Z",
-    "followed_at": "2026-12-06T23:19:40Z"
+    "followed_at": "2026-12-07T00:23:12Z"
    },
-   "confirmations": 500
+   "confirmations": 506
   },
   {
    "outpoint": "a7cbe4194fe2d6459efb7f02fd017faf2ee4ae72df398594bde0ad34e5a562b3:0",
@@ -426,9 +426,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:21Z",
-    "followed_at": "2026-12-06T23:19:39Z"
+    "followed_at": "2026-12-07T00:23:12Z"
    },
-   "confirmations": 494
+   "confirmations": 500
   },
   {
    "outpoint": "d4602fc07701102e5ae82081ac1b2722859eb37e806699fefe592c4b20a0c115:0",
@@ -473,9 +473,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:24Z",
-    "followed_at": "2026-12-06T23:19:38Z"
+    "followed_at": "2026-12-07T00:23:11Z"
    },
-   "confirmations": 494
+   "confirmations": 500
   },
   {
    "outpoint": "1026f578d45bf4c925883506860cde3dae6c89e926ba92e27475dc57fd895817:0",
@@ -520,9 +520,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:35Z",
-    "followed_at": "2026-12-06T23:19:38Z"
+    "followed_at": "2026-12-07T00:23:11Z"
    },
-   "confirmations": 493
+   "confirmations": 499
   },
   {
    "outpoint": "3d3aa733fac567dbd06ffea38a25716d84572c9a3435dbf72f7755d8d0dcde22:0",
@@ -567,9 +567,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:32Z",
-    "followed_at": "2026-12-06T23:19:37Z"
+    "followed_at": "2026-12-07T00:23:10Z"
    },
-   "confirmations": 493
+   "confirmations": 499
   },
   {
    "outpoint": "d4c6adf146340c9ee1b63d5b18e240ad187324c7a8549d33f6489f99456c6401:0",
@@ -614,9 +614,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:28Z",
-    "followed_at": "2026-12-06T23:19:37Z"
+    "followed_at": "2026-12-07T00:23:09Z"
    },
-   "confirmations": 493
+   "confirmations": 499
   },
   {
    "outpoint": "de9759a84ba887de849709a129505b5baaea3672e78321c110d5123748dc9e07:0",
@@ -661,9 +661,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:38Z",
-    "followed_at": "2026-12-06T23:19:36Z"
+    "followed_at": "2026-12-07T00:23:09Z"
    },
-   "confirmations": 493
+   "confirmations": 499
   },
   {
    "outpoint": "5056d4e22459422b3d46bc2f868b6e543fa4a175f7cbef9cf90fdfd60a66975f:0",
@@ -708,9 +708,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:41Z",
-    "followed_at": "2026-12-06T23:19:36Z"
+    "followed_at": "2026-12-07T00:23:08Z"
    },
-   "confirmations": 492
+   "confirmations": 498
   },
   {
    "outpoint": "1c3a769dac84a08f544d422a9372e94868a8f0688b43b51b788cd3b9522aa638:0",
@@ -755,9 +755,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:48Z",
-    "followed_at": "2026-12-06T23:19:35Z"
+    "followed_at": "2026-12-07T00:23:08Z"
    },
-   "confirmations": 488
+   "confirmations": 494
   },
   {
    "outpoint": "4563aa4f05ec95e3fe5e66119c47677463994e9bbfdfd884fb721fa470c79675:0",
@@ -802,9 +802,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:45Z",
-    "followed_at": "2026-12-06T23:19:35Z"
+    "followed_at": "2026-12-07T00:23:07Z"
    },
-   "confirmations": 488
+   "confirmations": 494
   },
   {
    "outpoint": "46b19d8eb1cc7a89249e4a405a23830ed8b88914be48024d21ec7f9cb1f77e56:0",
@@ -849,9 +849,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:51Z",
-    "followed_at": "2026-12-06T23:19:34Z"
+    "followed_at": "2026-12-07T00:23:06Z"
    },
-   "confirmations": 488
+   "confirmations": 494
   },
   {
    "outpoint": "27dcb0fa15e43c5be9231304fe484117341f8011dc1d32cc33f9ada8a0eed754:0",
@@ -896,9 +896,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:53:56Z",
-    "followed_at": "2026-12-06T23:19:33Z"
+    "followed_at": "2026-12-07T00:23:06Z"
    },
-   "confirmations": 446
+   "confirmations": 452
   },
   {
    "outpoint": "96d718d650a330d7557226a608a495aee01aa81ae6beff47e9f9a70970226070:0",
@@ -943,9 +943,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:00Z",
-    "followed_at": "2026-12-06T23:19:32Z"
+    "followed_at": "2026-12-07T00:23:05Z"
    },
-   "confirmations": 446
+   "confirmations": 452
   },
   {
    "outpoint": "3b7641262ff5f6eb42fe984dd35cf40d877cbebbcc0a0c6ca33f8c5d2270cd48:0",
@@ -990,9 +990,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:10Z",
-    "followed_at": "2026-12-06T23:19:32Z"
+    "followed_at": "2026-12-07T00:23:05Z"
    },
-   "confirmations": 442
+   "confirmations": 448
   },
   {
    "outpoint": "a3300302cf3ffb134c0df88978481006bcfe807229b8d3f5a15d75e89540fc90:0",
@@ -1037,9 +1037,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:13Z",
-    "followed_at": "2026-12-06T23:19:31Z"
+    "followed_at": "2026-12-07T00:23:04Z"
    },
-   "confirmations": 442
+   "confirmations": 448
   },
   {
    "outpoint": "dfc647bf1b4ffbb5d5a39a4ad2bfdc14ebe4991cc1013553737055fda3c19f61:0",
@@ -1084,9 +1084,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:05Z",
-    "followed_at": "2026-12-06T23:19:31Z"
+    "followed_at": "2026-12-07T00:23:04Z"
    },
-   "confirmations": 442
+   "confirmations": 448
   },
   {
    "outpoint": "028fdea4a4cde01fe5397a221c36079dc7876cbac3ac3a8d63cd03a715fc4e49:0",
@@ -1131,9 +1131,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:16Z",
-    "followed_at": "2026-12-06T23:19:30Z"
+    "followed_at": "2026-12-07T00:23:03Z"
    },
-   "confirmations": 440
+   "confirmations": 446
   },
   {
    "outpoint": "4291949d7a8d82e218f61215e24f08d96e8eb07a91781ff78f5e33d8afd1f107:0",
@@ -1178,9 +1178,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:29Z",
-    "followed_at": "2026-12-06T23:19:30Z"
+    "followed_at": "2026-12-07T00:23:02Z"
    },
-   "confirmations": 440
+   "confirmations": 446
   },
   {
    "outpoint": "84be5140196f52c7e5a9ab2c930878dcd95bb15ba0fcfb5c4d45e149dc78fa03:0",
@@ -1225,9 +1225,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:20Z",
-    "followed_at": "2026-12-06T23:19:29Z"
+    "followed_at": "2026-12-07T00:23:02Z"
    },
-   "confirmations": 440
+   "confirmations": 446
   },
   {
    "outpoint": "b71061762eb25a4567fc6c5bbe5ac0fa9b0405fa440356eaf2e432a447d9c100:0",
@@ -1272,9 +1272,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:24Z",
-    "followed_at": "2026-12-06T23:19:28Z"
+    "followed_at": "2026-12-07T00:23:01Z"
    },
-   "confirmations": 440
+   "confirmations": 446
   },
   {
    "outpoint": "792595f3ca918fe87cf92b2e32ec0610d11768559707ac525597722daeed2f34:0",
@@ -1319,9 +1319,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:31Z",
-    "followed_at": "2026-12-06T23:19:28Z"
+    "followed_at": "2026-12-07T00:23:01Z"
    },
-   "confirmations": 439
+   "confirmations": 445
   },
   {
    "outpoint": "660e473bd747d9dc867843f31920810269f5b2e238810ea292ca1c11d5815837:0",
@@ -1366,9 +1366,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:34Z",
-    "followed_at": "2026-12-06T23:19:27Z"
+    "followed_at": "2026-12-07T00:23:00Z"
    },
-   "confirmations": 430
+   "confirmations": 436
   },
   {
    "outpoint": "34f2d9c5d283e8b878b78e1357350125a93fcdc5e7fd9508dbebeef57c341932:0",
@@ -1413,9 +1413,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:49Z",
-    "followed_at": "2026-12-06T23:19:26Z"
+    "followed_at": "2026-12-07T00:22:58Z"
    },
-   "confirmations": 403
+   "confirmations": 409
   },
   {
    "outpoint": "6729e05599be26dd2dd9df8adced0d2174577fa5933e0011a0f0534a1b0f1750:0",
@@ -1460,9 +1460,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:44Z",
-    "followed_at": "2026-12-06T23:19:26Z"
+    "followed_at": "2026-12-07T00:22:58Z"
    },
-   "confirmations": 403
+   "confirmations": 409
   },
   {
    "outpoint": "6b463d5a5df98ea57a321d568222dc878198d324b73e2f3ad902517d1a8b7941:0",
@@ -1507,9 +1507,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:37Z",
-    "followed_at": "2026-12-06T23:19:25Z"
+    "followed_at": "2026-12-07T00:22:57Z"
    },
-   "confirmations": 403
+   "confirmations": 409
   },
   {
    "outpoint": "95962c306903246da4cd5363278f1f24b1ac88eca235b6aad3f0af384bea5f59:0",
@@ -1554,9 +1554,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:46Z",
-    "followed_at": "2026-12-06T23:19:25Z"
+    "followed_at": "2026-12-07T00:22:56Z"
    },
-   "confirmations": 403
+   "confirmations": 409
   },
   {
    "outpoint": "f3de63564cdfada248bb3ff66cc0ceb9d78dfd54fd77b9806d6d83f7a1c0f331:0",
@@ -1601,9 +1601,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:51Z",
-    "followed_at": "2026-12-06T23:19:24Z"
+    "followed_at": "2026-12-07T00:22:56Z"
    },
-   "confirmations": 403
+   "confirmations": 409
   },
   {
    "outpoint": "f6d241146cdd3fb31945d1327f89b86fd89ec89a2ebe63fab5e5e8bbe9d4d631:0",
@@ -1648,9 +1648,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:40Z",
-    "followed_at": "2026-12-06T23:19:23Z"
+    "followed_at": "2026-12-07T00:22:55Z"
    },
-   "confirmations": 403
+   "confirmations": 409
   },
   {
    "outpoint": "4db0dbcc48f645d421f8fa5245799bfdec811fa4486cb352e10a481f5e920650:0",
@@ -1695,9 +1695,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:55Z",
-    "followed_at": "2026-12-06T23:19:23Z"
+    "followed_at": "2026-12-07T00:22:54Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "644fd2c449962352f2df9357e0a46e526a8c9d9937783f9afe8a72347a2f652e:0",
@@ -1742,9 +1742,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:20Z",
-    "followed_at": "2026-12-06T23:19:22Z"
+    "followed_at": "2026-12-07T00:22:54Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "6770da9c006116e2a5740620dd60f91c3139bfaec88f5f4b001c46f597848c5b:0",
@@ -1789,9 +1789,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:23Z",
-    "followed_at": "2026-12-06T23:19:22Z"
+    "followed_at": "2026-12-07T00:22:53Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "746771ac0a7829635af3dfa06e9cd9f2a0ed296bd3774ceac5865f080cfb3024:0",
@@ -1836,9 +1836,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:09Z",
-    "followed_at": "2026-12-06T23:19:21Z"
+    "followed_at": "2026-12-07T00:22:52Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "7519b5a1489fb2491768adf972f2ecbd06bf0decf811842f5409f06a98acf99a:0",
@@ -1883,9 +1883,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:59Z",
-    "followed_at": "2026-12-06T23:19:21Z"
+    "followed_at": "2026-12-07T00:22:52Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "acc3a6701b581312858077fe95b34f46aef7e3277c16419907a54a4809b93e1f:0",
@@ -1930,9 +1930,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:02Z",
-    "followed_at": "2026-12-06T23:19:20Z"
+    "followed_at": "2026-12-07T00:22:51Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "f7d7403f06d79b0b86352880d7b3c8822f4b1053bddbac95c272e0e0377197f8:0",
@@ -1977,9 +1977,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:17Z",
-    "followed_at": "2026-12-06T23:19:19Z"
+    "followed_at": "2026-12-07T00:22:50Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "fb50d550ff77223e26d2bdcb06952908cd6c6d4a6f361de47706bad38846b225:0",
@@ -2024,9 +2024,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:13Z",
-    "followed_at": "2026-12-06T23:19:18Z"
+    "followed_at": "2026-12-07T00:22:49Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "fd23387a9818de76a242576a25bc2497d1600b0febbabb1b565e9173f948b1b3:0",
@@ -2071,9 +2071,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:05Z",
-    "followed_at": "2026-12-06T23:19:18Z"
+    "followed_at": "2026-12-07T00:22:49Z"
    },
-   "confirmations": 402
+   "confirmations": 408
   },
   {
    "outpoint": "15bfe3a044c5dbb7456c3354f5cd870e7a332981f767362666eaf4cef8c92b7f:0",
@@ -2118,9 +2118,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:26Z",
-    "followed_at": "2026-12-06T23:19:17Z"
+    "followed_at": "2026-12-07T00:22:48Z"
    },
-   "confirmations": 401
+   "confirmations": 407
   },
   {
    "outpoint": "7fe0f3fbd762ce8fd3c5904cea31655c7d47e5ffc8360592b255ca504350f4b1:0",
@@ -2165,9 +2165,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:29Z",
-    "followed_at": "2026-12-06T23:19:17Z"
+    "followed_at": "2026-12-07T00:22:48Z"
    },
-   "confirmations": 401
+   "confirmations": 407
   },
   {
    "outpoint": "eddec85ec9ff384fead9a93f485b0e5d107a904b436f11bb9b292413cd52a92a:0",
@@ -2212,9 +2212,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:32Z",
-    "followed_at": "2026-12-06T23:19:16Z"
+    "followed_at": "2026-12-07T00:22:47Z"
    },
-   "confirmations": 401
+   "confirmations": 407
   },
   {
    "outpoint": "7a8a5c8acc3ed51923dc0041779674f0285e7214219ac73d52d62b6292bbb64e:0",
@@ -2259,9 +2259,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:35Z",
-    "followed_at": "2026-12-06T23:19:16Z"
+    "followed_at": "2026-12-07T00:22:46Z"
    },
-   "confirmations": 400
+   "confirmations": 406
   },
   {
    "outpoint": "762a0034d65249f907e0d35425fcb4fc4a7e58a750c91a44c283a462e55ae76a:0",
@@ -2306,9 +2306,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:43Z",
-    "followed_at": "2026-12-06T23:19:15Z"
+    "followed_at": "2026-12-07T00:22:45Z"
    },
-   "confirmations": 398
+   "confirmations": 404
   },
   {
    "outpoint": "776ef3dfab29feff9c81efc2838f1106c76a6d70891b0166eb771d765aa48505:0",
@@ -2353,9 +2353,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:41Z",
-    "followed_at": "2026-12-06T23:19:15Z"
+    "followed_at": "2026-12-07T00:22:45Z"
    },
-   "confirmations": 398
+   "confirmations": 404
   },
   {
    "outpoint": "8183bfc2d98086a7d4f1c659fb77bbcc35e967d16eaa6b6a9e362b8b52fc7037:0",
@@ -2400,9 +2400,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:48Z",
-    "followed_at": "2026-12-06T23:19:14Z"
+    "followed_at": "2026-12-07T00:22:44Z"
    },
-   "confirmations": 398
+   "confirmations": 404
   },
   {
    "outpoint": "eba4b851e8885eee0b57e16123f93b641efe725d25acce14b0955ad3b26109a7:0",
@@ -2447,9 +2447,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:46Z",
-    "followed_at": "2026-12-06T23:19:13Z"
+    "followed_at": "2026-12-07T00:22:44Z"
    },
-   "confirmations": 398
+   "confirmations": 404
   },
   {
    "outpoint": "fdef0fe68d41e6a395eef777d323c28507baa3882f2b1173d73740853166b053:0",
@@ -2494,9 +2494,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:37Z",
-    "followed_at": "2026-12-06T23:19:12Z"
+    "followed_at": "2026-12-07T00:22:43Z"
    },
-   "confirmations": 398
+   "confirmations": 404
   },
   {
    "outpoint": "9d0413cba650847f3a54447e9cb00802c1edbfddd539d719161c33f0156e7a4b:0",
@@ -2541,9 +2541,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:51Z",
-    "followed_at": "2026-12-06T23:19:12Z"
+    "followed_at": "2026-12-07T00:22:42Z"
    },
-   "confirmations": 397
+   "confirmations": 403
   },
   {
    "outpoint": "445faa5b0f9b7ace9a0f12919557aee1a1e047a9b49a6b59140b7b8930b3b3a9:0",
@@ -2588,9 +2588,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:53Z",
-    "followed_at": "2026-12-06T23:19:11Z"
+    "followed_at": "2026-12-07T00:22:42Z"
    },
-   "confirmations": 396
+   "confirmations": 402
   },
   {
    "outpoint": "9f2a9a0eb2d6957746d45ea81278c90c83b570d75de06f906854011dafb75507:0",
@@ -2635,9 +2635,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:00Z",
-    "followed_at": "2026-12-06T23:19:11Z"
+    "followed_at": "2026-12-07T00:22:41Z"
    },
-   "confirmations": 396
+   "confirmations": 402
   },
   {
    "outpoint": "d36acb5dda16b6ec53f8bea0c16ce8016f92c7682e3908b9036b69af0e02cdfc:0",
@@ -2682,9 +2682,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:58Z",
-    "followed_at": "2026-12-06T23:19:10Z"
+    "followed_at": "2026-12-07T00:22:40Z"
    },
-   "confirmations": 396
+   "confirmations": 402
   },
   {
    "outpoint": "ec63192cd89e2ac43ee623363e81181556e963d9d96b6bfba98bc42d8bab8f92:0",
@@ -2729,9 +2729,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:55:56Z",
-    "followed_at": "2026-12-06T23:19:09Z"
+    "followed_at": "2026-12-07T00:22:40Z"
    },
-   "confirmations": 396
+   "confirmations": 402
   },
   {
    "outpoint": "ff968943037c2ea64232de014470386d5a7b8aa41c6b6f8c2afcddf3675bde6b:0",
@@ -2776,9 +2776,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:03Z",
-    "followed_at": "2026-12-06T23:19:09Z"
+    "followed_at": "2026-12-07T00:22:39Z"
    },
-   "confirmations": 392
+   "confirmations": 398
   },
   {
    "outpoint": "56da5e9165d84fa547a00df5e5e4bebea39d2f6cc6a6b7c5942030ed6c4f1e72:0",
@@ -2823,9 +2823,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:07Z",
-    "followed_at": "2026-12-06T23:19:08Z"
+    "followed_at": "2026-12-07T00:22:37Z"
    },
-   "confirmations": 391
+   "confirmations": 397
   },
   {
    "outpoint": "9b5c340675f7191eadf1b2683e2ac0aa9f0bf355d020b602922500a341444c89:0",
@@ -2870,9 +2870,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:12Z",
-    "followed_at": "2026-12-06T23:19:08Z"
+    "followed_at": "2026-12-07T00:22:37Z"
    },
-   "confirmations": 385
+   "confirmations": 391
   },
   {
    "outpoint": "0827684ce1a49b0c3e17431a240bd1b664ba75b9483c872033c3a1759484c87b:0",
@@ -2917,9 +2917,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:16Z",
-    "followed_at": "2026-12-06T23:19:07Z"
+    "followed_at": "2026-12-07T00:22:36Z"
    },
-   "confirmations": 382
+   "confirmations": 388
   },
   {
    "outpoint": "7df0ccc4b3687f83b8948a6b1826fed40b878deac5b28eb8fbd326d4cb04245d:0",
@@ -2964,9 +2964,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:23Z",
-    "followed_at": "2026-12-06T23:19:07Z"
+    "followed_at": "2026-12-07T00:22:35Z"
    },
-   "confirmations": 382
+   "confirmations": 388
   },
   {
    "outpoint": "a1ae602b2464130e7b50bffc7c32e99e352ee5e055b40282c2ceb16adad95051:0",
@@ -3011,9 +3011,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:20Z",
-    "followed_at": "2026-12-06T23:19:06Z"
+    "followed_at": "2026-12-07T00:22:35Z"
    },
-   "confirmations": 382
+   "confirmations": 388
   },
   {
    "outpoint": "bc0b672be19d5975a58b8135d94b7e2957d0734c7a54581ea23c440058d59962:0",
@@ -3058,9 +3058,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:18Z",
-    "followed_at": "2026-12-06T23:19:05Z"
+    "followed_at": "2026-12-07T00:22:34Z"
    },
-   "confirmations": 382
+   "confirmations": 388
   },
   {
    "outpoint": "b05e19439ce1efa7d5bc38c47af0226f476978496f1ee13ca3c07d59097c29b2:0",
@@ -3105,9 +3105,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:27Z",
-    "followed_at": "2026-12-06T23:19:04Z"
+    "followed_at": "2026-12-07T00:22:33Z"
    },
-   "confirmations": 381
+   "confirmations": 387
   },
   {
    "outpoint": "ae26f535371eda809a77c958f6f7d3da8697d592de670db7c160cc174e1ffc8a:0",
@@ -3152,9 +3152,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:30Z",
-    "followed_at": "2026-12-06T23:19:04Z"
+    "followed_at": "2026-12-07T00:22:32Z"
    },
-   "confirmations": 378
+   "confirmations": 384
   },
   {
    "outpoint": "18eee92ecf98d802820f6b2ec9fc82137559042fee025f5097120a0a73d6e668:0",
@@ -3199,9 +3199,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:37Z",
-    "followed_at": "2026-12-06T23:19:03Z"
+    "followed_at": "2026-12-07T00:22:32Z"
    },
-   "confirmations": 376
+   "confirmations": 382
   },
   {
    "outpoint": "6c3d388d9d6767363978f3918ee00a786aefeb717dd02e00cbb4a65f95e4fe70:0",
@@ -3246,9 +3246,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:35Z",
-    "followed_at": "2026-12-06T23:19:03Z"
+    "followed_at": "2026-12-07T00:22:31Z"
    },
-   "confirmations": 376
+   "confirmations": 382
   },
   {
    "outpoint": "a21783b5dcf0819bfee26de383085ac6ba2b756ab6cde2ebbf92a0a5fe07a0a6:0",
@@ -3293,9 +3293,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:32Z",
-    "followed_at": "2026-12-06T23:19:02Z"
+    "followed_at": "2026-12-07T00:22:31Z"
    },
-   "confirmations": 376
+   "confirmations": 382
   },
   {
    "outpoint": "d1fbcba5b0c16c7d726958ef0bda17c61030a3b97d823222240efa5cb383695e:0",
@@ -3340,9 +3340,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:42Z",
-    "followed_at": "2026-12-06T23:19:02Z"
+    "followed_at": "2026-12-07T00:22:30Z"
    },
-   "confirmations": 374
+   "confirmations": 380
   },
   {
    "outpoint": "2fb44743263335951d65e203c04b6a3281eeaec96fd0962db4d5244e5faa6954:0",
@@ -3387,9 +3387,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:45Z",
-    "followed_at": "2026-12-06T23:19:01Z"
+    "followed_at": "2026-12-07T00:22:29Z"
    },
-   "confirmations": 373
+   "confirmations": 379
   },
   {
    "outpoint": "cb3b40224ccef7dfafe842af809bfe403b18534e561564a39ec33d14bf43fb30:0",
@@ -3434,9 +3434,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:48Z",
-    "followed_at": "2026-12-06T23:19:00Z"
+    "followed_at": "2026-12-07T00:22:29Z"
    },
-   "confirmations": 372
+   "confirmations": 378
   },
   {
    "outpoint": "eed1ff9fb4c6b965ccf59e80f165b12682daf3e178ccaa0c87f4cc7a115ef82d:0",
@@ -3481,9 +3481,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:51Z",
-    "followed_at": "2026-12-06T23:19:00Z"
+    "followed_at": "2026-12-07T00:22:28Z"
    },
-   "confirmations": 368
+   "confirmations": 374
   },
   {
    "outpoint": "4c9672baaa1ccacae272c297fe485a5137efdde6597793232ca011d4080a206f:0",
@@ -3528,9 +3528,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:54Z",
-    "followed_at": "2026-12-06T23:18:59Z"
+    "followed_at": "2026-12-07T00:22:28Z"
    },
-   "confirmations": 365
+   "confirmations": 371
   },
   {
    "outpoint": "088850bcde26accbf7cfd08992ed5a69c93b91cc388475bdb25512693af1fb59:0",
@@ -3575,9 +3575,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:56:58Z",
-    "followed_at": "2026-12-06T23:18:58Z"
+    "followed_at": "2026-12-07T00:22:27Z"
    },
-   "confirmations": 362
+   "confirmations": 368
   },
   {
    "outpoint": "c36529904025a2f97641e2156611e057e3d674a83e9636d0f031d4c70cae0dc0:0",
@@ -3622,9 +3622,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:01Z",
-    "followed_at": "2026-12-06T23:18:58Z"
+    "followed_at": "2026-12-07T00:22:25Z"
    },
-   "confirmations": 360
+   "confirmations": 366
   },
   {
    "outpoint": "bf144cb3da875a8d44a4edd9b37cf3dbba953832e2c39f65e3205e36e3c3327d:0",
@@ -3669,9 +3669,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:04Z",
-    "followed_at": "2026-12-06T23:18:57Z"
+    "followed_at": "2026-12-07T00:22:24Z"
    },
-   "confirmations": 356
+   "confirmations": 362
   },
   {
    "outpoint": "36e748f572689dcbc3c638fccb56f63ca0a717677ec65fef909332c70ef5e10a:0",
@@ -3716,9 +3716,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:09Z",
-    "followed_at": "2026-12-06T23:18:56Z"
+    "followed_at": "2026-12-07T00:22:24Z"
    },
-   "confirmations": 355
+   "confirmations": 361
   },
   {
    "outpoint": "f126b5146ed472c565debde0d3d91079408d20f6cb9bc613e4b44839d07f5e3c:0",
@@ -3763,9 +3763,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:07Z",
-    "followed_at": "2026-12-06T23:18:56Z"
+    "followed_at": "2026-12-07T00:22:23Z"
    },
-   "confirmations": 355
+   "confirmations": 361
   },
   {
    "outpoint": "334ecbc3bd781bada1543c0c02587d3d4fae5379d58ed7526c4dfd6803fd1689:0",
@@ -3810,9 +3810,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:20Z",
-    "followed_at": "2026-12-06T23:18:55Z"
+    "followed_at": "2026-12-07T00:22:23Z"
    },
-   "confirmations": 348
+   "confirmations": 354
   },
   {
    "outpoint": "609b717cb13de90c477805b6c7fc2767054f9a171ebb59000515175706675b1f:0",
@@ -3857,9 +3857,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:13Z",
-    "followed_at": "2026-12-06T23:18:55Z"
+    "followed_at": "2026-12-07T00:22:21Z"
    },
-   "confirmations": 348
+   "confirmations": 354
   },
   {
    "outpoint": "b628a07666ef963abeab07d3a6f8f6fe689ce5a06a68de5d9a58a2cb6bc3570d:0",
@@ -3904,9 +3904,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:17Z",
-    "followed_at": "2026-12-06T23:18:54Z"
+    "followed_at": "2026-12-07T00:22:20Z"
    },
-   "confirmations": 348
+   "confirmations": 354
   },
   {
    "outpoint": "28f21ec9f750825760b3bfcf032f629899bb9575ea84ce79d158fcf7f1486d97:0",
@@ -3951,9 +3951,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:23Z",
-    "followed_at": "2026-12-06T23:18:54Z"
+    "followed_at": "2026-12-07T00:22:20Z"
    },
-   "confirmations": 343
+   "confirmations": 349
   },
   {
    "outpoint": "e14f448a426d68a5fc0c5317133c06ad764192a703de4a4798d4e95a5fc90e6b:0",
@@ -3998,9 +3998,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:25Z",
-    "followed_at": "2026-12-06T23:18:53Z"
+    "followed_at": "2026-12-07T00:22:19Z"
    },
-   "confirmations": 339
+   "confirmations": 345
   },
   {
    "outpoint": "03b0cc0d4c049748c27d74bd1756a0d33fb5ec4c282b059eccee4a816e7d7dac:0",
@@ -4045,9 +4045,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:29Z",
-    "followed_at": "2026-12-06T23:18:53Z"
+    "followed_at": "2026-12-07T00:22:19Z"
    },
-   "confirmations": 338
+   "confirmations": 344
   },
   {
    "outpoint": "084a0af1a1b5691882f8a14815b06327ef73ac43b910e323647fd788a8c69c80:0",
@@ -4092,9 +4092,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:29Z",
-    "followed_at": "2026-12-06T23:18:52Z"
+    "followed_at": "2026-12-07T00:22:18Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "2d91fb7b8339ead314bdabb591eb9a78399af4e53cb730847d405c925002d00d:0",
@@ -4139,9 +4139,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:48Z",
-    "followed_at": "2026-12-06T23:18:51Z"
+    "followed_at": "2026-12-07T00:22:17Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "6f8313f0939731ce1beab7e2362a81e2a95457ae6678c1e1b3b590c5830e1959:0",
@@ -4186,9 +4186,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:33Z",
-    "followed_at": "2026-12-06T23:18:50Z"
+    "followed_at": "2026-12-07T00:22:17Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "88dd2b6d43d389636838e76c8a1ec87c1b64dfe314ff9ab9c4eee28a50313767:0",
@@ -4233,9 +4233,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:45Z",
-    "followed_at": "2026-12-06T23:18:50Z"
+    "followed_at": "2026-12-07T00:22:15Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "c8a091d5163e969f901a42fe11f2046e8d592e5b1e80917e63531c5eda06fbbb:0",
@@ -4280,9 +4280,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:36Z",
-    "followed_at": "2026-12-06T23:18:49Z"
+    "followed_at": "2026-12-07T00:22:14Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "ce7ab867cb82923e409d50856037d521e06512edb3d7e587991507535ccd2553:0",
@@ -4327,9 +4327,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:38Z",
-    "followed_at": "2026-12-06T23:18:49Z"
+    "followed_at": "2026-12-07T00:22:14Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "ed985a1b822a2596d48ba518e1a5cc028b1e7b392057140171c41da034e43b45:0",
@@ -4374,9 +4374,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:42Z",
-    "followed_at": "2026-12-06T23:18:48Z"
+    "followed_at": "2026-12-07T00:22:13Z"
    },
-   "confirmations": 337
+   "confirmations": 343
   },
   {
    "outpoint": "00fc61c312d8907287c26d957a310a5936b3cbdb62c728e2e1a6515ed2c99eb5:0",
@@ -4421,9 +4421,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:54Z",
-    "followed_at": "2026-12-06T23:18:48Z"
+    "followed_at": "2026-12-07T00:22:12Z"
    },
-   "confirmations": 336
+   "confirmations": 342
   },
   {
    "outpoint": "4ffd913515efa671643249196333cf27fd73023967a7e65c97a6ac3fb795f80e:0",
@@ -4468,9 +4468,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:50Z",
-    "followed_at": "2026-12-06T23:18:47Z"
+    "followed_at": "2026-12-07T00:22:12Z"
    },
-   "confirmations": 336
+   "confirmations": 342
   },
   {
    "outpoint": "91a78d29435a10d571601c46ffea6b3af973e9ea344beb7744c9b9e390d6a408:0",
@@ -4515,9 +4515,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:56Z",
-    "followed_at": "2026-12-06T23:18:46Z"
+    "followed_at": "2026-12-07T00:22:11Z"
    },
-   "confirmations": 336
+   "confirmations": 342
   },
   {
    "outpoint": "a056d1e4565dda2dc433622b957cb632f0e170d38ecbac8e0f09028260071632:0",
@@ -4562,9 +4562,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:57:59Z",
-    "followed_at": "2026-12-06T23:18:46Z"
+    "followed_at": "2026-12-07T00:22:10Z"
    },
-   "confirmations": 334
+   "confirmations": 340
   },
   {
    "outpoint": "7a1771c0cad2bf990518f8c833e72f3f643cf8902aac5afd018ddec05ceb289f:0",
@@ -4609,9 +4609,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:08Z",
-    "followed_at": "2026-12-06T23:18:45Z"
+    "followed_at": "2026-12-07T00:22:10Z"
    },
-   "confirmations": 330
+   "confirmations": 336
   },
   {
    "outpoint": "9c13e9e1cac1113c89704e3cafbf34dedaf68cbd892f0bf35bdd7d69640d1557:0",
@@ -4656,9 +4656,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:05Z",
-    "followed_at": "2026-12-06T23:18:45Z"
+    "followed_at": "2026-12-07T00:22:09Z"
    },
-   "confirmations": 330
+   "confirmations": 336
   },
   {
    "outpoint": "fbecd66b1bfceb4cc3728cc304c0f57e91978c28b9c17a7f2dc92f829a317254:0",
@@ -4703,9 +4703,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:03Z",
-    "followed_at": "2026-12-06T23:18:44Z"
+    "followed_at": "2026-12-07T00:22:09Z"
    },
-   "confirmations": 330
+   "confirmations": 336
   },
   {
    "outpoint": "f3d62e3f2030e259a10e299a0b469474812f0bb7b35e21bf1dfebf9379540c37:0",
@@ -4750,9 +4750,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:11Z",
-    "followed_at": "2026-12-06T23:18:43Z"
+    "followed_at": "2026-12-07T00:22:08Z"
    },
-   "confirmations": 327
+   "confirmations": 333
   },
   {
    "outpoint": "17ea75929a1ce7bccf1c245fb1e8bf3a4fc52c3b4b2053ca76c6fda0ad13e049:0",
@@ -4797,9 +4797,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:20Z",
-    "followed_at": "2026-12-06T23:18:43Z"
+    "followed_at": "2026-12-07T00:22:07Z"
    },
-   "confirmations": 316
+   "confirmations": 322
   },
   {
    "outpoint": "1c9f5a8af64b4d4e1193b9c882dde47afbce734c399e9fa82d6d0dee09e7e215:0",
@@ -4844,9 +4844,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:16Z",
-    "followed_at": "2026-12-06T23:18:42Z"
+    "followed_at": "2026-12-07T00:22:07Z"
    },
-   "confirmations": 316
+   "confirmations": 322
   },
   {
    "outpoint": "55ec8263a63bb0a872fee8183326c40d58184eb687d773c67595857b14c0d4ae:0",
@@ -4891,9 +4891,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:25Z",
-    "followed_at": "2026-12-06T23:18:41Z"
+    "followed_at": "2026-12-07T00:22:06Z"
    },
-   "confirmations": 316
+   "confirmations": 322
   },
   {
    "outpoint": "d86b822e2d2b20f364028d4426aa68565e10415253ea17aa8565243341132460:0",
@@ -4938,9 +4938,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:31Z",
-    "followed_at": "2026-12-06T23:18:41Z"
+    "followed_at": "2026-12-07T00:22:06Z"
    },
-   "confirmations": 316
+   "confirmations": 322
   },
   {
    "outpoint": "db240e42db647ed61931bde71477371427530234958e523c459ecb41e6a9b383:0",
@@ -4985,9 +4985,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:22Z",
-    "followed_at": "2026-12-06T23:18:40Z"
+    "followed_at": "2026-12-07T00:22:05Z"
    },
-   "confirmations": 316
+   "confirmations": 322
   },
   {
    "outpoint": "fded203a39f469f9baacd4b594df00a7766f40df62f1248842cc80184f9ead1a:0",
@@ -5032,9 +5032,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:13Z",
-    "followed_at": "2026-12-06T23:18:40Z"
+    "followed_at": "2026-12-07T00:22:04Z"
    },
-   "confirmations": 316
+   "confirmations": 322
   },
   {
    "outpoint": "181276c9a8ad0792e6ee75bfffebebc6769a150d972311bdd38bfa981336db3b:0",
@@ -5079,9 +5079,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:47Z",
-    "followed_at": "2026-12-06T23:18:39Z"
+    "followed_at": "2026-12-07T00:22:03Z"
    },
-   "confirmations": 313
+   "confirmations": 319
   },
   {
    "outpoint": "5443ee579f9977cf414aba8a607e36b28256481a9c683d3b2005d51f6fa16363:0",
@@ -5126,9 +5126,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:41Z",
-    "followed_at": "2026-12-06T23:18:39Z"
+    "followed_at": "2026-12-07T00:22:02Z"
    },
-   "confirmations": 313
+   "confirmations": 319
   },
   {
    "outpoint": "67c984e7be86dc68acdf41c2d72689192ac21f0dbb92cf3900702378b457b485:0",
@@ -5173,9 +5173,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:45Z",
-    "followed_at": "2026-12-06T23:18:38Z"
+    "followed_at": "2026-12-07T00:22:01Z"
    },
-   "confirmations": 313
+   "confirmations": 319
   },
   {
    "outpoint": "6b4c11254e97175bb10b789727900c921d623f6e19c0166777a13665e1d485b7:0",
@@ -5220,9 +5220,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:36Z",
-    "followed_at": "2026-12-06T23:18:38Z"
+    "followed_at": "2026-12-07T00:22:01Z"
    },
-   "confirmations": 313
+   "confirmations": 319
   },
   {
    "outpoint": "cb509a842987e15abe2d75af1fc3ae872deda1d4df505668e4582764e1e8db73:0",
@@ -5267,9 +5267,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:35Z",
-    "followed_at": "2026-12-06T23:18:37Z"
+    "followed_at": "2026-12-07T00:22:00Z"
    },
-   "confirmations": 313
+   "confirmations": 319
   },
   {
    "outpoint": "f1a3f7eecdc4c767db4bdaaff88bcddbadfc2e56b3e856ac63a5809cb2f64175:0",
@@ -5314,9 +5314,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:50Z",
-    "followed_at": "2026-12-06T23:18:36Z"
+    "followed_at": "2026-12-07T00:21:59Z"
    },
-   "confirmations": 313
+   "confirmations": 319
   },
   {
    "outpoint": "0137267ffd7673c41f02ee43451f21ebead871a981d55a6c1e8c94fb677e786c:0",
@@ -5361,9 +5361,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:57Z",
-    "followed_at": "2026-12-06T23:18:36Z"
+    "followed_at": "2026-12-07T00:21:59Z"
    },
-   "confirmations": 312
+   "confirmations": 318
   },
   {
    "outpoint": "6eab638a910d0a142d78a6cf45a98d6fe213c54d8c688100f62ba171c025f94b:0",
@@ -5408,9 +5408,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:58:53Z",
-    "followed_at": "2026-12-06T23:18:35Z"
+    "followed_at": "2026-12-07T00:21:58Z"
    },
-   "confirmations": 312
+   "confirmations": 318
   },
   {
    "outpoint": "7d0ee5910827ffa7e6aa9324408365d6252344e522e79fb7a4687e4f40de0a2e:0",
@@ -5455,9 +5455,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:00Z",
-    "followed_at": "2026-12-06T23:18:35Z"
+    "followed_at": "2026-12-07T00:21:58Z"
    },
-   "confirmations": 312
+   "confirmations": 318
   },
   {
    "outpoint": "1796b5939dd1860b673b5863753a0aeff6daf48d3d1f77bcdbc1a95b24a35908:0",
@@ -5502,9 +5502,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:14Z",
-    "followed_at": "2026-12-06T23:18:34Z"
+    "followed_at": "2026-12-07T00:21:57Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "ab0dd7a161d5bd838dc6856b0bbcecbbfe3cec7982aedbbcaadd9b3989e12d2a:0",
@@ -5549,9 +5549,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:25Z",
-    "followed_at": "2026-12-06T23:18:34Z"
+    "followed_at": "2026-12-07T00:21:56Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "b435f0e64cb241fc156ec116c2c442d454010d6e0c1d6bea83b1bf8dd23f1995:0",
@@ -5596,9 +5596,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:06Z",
-    "followed_at": "2026-12-06T23:18:33Z"
+    "followed_at": "2026-12-07T00:21:56Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "bb12f05672e210649f71613d9944b59e81af32ff2f4bb8485e18fba8c88b6312:0",
@@ -5643,9 +5643,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:28Z",
-    "followed_at": "2026-12-06T23:18:33Z"
+    "followed_at": "2026-12-07T00:21:55Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "bf238194a4e73a164f247a8f3642619ce89e22c0bde69337df136ba01b698a8d:0",
@@ -5690,9 +5690,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:05Z",
-    "followed_at": "2026-12-06T23:18:32Z"
+    "followed_at": "2026-12-07T00:21:55Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "c2da6f12444ee7cc754e84dee9e53e73b5fc9d23619d696cf588f9685db02269:0",
@@ -5737,9 +5737,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:09Z",
-    "followed_at": "2026-12-06T23:18:31Z"
+    "followed_at": "2026-12-07T00:21:54Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "c51a3bd28e07d5b08fc360591419107cef734bf198f6ed3aed04c0319979db14:0",
@@ -5784,9 +5784,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:02Z",
-    "followed_at": "2026-12-06T23:18:31Z"
+    "followed_at": "2026-12-07T00:21:53Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "e026243183f2ceb26f9e11347b623240e79e7a66f3589f09a82fa0547fc9f467:0",
@@ -5831,9 +5831,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:21Z",
-    "followed_at": "2026-12-06T23:18:30Z"
+    "followed_at": "2026-12-07T00:21:53Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "e68a87b547222569d48fdeaeabb6481478fc19898e18f1e245d1e2f3e32b50d4:0",
@@ -5878,9 +5878,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:17Z",
-    "followed_at": "2026-12-06T23:18:30Z"
+    "followed_at": "2026-12-07T00:21:52Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "e8cd107957a5db361962c86f2d10f0bba86a64161e9a595c9d3e0933c6fd1a89:0",
@@ -5925,9 +5925,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:59:11Z",
-    "followed_at": "2026-12-06T23:18:29Z"
+    "followed_at": "2026-12-07T00:21:52Z"
    },
-   "confirmations": 294
+   "confirmations": 300
   },
   {
    "outpoint": "58bac77e62f0020641bfa167d0fd417ce169c3a86ead3b46375c30cb9058f959:0",
@@ -5971,9 +5971,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:51:57Z",
-    "followed_at": "2026-12-06T23:18:29Z"
+    "followed_at": "2026-12-07T00:21:51Z"
    },
-   "confirmations": 287,
+   "confirmations": 293,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6018,9 +6018,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:52:02Z",
-    "followed_at": "2026-12-06T23:18:28Z"
+    "followed_at": "2026-12-07T00:21:51Z"
    },
-   "confirmations": 287,
+   "confirmations": 293,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6065,9 +6065,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:52:07Z",
-    "followed_at": "2026-12-06T23:18:28Z"
+    "followed_at": "2026-12-07T00:21:50Z"
    },
-   "confirmations": 287,
+   "confirmations": 293,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6112,9 +6112,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:51Z",
-    "followed_at": "2026-12-06T23:18:27Z"
+    "followed_at": "2026-12-07T00:21:49Z"
    },
-   "confirmations": 282,
+   "confirmations": 288,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6159,9 +6159,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:43Z",
-    "followed_at": "2026-12-06T23:18:27Z"
+    "followed_at": "2026-12-07T00:21:49Z"
    },
-   "confirmations": 280,
+   "confirmations": 286,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6206,9 +6206,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:46Z",
-    "followed_at": "2026-12-06T23:18:26Z"
+    "followed_at": "2026-12-07T00:21:48Z"
    },
-   "confirmations": 280,
+   "confirmations": 286,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6253,9 +6253,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:39Z",
-    "followed_at": "2026-12-06T23:18:25Z"
+    "followed_at": "2026-12-07T00:21:48Z"
    },
-   "confirmations": 260,
+   "confirmations": 266,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6300,9 +6300,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:36Z",
-    "followed_at": "2026-12-06T23:18:25Z"
+    "followed_at": "2026-12-07T00:21:47Z"
    },
-   "confirmations": 258,
+   "confirmations": 264,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6347,9 +6347,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:31Z",
-    "followed_at": "2026-12-06T23:18:24Z"
+    "followed_at": "2026-12-07T00:21:47Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6394,9 +6394,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:34Z",
-    "followed_at": "2026-12-06T23:18:24Z"
+    "followed_at": "2026-12-07T00:21:46Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6441,9 +6441,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:25Z",
-    "followed_at": "2026-12-06T23:18:23Z"
+    "followed_at": "2026-12-07T00:21:45Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6488,9 +6488,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:17Z",
-    "followed_at": "2026-12-06T23:18:23Z"
+    "followed_at": "2026-12-07T00:21:45Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6535,9 +6535,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:29Z",
-    "followed_at": "2026-12-06T23:18:22Z"
+    "followed_at": "2026-12-07T00:21:44Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6582,9 +6582,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:21Z",
-    "followed_at": "2026-12-06T23:18:21Z"
+    "followed_at": "2026-12-07T00:21:44Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6629,9 +6629,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:50:26Z",
-    "followed_at": "2026-12-06T23:18:21Z"
+    "followed_at": "2026-12-07T00:21:43Z"
    },
-   "confirmations": 252,
+   "confirmations": 258,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6676,9 +6676,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:14Z",
-    "followed_at": "2026-12-06T23:18:20Z"
+    "followed_at": "2026-12-07T00:21:43Z"
    },
-   "confirmations": 242,
+   "confirmations": 248,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6723,9 +6723,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:07Z",
-    "followed_at": "2026-12-06T23:18:20Z"
+    "followed_at": "2026-12-07T00:21:42Z"
    },
-   "confirmations": 242,
+   "confirmations": 248,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6770,9 +6770,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:11Z",
-    "followed_at": "2026-12-06T23:18:19Z"
+    "followed_at": "2026-12-07T00:21:42Z"
    },
-   "confirmations": 242,
+   "confirmations": 248,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6817,9 +6817,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:46Z",
-    "followed_at": "2026-12-06T23:18:19Z"
+    "followed_at": "2026-12-07T00:21:41Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6864,9 +6864,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:48:55Z",
-    "followed_at": "2026-12-06T23:18:18Z"
+    "followed_at": "2026-12-07T00:21:40Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6911,9 +6911,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:49Z",
-    "followed_at": "2026-12-06T23:18:18Z"
+    "followed_at": "2026-12-07T00:21:40Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -6958,9 +6958,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:01Z",
-    "followed_at": "2026-12-06T23:18:16Z"
+    "followed_at": "2026-12-07T00:21:39Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7005,9 +7005,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:01Z",
-    "followed_at": "2026-12-06T23:18:16Z"
+    "followed_at": "2026-12-07T00:21:39Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7052,9 +7052,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:48:57Z",
-    "followed_at": "2026-12-06T23:18:15Z"
+    "followed_at": "2026-12-07T00:21:38Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7099,9 +7099,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:51Z",
-    "followed_at": "2026-12-06T23:18:15Z"
+    "followed_at": "2026-12-07T00:21:38Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7146,9 +7146,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:49:04Z",
-    "followed_at": "2026-12-06T23:18:14Z"
+    "followed_at": "2026-12-07T00:21:37Z"
    },
-   "confirmations": 240,
+   "confirmations": 246,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7193,9 +7193,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:44Z",
-    "followed_at": "2026-12-06T23:18:13Z"
+    "followed_at": "2026-12-07T00:21:36Z"
    },
-   "confirmations": 239,
+   "confirmations": 245,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7240,9 +7240,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:42Z",
-    "followed_at": "2026-12-06T23:18:12Z"
+    "followed_at": "2026-12-07T00:21:36Z"
    },
-   "confirmations": 239,
+   "confirmations": 245,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7287,9 +7287,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:40Z",
-    "followed_at": "2026-12-06T23:18:12Z"
+    "followed_at": "2026-12-07T00:21:35Z"
    },
-   "confirmations": 235,
+   "confirmations": 241,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7334,9 +7334,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:32Z",
-    "followed_at": "2026-12-06T23:18:11Z"
+    "followed_at": "2026-12-07T00:21:35Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7381,9 +7381,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:24Z",
-    "followed_at": "2026-12-06T23:18:11Z"
+    "followed_at": "2026-12-07T00:21:34Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7428,9 +7428,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:34Z",
-    "followed_at": "2026-12-06T23:18:10Z"
+    "followed_at": "2026-12-07T00:21:33Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7475,9 +7475,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:22Z",
-    "followed_at": "2026-12-06T23:18:10Z"
+    "followed_at": "2026-12-07T00:21:33Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7522,9 +7522,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:36Z",
-    "followed_at": "2026-12-06T23:18:09Z"
+    "followed_at": "2026-12-07T00:21:32Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7569,9 +7569,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:27Z",
-    "followed_at": "2026-12-06T23:18:09Z"
+    "followed_at": "2026-12-07T00:21:32Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7616,9 +7616,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:47:31Z",
-    "followed_at": "2026-12-06T23:18:08Z"
+    "followed_at": "2026-12-07T00:21:31Z"
    },
-   "confirmations": 234,
+   "confirmations": 240,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7663,9 +7663,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:21Z",
-    "followed_at": "2026-12-06T23:18:07Z"
+    "followed_at": "2026-12-07T00:21:31Z"
    },
-   "confirmations": 230,
+   "confirmations": 236,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7710,9 +7710,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:20Z",
-    "followed_at": "2026-12-06T23:18:07Z"
+    "followed_at": "2026-12-07T00:21:30Z"
    },
-   "confirmations": 229,
+   "confirmations": 235,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7757,9 +7757,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:19Z",
-    "followed_at": "2026-12-06T23:18:06Z"
+    "followed_at": "2026-12-07T00:21:30Z"
    },
-   "confirmations": 228,
+   "confirmations": 234,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7804,9 +7804,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:18Z",
-    "followed_at": "2026-12-06T23:18:06Z"
+    "followed_at": "2026-12-07T00:21:29Z"
    },
-   "confirmations": 225,
+   "confirmations": 231,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7851,9 +7851,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:18Z",
-    "followed_at": "2026-12-06T23:18:05Z"
+    "followed_at": "2026-12-07T00:21:29Z"
    },
-   "confirmations": 225,
+   "confirmations": 231,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7898,9 +7898,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:17Z",
-    "followed_at": "2026-12-06T23:18:05Z"
+    "followed_at": "2026-12-07T00:21:28Z"
    },
-   "confirmations": 224,
+   "confirmations": 230,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7945,9 +7945,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:46:16Z",
-    "followed_at": "2026-12-06T23:18:04Z"
+    "followed_at": "2026-12-07T00:21:27Z"
    },
-   "confirmations": 223,
+   "confirmations": 229,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -7992,9 +7992,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:15Z",
-    "followed_at": "2026-12-06T23:18:03Z"
+    "followed_at": "2026-12-07T00:21:27Z"
    },
-   "confirmations": 220,
+   "confirmations": 226,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8039,9 +8039,9 @@
      }
     ],
     "checked_at": "2026-12-05T09:54:17Z",
-    "followed_at": "2026-12-06T23:18:03Z"
+    "followed_at": "2026-12-07T00:21:26Z"
    },
-   "confirmations": 220,
+   "confirmations": 226,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8086,9 +8086,9 @@
      }
     ],
     "checked_at": "2026-12-05T10:20:47Z",
-    "followed_at": "2026-12-06T23:18:02Z"
+    "followed_at": "2026-12-07T00:21:26Z"
    },
-   "confirmations": 218,
+   "confirmations": 224,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8133,9 +8133,9 @@
      }
     ],
     "checked_at": "2026-12-05T10:54:56Z",
-    "followed_at": "2026-12-06T23:18:02Z"
+    "followed_at": "2026-12-07T00:21:25Z"
    },
-   "confirmations": 215,
+   "confirmations": 221,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8180,9 +8180,9 @@
      }
     ],
     "checked_at": "2026-12-05T10:55:00Z",
-    "followed_at": "2026-12-06T23:18:01Z"
+    "followed_at": "2026-12-07T00:21:25Z"
    },
-   "confirmations": 215,
+   "confirmations": 221,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8227,9 +8227,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:00:11Z",
-    "followed_at": "2026-12-06T23:18:01Z"
+    "followed_at": "2026-12-07T00:21:24Z"
    },
-   "confirmations": 213,
+   "confirmations": 219,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8274,9 +8274,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:43:15Z",
-    "followed_at": "2026-12-06T23:18:00Z"
+    "followed_at": "2026-12-07T00:21:23Z"
    },
-   "confirmations": 209,
+   "confirmations": 215,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8321,9 +8321,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:55:04Z",
-    "followed_at": "2026-12-06T23:18:00Z"
+    "followed_at": "2026-12-07T00:21:23Z"
    },
-   "confirmations": 208,
+   "confirmations": 214,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8368,9 +8368,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:55:03Z",
-    "followed_at": "2026-12-06T23:17:59Z"
+    "followed_at": "2026-12-07T00:21:22Z"
    },
-   "confirmations": 208,
+   "confirmations": 214,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8415,9 +8415,9 @@
      }
     ],
     "checked_at": "2026-12-05T11:55:05Z",
-    "followed_at": "2026-12-06T23:17:58Z"
+    "followed_at": "2026-12-07T00:21:22Z"
    },
-   "confirmations": 208,
+   "confirmations": 214,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8462,9 +8462,9 @@
      }
     ],
     "checked_at": "2026-12-05T12:29:49Z",
-    "followed_at": "2026-12-06T23:17:58Z"
+    "followed_at": "2026-12-07T00:21:21Z"
    },
-   "confirmations": 205,
+   "confirmations": 211,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8509,9 +8509,9 @@
      }
     ],
     "checked_at": "2026-12-05T12:29:48Z",
-    "followed_at": "2026-12-06T23:17:57Z"
+    "followed_at": "2026-12-07T00:21:21Z"
    },
-   "confirmations": 205,
+   "confirmations": 211,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8556,9 +8556,9 @@
      }
     ],
     "checked_at": "2026-12-05T12:36:34Z",
-    "followed_at": "2026-12-06T23:17:57Z"
+    "followed_at": "2026-12-07T00:21:20Z"
    },
-   "confirmations": 204,
+   "confirmations": 210,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8603,9 +8603,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:05:48Z",
-    "followed_at": "2026-12-06T23:17:56Z"
+    "followed_at": "2026-12-07T00:21:19Z"
    },
-   "confirmations": 195,
+   "confirmations": 201,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8650,9 +8650,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:05:44Z",
-    "followed_at": "2026-12-06T23:17:55Z"
+    "followed_at": "2026-12-07T00:21:18Z"
    },
-   "confirmations": 195,
+   "confirmations": 201,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8697,9 +8697,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:05:43Z",
-    "followed_at": "2026-12-06T23:17:55Z"
+    "followed_at": "2026-12-07T00:21:16Z"
    },
-   "confirmations": 195,
+   "confirmations": 201,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8744,9 +8744,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:05:44Z",
-    "followed_at": "2026-12-06T23:17:56Z"
+    "followed_at": "2026-12-07T00:21:19Z"
    },
-   "confirmations": 195,
+   "confirmations": 201,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8791,9 +8791,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:05:42Z",
-    "followed_at": "2026-12-06T23:17:54Z"
+    "followed_at": "2026-12-07T00:21:16Z"
    },
-   "confirmations": 195,
+   "confirmations": 201,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8838,9 +8838,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:44:13Z",
-    "followed_at": "2026-12-06T23:17:53Z"
+    "followed_at": "2026-12-07T00:21:14Z"
    },
-   "confirmations": 190,
+   "confirmations": 196,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8885,9 +8885,9 @@
      }
     ],
     "checked_at": "2026-12-05T14:44:15Z",
-    "followed_at": "2026-12-06T23:17:53Z"
+    "followed_at": "2026-12-07T00:21:15Z"
    },
-   "confirmations": 190,
+   "confirmations": 196,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8932,9 +8932,9 @@
      }
     ],
     "checked_at": "2026-12-05T15:31:55Z",
-    "followed_at": "2026-12-06T23:17:52Z"
+    "followed_at": "2026-12-07T00:21:14Z"
    },
-   "confirmations": 187,
+   "confirmations": 193,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -8979,9 +8979,9 @@
      }
     ],
     "checked_at": "2026-12-05T15:34:03Z",
-    "followed_at": "2026-12-06T23:17:52Z"
+    "followed_at": "2026-12-07T00:21:13Z"
    },
-   "confirmations": 186,
+   "confirmations": 192,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9026,9 +9026,9 @@
      }
     ],
     "checked_at": "2026-12-05T15:52:27Z",
-    "followed_at": "2026-12-06T23:17:51Z"
+    "followed_at": "2026-12-07T00:21:13Z"
    },
-   "confirmations": 184,
+   "confirmations": 190,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9073,9 +9073,9 @@
      }
     ],
     "checked_at": "2026-12-05T16:24:01Z",
-    "followed_at": "2026-12-06T23:17:51Z"
+    "followed_at": "2026-12-07T00:21:12Z"
    },
-   "confirmations": 178,
+   "confirmations": 184,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9120,9 +9120,9 @@
      }
     ],
     "checked_at": "2026-12-05T16:55:40Z",
-    "followed_at": "2026-12-06T23:17:50Z"
+    "followed_at": "2026-12-07T00:21:12Z"
    },
-   "confirmations": 176,
+   "confirmations": 182,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9167,9 +9167,9 @@
      }
     ],
     "checked_at": "2026-12-05T17:05:52Z",
-    "followed_at": "2026-12-06T23:17:50Z"
+    "followed_at": "2026-12-07T00:21:11Z"
    },
-   "confirmations": 174,
+   "confirmations": 180,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9214,9 +9214,9 @@
      }
     ],
     "checked_at": "2026-12-05T17:28:18Z",
-    "followed_at": "2026-12-06T23:17:49Z"
+    "followed_at": "2026-12-07T00:21:11Z"
    },
-   "confirmations": 173,
+   "confirmations": 179,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9261,9 +9261,9 @@
      }
     ],
     "checked_at": "2026-12-05T17:42:36Z",
-    "followed_at": "2026-12-06T23:17:49Z"
+    "followed_at": "2026-12-07T00:21:10Z"
    },
-   "confirmations": 172,
+   "confirmations": 178,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9308,9 +9308,9 @@
      }
     ],
     "checked_at": "2026-12-05T18:44:55Z",
-    "followed_at": "2026-12-06T23:17:48Z"
+    "followed_at": "2026-12-07T00:21:09Z"
    },
-   "confirmations": 168,
+   "confirmations": 174,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9355,9 +9355,9 @@
      }
     ],
     "checked_at": "2026-12-05T18:59:14Z",
-    "followed_at": "2026-12-06T23:17:47Z"
+    "followed_at": "2026-12-07T00:21:09Z"
    },
-   "confirmations": 167,
+   "confirmations": 173,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9402,9 +9402,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:10:36Z",
-    "followed_at": "2026-12-06T23:17:47Z"
+    "followed_at": "2026-12-07T00:21:08Z"
    },
-   "confirmations": 166,
+   "confirmations": 172,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9449,9 +9449,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:26:07Z",
-    "followed_at": "2026-12-06T23:17:46Z"
+    "followed_at": "2026-12-07T00:21:08Z"
    },
-   "confirmations": 165,
+   "confirmations": 171,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9496,9 +9496,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:26:02Z",
-    "followed_at": "2026-12-06T23:17:45Z"
+    "followed_at": "2026-12-07T00:21:06Z"
    },
-   "confirmations": 165,
+   "confirmations": 171,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9543,9 +9543,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:26:04Z",
-    "followed_at": "2026-12-06T23:17:46Z"
+    "followed_at": "2026-12-07T00:21:07Z"
    },
-   "confirmations": 165,
+   "confirmations": 171,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9590,9 +9590,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:25:57Z",
-    "followed_at": "2026-12-06T23:17:44Z"
+    "followed_at": "2026-12-07T00:21:05Z"
    },
-   "confirmations": 164,
+   "confirmations": 170,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9637,9 +9637,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:25:58Z",
-    "followed_at": "2026-12-06T23:17:45Z"
+    "followed_at": "2026-12-07T00:21:06Z"
    },
-   "confirmations": 164,
+   "confirmations": 170,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9684,9 +9684,9 @@
      }
     ],
     "checked_at": "2026-12-05T19:41:25Z",
-    "followed_at": "2026-12-06T23:17:44Z"
+    "followed_at": "2026-12-07T00:21:05Z"
    },
-   "confirmations": 162,
+   "confirmations": 168,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9731,9 +9731,9 @@
      }
     ],
     "checked_at": "2026-12-05T20:11:09Z",
-    "followed_at": "2026-12-06T23:17:43Z"
+    "followed_at": "2026-12-07T00:21:04Z"
    },
-   "confirmations": 158,
+   "confirmations": 164,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9778,9 +9778,9 @@
      }
     ],
     "checked_at": "2026-12-05T20:55:57Z",
-    "followed_at": "2026-12-06T23:17:42Z"
+    "followed_at": "2026-12-07T00:21:03Z"
    },
-   "confirmations": 155,
+   "confirmations": 161,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9825,9 +9825,9 @@
      }
     ],
     "checked_at": "2026-12-05T20:56:00Z",
-    "followed_at": "2026-12-06T23:17:42Z"
+    "followed_at": "2026-12-07T00:21:04Z"
    },
-   "confirmations": 155,
+   "confirmations": 161,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9872,9 +9872,9 @@
      }
     ],
     "checked_at": "2026-12-05T21:50:09Z",
-    "followed_at": "2026-12-06T23:17:41Z"
+    "followed_at": "2026-12-07T00:21:02Z"
    },
-   "confirmations": 153,
+   "confirmations": 159,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9919,9 +9919,9 @@
      }
     ],
     "checked_at": "2026-12-05T22:51:18Z",
-    "followed_at": "2026-12-06T23:17:40Z"
+    "followed_at": "2026-12-07T00:21:01Z"
    },
-   "confirmations": 150,
+   "confirmations": 156,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -9966,9 +9966,9 @@
      }
     ],
     "checked_at": "2026-12-05T22:51:19Z",
-    "followed_at": "2026-12-06T23:17:41Z"
+    "followed_at": "2026-12-07T00:21:02Z"
    },
-   "confirmations": 150,
+   "confirmations": 156,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10013,9 +10013,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:05:34Z",
-    "followed_at": "2026-12-06T23:17:39Z"
+    "followed_at": "2026-12-07T00:21:00Z"
    },
-   "confirmations": 149,
+   "confirmations": 155,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10060,9 +10060,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:05:35Z",
-    "followed_at": "2026-12-06T23:17:39Z"
+    "followed_at": "2026-12-07T00:21:01Z"
    },
-   "confirmations": 149,
+   "confirmations": 155,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10107,9 +10107,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:14:02Z",
-    "followed_at": "2026-12-06T23:17:38Z"
+    "followed_at": "2026-12-07T00:20:59Z"
    },
-   "confirmations": 148,
+   "confirmations": 154,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10154,9 +10154,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:13:59Z",
-    "followed_at": "2026-12-06T23:17:38Z"
+    "followed_at": "2026-12-07T00:20:59Z"
    },
-   "confirmations": 148,
+   "confirmations": 154,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10201,9 +10201,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:20:10Z",
-    "followed_at": "2026-12-06T23:17:37Z"
+    "followed_at": "2026-12-07T00:20:58Z"
    },
-   "confirmations": 147,
+   "confirmations": 153,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10248,9 +10248,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:32:26Z",
-    "followed_at": "2026-12-06T23:17:37Z"
+    "followed_at": "2026-12-07T00:20:58Z"
    },
-   "confirmations": 145,
+   "confirmations": 151,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10295,9 +10295,9 @@
      }
     ],
     "checked_at": "2026-12-05T23:33:31Z",
-    "followed_at": "2026-12-06T23:17:36Z"
+    "followed_at": "2026-12-07T00:20:57Z"
    },
-   "confirmations": 144,
+   "confirmations": 150,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10342,9 +10342,9 @@
      }
     ],
     "checked_at": "2026-12-06T00:06:08Z",
-    "followed_at": "2026-12-06T23:17:36Z"
+    "followed_at": "2026-12-07T00:20:57Z"
    },
-   "confirmations": 142,
+   "confirmations": 148,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10389,9 +10389,9 @@
      }
     ],
     "checked_at": "2026-12-06T00:06:06Z",
-    "followed_at": "2026-12-06T23:17:35Z"
+    "followed_at": "2026-12-07T00:20:56Z"
    },
-   "confirmations": 142,
+   "confirmations": 148,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10436,9 +10436,9 @@
      }
     ],
     "checked_at": "2026-12-06T00:31:28Z",
-    "followed_at": "2026-12-06T23:17:35Z"
+    "followed_at": "2026-12-07T00:20:55Z"
    },
-   "confirmations": 139,
+   "confirmations": 145,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10483,9 +10483,9 @@
      }
     ],
     "checked_at": "2026-12-06T01:01:59Z",
-    "followed_at": "2026-12-06T23:17:34Z"
+    "followed_at": "2026-12-07T00:20:55Z"
    },
-   "confirmations": 135,
+   "confirmations": 141,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10530,9 +10530,9 @@
      }
     ],
     "checked_at": "2026-12-06T01:35:00Z",
-    "followed_at": "2026-12-06T23:17:33Z"
+    "followed_at": "2026-12-07T00:20:54Z"
    },
-   "confirmations": 133,
+   "confirmations": 139,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10577,9 +10577,9 @@
      }
     ],
     "checked_at": "2026-12-06T01:35:07Z",
-    "followed_at": "2026-12-06T23:17:33Z"
+    "followed_at": "2026-12-07T00:20:54Z"
    },
-   "confirmations": 133,
+   "confirmations": 139,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10624,9 +10624,9 @@
      }
     ],
     "checked_at": "2026-12-06T01:52:27Z",
-    "followed_at": "2026-12-06T23:17:32Z"
+    "followed_at": "2026-12-07T00:20:53Z"
    },
-   "confirmations": 132,
+   "confirmations": 138,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10671,9 +10671,9 @@
      }
     ],
     "checked_at": "2026-12-06T02:14:43Z",
-    "followed_at": "2026-12-06T23:17:31Z"
+    "followed_at": "2026-12-07T00:20:52Z"
    },
-   "confirmations": 131,
+   "confirmations": 137,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10718,9 +10718,9 @@
      }
     ],
     "checked_at": "2026-12-06T02:14:47Z",
-    "followed_at": "2026-12-06T23:17:32Z"
+    "followed_at": "2026-12-07T00:20:53Z"
    },
-   "confirmations": 131,
+   "confirmations": 137,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10765,9 +10765,9 @@
      }
     ],
     "checked_at": "2026-12-06T02:41:14Z",
-    "followed_at": "2026-12-06T23:17:31Z"
+    "followed_at": "2026-12-07T00:20:52Z"
    },
-   "confirmations": 129,
+   "confirmations": 135,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10812,9 +10812,9 @@
      }
     ],
     "checked_at": "2026-12-06T02:42:23Z",
-    "followed_at": "2026-12-06T23:17:30Z"
+    "followed_at": "2026-12-07T00:20:51Z"
    },
-   "confirmations": 128,
+   "confirmations": 134,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10859,9 +10859,9 @@
      }
     ],
     "checked_at": "2026-12-06T02:52:19Z",
-    "followed_at": "2026-12-06T23:17:29Z"
+    "followed_at": "2026-12-07T00:20:50Z"
    },
-   "confirmations": 127,
+   "confirmations": 133,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10906,9 +10906,9 @@
      }
     ],
     "checked_at": "2026-12-06T03:25:01Z",
-    "followed_at": "2026-12-06T23:17:28Z"
+    "followed_at": "2026-12-07T00:20:49Z"
    },
-   "confirmations": 126,
+   "confirmations": 132,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -10953,9 +10953,9 @@
      }
     ],
     "checked_at": "2026-12-06T03:25:01Z",
-    "followed_at": "2026-12-06T23:17:29Z"
+    "followed_at": "2026-12-07T00:20:50Z"
    },
-   "confirmations": 126,
+   "confirmations": 132,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11000,9 +11000,9 @@
      }
     ],
     "checked_at": "2026-12-06T03:46:34Z",
-    "followed_at": "2026-12-06T23:17:27Z"
+    "followed_at": "2026-12-07T00:20:48Z"
    },
-   "confirmations": 122,
+   "confirmations": 128,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11047,9 +11047,9 @@
      }
     ],
     "checked_at": "2026-12-06T03:46:36Z",
-    "followed_at": "2026-12-06T23:17:28Z"
+    "followed_at": "2026-12-07T00:20:49Z"
    },
-   "confirmations": 122,
+   "confirmations": 128,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11094,9 +11094,9 @@
      }
     ],
     "checked_at": "2026-12-06T05:03:15Z",
-    "followed_at": "2026-12-06T23:17:26Z"
+    "followed_at": "2026-12-07T00:20:48Z"
    },
-   "confirmations": 113,
+   "confirmations": 119,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11141,9 +11141,9 @@
      }
     ],
     "checked_at": "2026-12-06T05:14:34Z",
-    "followed_at": "2026-12-06T23:17:26Z"
+    "followed_at": "2026-12-07T00:20:47Z"
    },
-   "confirmations": 112,
+   "confirmations": 118,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11188,9 +11188,9 @@
      }
     ],
     "checked_at": "2026-12-06T05:14:32Z",
-    "followed_at": "2026-12-06T23:17:25Z"
+    "followed_at": "2026-12-07T00:20:46Z"
    },
-   "confirmations": 112,
+   "confirmations": 118,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11235,9 +11235,9 @@
      }
     ],
     "checked_at": "2026-12-06T05:29:21Z",
-    "followed_at": "2026-12-06T23:17:24Z"
+    "followed_at": "2026-12-07T00:20:45Z"
    },
-   "confirmations": 110,
+   "confirmations": 116,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11282,9 +11282,9 @@
      }
     ],
     "checked_at": "2026-12-06T05:29:25Z",
-    "followed_at": "2026-12-06T23:17:25Z"
+    "followed_at": "2026-12-07T00:20:46Z"
    },
-   "confirmations": 110,
+   "confirmations": 116,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11329,9 +11329,9 @@
      }
     ],
     "checked_at": "2026-12-06T06:05:21Z",
-    "followed_at": "2026-12-06T23:17:24Z"
+    "followed_at": "2026-12-07T00:20:45Z"
    },
-   "confirmations": 107,
+   "confirmations": 113,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11376,9 +11376,9 @@
      }
     ],
     "checked_at": "2026-12-06T06:45:34Z",
-    "followed_at": "2026-12-06T23:17:23Z"
+    "followed_at": "2026-12-07T00:20:44Z"
    },
-   "confirmations": 105,
+   "confirmations": 111,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11423,9 +11423,9 @@
      }
     ],
     "checked_at": "2026-12-06T06:59:50Z",
-    "followed_at": "2026-12-06T23:17:22Z"
+    "followed_at": "2026-12-07T00:20:44Z"
    },
-   "confirmations": 104,
+   "confirmations": 110,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11470,9 +11470,9 @@
      }
     ],
     "checked_at": "2026-12-06T07:34:58Z",
-    "followed_at": "2026-12-06T23:17:22Z"
+    "followed_at": "2026-12-07T00:20:43Z"
    },
-   "confirmations": 102,
+   "confirmations": 108,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11517,9 +11517,9 @@
      }
     ],
     "checked_at": "2026-12-06T07:43:08Z",
-    "followed_at": "2026-12-06T23:17:21Z"
+    "followed_at": "2026-12-07T00:20:43Z"
    },
-   "confirmations": 101,
+   "confirmations": 107,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11564,9 +11564,9 @@
      }
     ],
     "checked_at": "2026-12-06T07:56:27Z",
-    "followed_at": "2026-12-06T23:17:19Z"
+    "followed_at": "2026-12-07T00:20:42Z"
    },
-   "confirmations": 99,
+   "confirmations": 105,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11611,9 +11611,9 @@
      }
     ],
     "checked_at": "2026-12-06T07:56:30Z",
-    "followed_at": "2026-12-06T23:17:20Z"
+    "followed_at": "2026-12-07T00:20:42Z"
    },
-   "confirmations": 99,
+   "confirmations": 105,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11658,9 +11658,9 @@
      }
     ],
     "checked_at": "2026-12-06T07:59:36Z",
-    "followed_at": "2026-12-06T23:17:18Z"
+    "followed_at": "2026-12-07T00:20:39Z"
    },
-   "confirmations": 98,
+   "confirmations": 104,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11705,9 +11705,9 @@
      }
     ],
     "checked_at": "2026-12-06T07:59:39Z",
-    "followed_at": "2026-12-06T23:17:19Z"
+    "followed_at": "2026-12-07T00:20:41Z"
    },
-   "confirmations": 98,
+   "confirmations": 104,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11752,9 +11752,9 @@
      }
     ],
     "checked_at": "2026-12-06T08:07:51Z",
-    "followed_at": "2026-12-06T23:17:18Z"
+    "followed_at": "2026-12-07T00:20:39Z"
    },
-   "confirmations": 97,
+   "confirmations": 103,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11799,9 +11799,9 @@
      }
     ],
     "checked_at": "2026-12-06T08:22:13Z",
-    "followed_at": "2026-12-06T23:17:17Z"
+    "followed_at": "2026-12-07T00:20:38Z"
    },
-   "confirmations": 96,
+   "confirmations": 102,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11846,9 +11846,9 @@
      }
     ],
     "checked_at": "2026-12-06T08:22:10Z",
-    "followed_at": "2026-12-06T23:17:17Z"
+    "followed_at": "2026-12-07T00:20:38Z"
    },
-   "confirmations": 96,
+   "confirmations": 102,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11893,9 +11893,9 @@
      }
     ],
     "checked_at": "2026-12-06T09:08:36Z",
-    "followed_at": "2026-12-06T23:17:15Z"
+    "followed_at": "2026-12-07T00:20:37Z"
    },
-   "confirmations": 94,
+   "confirmations": 100,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11940,9 +11940,9 @@
      }
     ],
     "checked_at": "2026-12-06T09:08:38Z",
-    "followed_at": "2026-12-06T23:17:16Z"
+    "followed_at": "2026-12-07T00:20:37Z"
    },
-   "confirmations": 94,
+   "confirmations": 100,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -11987,9 +11987,9 @@
      }
     ],
     "checked_at": "2026-12-06T09:46:41Z",
-    "followed_at": "2026-12-06T23:17:15Z"
+    "followed_at": "2026-12-07T00:20:36Z"
    },
-   "confirmations": 92,
+   "confirmations": 98,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12034,9 +12034,9 @@
      }
     ],
     "checked_at": "2026-12-06T09:59:57Z",
-    "followed_at": "2026-12-06T23:17:14Z"
+    "followed_at": "2026-12-07T00:20:35Z"
    },
-   "confirmations": 91,
+   "confirmations": 97,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12081,9 +12081,9 @@
      }
     ],
     "checked_at": "2026-12-06T10:12:28Z",
-    "followed_at": "2026-12-06T23:17:14Z"
+    "followed_at": "2026-12-07T00:20:35Z"
    },
-   "confirmations": 89,
+   "confirmations": 95,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12128,9 +12128,9 @@
      }
     ],
     "checked_at": "2026-12-06T10:31:53Z",
-    "followed_at": "2026-12-06T23:17:13Z"
+    "followed_at": "2026-12-07T00:20:34Z"
    },
-   "confirmations": 87,
+   "confirmations": 93,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12175,9 +12175,9 @@
      }
     ],
     "checked_at": "2026-12-06T10:49:45Z",
-    "followed_at": "2026-12-06T23:17:13Z"
+    "followed_at": "2026-12-07T00:20:34Z"
    },
-   "confirmations": 85,
+   "confirmations": 91,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12222,9 +12222,9 @@
      }
     ],
     "checked_at": "2026-12-06T10:49:43Z",
-    "followed_at": "2026-12-06T23:17:12Z"
+    "followed_at": "2026-12-07T00:20:33Z"
    },
-   "confirmations": 85,
+   "confirmations": 91,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12269,9 +12269,9 @@
      }
     ],
     "checked_at": "2026-12-06T11:17:19Z",
-    "followed_at": "2026-12-06T23:17:11Z"
+    "followed_at": "2026-12-07T00:20:33Z"
    },
-   "confirmations": 81,
+   "confirmations": 87,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12316,9 +12316,9 @@
      }
     ],
     "checked_at": "2026-12-06T11:40:49Z",
-    "followed_at": "2026-12-06T23:17:11Z"
+    "followed_at": "2026-12-07T00:20:32Z"
    },
-   "confirmations": 79,
+   "confirmations": 85,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12363,9 +12363,9 @@
      }
     ],
     "checked_at": "2026-12-06T12:15:09Z",
-    "followed_at": "2026-12-06T23:17:10Z"
+    "followed_at": "2026-12-07T00:20:32Z"
    },
-   "confirmations": 78,
+   "confirmations": 84,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12410,9 +12410,9 @@
      }
     ],
     "checked_at": "2026-12-06T12:26:09Z",
-    "followed_at": "2026-12-06T23:17:10Z"
+    "followed_at": "2026-12-07T00:20:31Z"
    },
-   "confirmations": 77,
+   "confirmations": 83,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12457,9 +12457,9 @@
      }
     ],
     "checked_at": "2026-12-06T12:26:06Z",
-    "followed_at": "2026-12-06T23:17:09Z"
+    "followed_at": "2026-12-07T00:20:30Z"
    },
-   "confirmations": 77,
+   "confirmations": 83,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12504,9 +12504,9 @@
      }
     ],
     "checked_at": "2026-12-06T12:43:47Z",
-    "followed_at": "2026-12-06T23:17:09Z"
+    "followed_at": "2026-12-07T00:20:30Z"
    },
-   "confirmations": 75,
+   "confirmations": 81,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12551,9 +12551,9 @@
      }
     ],
     "checked_at": "2026-12-06T13:05:25Z",
-    "followed_at": "2026-12-06T23:17:08Z"
+    "followed_at": "2026-12-07T00:20:29Z"
    },
-   "confirmations": 73,
+   "confirmations": 79,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12598,9 +12598,9 @@
      }
     ],
     "checked_at": "2026-12-06T13:39:47Z",
-    "followed_at": "2026-12-06T23:17:07Z"
+    "followed_at": "2026-12-07T00:20:29Z"
    },
-   "confirmations": 70,
+   "confirmations": 76,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12645,9 +12645,9 @@
      }
     ],
     "checked_at": "2026-12-06T13:47:01Z",
-    "followed_at": "2026-12-06T23:17:07Z"
+    "followed_at": "2026-12-07T00:20:28Z"
    },
-   "confirmations": 68,
+   "confirmations": 74,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12692,9 +12692,9 @@
      }
     ],
     "checked_at": "2026-12-06T13:56:07Z",
-    "followed_at": "2026-12-06T23:17:06Z"
+    "followed_at": "2026-12-07T00:20:28Z"
    },
-   "confirmations": 66,
+   "confirmations": 72,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12739,9 +12739,9 @@
      }
     ],
     "checked_at": "2026-12-06T14:29:53Z",
-    "followed_at": "2026-12-06T23:17:06Z"
+    "followed_at": "2026-12-07T00:20:27Z"
    },
-   "confirmations": 63,
+   "confirmations": 69,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12786,9 +12786,9 @@
      }
     ],
     "checked_at": "2026-12-06T15:23:27Z",
-    "followed_at": "2026-12-06T23:17:05Z"
+    "followed_at": "2026-12-07T00:20:27Z"
    },
-   "confirmations": 59,
+   "confirmations": 65,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12833,9 +12833,9 @@
      }
     ],
     "checked_at": "2026-12-06T16:37:43Z",
-    "followed_at": "2026-12-06T23:17:04Z"
+    "followed_at": "2026-12-07T00:20:25Z"
    },
-   "confirmations": 54,
+   "confirmations": 60,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12880,9 +12880,9 @@
      }
     ],
     "checked_at": "2026-12-06T16:37:46Z",
-    "followed_at": "2026-12-06T23:17:05Z"
+    "followed_at": "2026-12-07T00:20:26Z"
    },
-   "confirmations": 54,
+   "confirmations": 60,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12927,9 +12927,9 @@
      }
     ],
     "checked_at": "2026-12-06T16:37:40Z",
-    "followed_at": "2026-12-06T23:17:04Z"
+    "followed_at": "2026-12-07T00:20:25Z"
    },
-   "confirmations": 54,
+   "confirmations": 60,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -12976,9 +12976,9 @@
     "checked_at": "2026-12-06T16:44:40Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:03Z"
+    "followed_at": "2026-12-07T00:20:24Z"
    },
-   "confirmations": 53,
+   "confirmations": 59,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13025,9 +13025,9 @@
     "checked_at": "2026-12-06T16:50:00Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:03Z"
+    "followed_at": "2026-12-07T00:20:24Z"
    },
-   "confirmations": 52,
+   "confirmations": 58,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13074,9 +13074,9 @@
     "checked_at": "2026-12-06T16:49:53Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:02Z"
+    "followed_at": "2026-12-07T00:20:23Z"
    },
-   "confirmations": 52,
+   "confirmations": 58,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13123,9 +13123,9 @@
     "checked_at": "2026-12-06T17:25:22Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:01Z"
+    "followed_at": "2026-12-07T00:20:22Z"
    },
-   "confirmations": 50,
+   "confirmations": 56,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13172,9 +13172,9 @@
     "checked_at": "2026-12-06T17:25:27Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:01Z"
+    "followed_at": "2026-12-07T00:20:23Z"
    },
-   "confirmations": 50,
+   "confirmations": 56,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13221,9 +13221,9 @@
     "checked_at": "2026-12-06T18:01:18Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:00Z"
+    "followed_at": "2026-12-07T00:20:21Z"
    },
-   "confirmations": 46,
+   "confirmations": 52,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13270,9 +13270,9 @@
     "checked_at": "2026-12-06T18:01:11Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:17:00Z"
+    "followed_at": "2026-12-07T00:20:21Z"
    },
-   "confirmations": 46,
+   "confirmations": 52,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13319,9 +13319,9 @@
     "checked_at": "2026-12-06T18:09:18Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:59Z"
+    "followed_at": "2026-12-07T00:20:20Z"
    },
-   "confirmations": 45,
+   "confirmations": 51,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13368,9 +13368,9 @@
     "checked_at": "2026-12-06T18:43:02Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:59Z"
+    "followed_at": "2026-12-07T00:20:20Z"
    },
-   "confirmations": 41,
+   "confirmations": 47,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13417,9 +13417,9 @@
     "checked_at": "2026-12-06T19:11:26Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:58Z"
+    "followed_at": "2026-12-07T00:20:19Z"
    },
-   "confirmations": 40,
+   "confirmations": 46,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13466,9 +13466,9 @@
     "checked_at": "2026-12-06T19:17:41Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:57Z"
+    "followed_at": "2026-12-07T00:20:18Z"
    },
-   "confirmations": 39,
+   "confirmations": 45,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13515,9 +13515,9 @@
     "checked_at": "2026-12-06T19:17:45Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:58Z"
+    "followed_at": "2026-12-07T00:20:18Z"
    },
-   "confirmations": 39,
+   "confirmations": 45,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13564,9 +13564,9 @@
     "checked_at": "2026-12-06T19:27:00Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:56Z"
+    "followed_at": "2026-12-07T00:20:17Z"
    },
-   "confirmations": 38,
+   "confirmations": 44,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13613,9 +13613,9 @@
     "checked_at": "2026-12-06T19:45:40Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:56Z"
+    "followed_at": "2026-12-07T00:20:17Z"
    },
-   "confirmations": 32,
+   "confirmations": 38,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13662,9 +13662,9 @@
     "checked_at": "2026-12-06T19:55:00Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:55Z"
+    "followed_at": "2026-12-07T00:20:16Z"
    },
-   "confirmations": 31,
+   "confirmations": 37,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13711,9 +13711,9 @@
     "checked_at": "2026-12-06T20:11:11Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:55Z"
+    "followed_at": "2026-12-07T00:20:15Z"
    },
-   "confirmations": 29,
+   "confirmations": 35,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13760,9 +13760,9 @@
     "checked_at": "2026-12-06T20:32:39Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:54Z"
+    "followed_at": "2026-12-07T00:20:15Z"
    },
-   "confirmations": 26,
+   "confirmations": 32,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13809,9 +13809,9 @@
     "checked_at": "2026-12-06T20:58:18Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:54Z"
+    "followed_at": "2026-12-07T00:20:14Z"
    },
-   "confirmations": 21,
+   "confirmations": 27,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13858,9 +13858,9 @@
     "checked_at": "2026-12-06T21:23:47Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:53Z"
+    "followed_at": "2026-12-07T00:20:13Z"
    },
-   "confirmations": 19,
+   "confirmations": 25,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13907,9 +13907,9 @@
     "checked_at": "2026-12-06T21:53:25Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:53Z"
+    "followed_at": "2026-12-07T00:20:13Z"
    },
-   "confirmations": 18,
+   "confirmations": 24,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -13956,9 +13956,9 @@
     "checked_at": "2026-12-06T21:53:20Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:52Z"
+    "followed_at": "2026-12-07T00:20:12Z"
    },
-   "confirmations": 18,
+   "confirmations": 24,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14005,9 +14005,9 @@
     "checked_at": "2026-12-06T21:54:32Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:51Z"
+    "followed_at": "2026-12-07T00:20:11Z"
    },
-   "confirmations": 17,
+   "confirmations": 23,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14054,9 +14054,9 @@
     "checked_at": "2026-12-06T22:17:48Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:51Z"
+    "followed_at": "2026-12-07T00:20:11Z"
    },
-   "confirmations": 16,
+   "confirmations": 22,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14103,9 +14103,9 @@
     "checked_at": "2026-12-06T22:38:18Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:50Z"
+    "followed_at": "2026-12-07T00:20:10Z"
    },
-   "confirmations": 15,
+   "confirmations": 21,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14152,9 +14152,9 @@
     "checked_at": "2026-12-06T22:49:47Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:50Z"
+    "followed_at": "2026-12-07T00:20:10Z"
    },
-   "confirmations": 14,
+   "confirmations": 20,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14201,9 +14201,9 @@
     "checked_at": "2026-12-06T22:49:41Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:49Z"
+    "followed_at": "2026-12-07T00:20:09Z"
    },
-   "confirmations": 13,
+   "confirmations": 19,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14250,9 +14250,9 @@
     "checked_at": "2026-12-06T23:08:28Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:49Z"
+    "followed_at": "2026-12-07T00:20:08Z"
    },
-   "confirmations": 11,
+   "confirmations": 17,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14299,9 +14299,9 @@
     "checked_at": "2026-12-06T23:13:43Z",
     "wave_construction": true,
     "bch_copy": "unspent",
-    "followed_at": "2026-12-06T23:16:48Z"
+    "followed_at": "2026-12-07T00:20:08Z"
    },
-   "confirmations": 9,
+   "confirmations": 15,
    "source": "Movement Watch (verified block)"
   },
   {
@@ -14347,24 +14347,122 @@
     ],
     "checked_at": "2026-12-06T23:46:24Z",
     "wave_construction": true,
+    "bch_copy": "unspent",
+    "followed_at": "2026-12-07T00:20:07Z"
+   },
+   "confirmations": 7,
+   "source": "Movement Watch (verified block)"
+  },
+  {
+   "outpoint": "eb6786ddba5921dfe4428a5e9fe62ebd6112519df421d0b1a56c3fa443b5264d:0",
+   "sats": 5000000000,
+   "created_height": 32530,
+   "created_date": "2010-01-01",
+   "dormant_days": 6183,
+   "key_fmt": "uncompressed",
+   "derived_p2pkh": "14ZiwXFoDVKoxVyKjeZjdtSHsYnJxSRFSH",
+   "spent_txid": "d37678fa8bcc8c3ed85459cb7e95681ab6021914b4652331f18157cfcbce2a93",
+   "spent_vin": 0,
+   "height": 979086,
+   "block_hash": "0000000000000000000095f5b1d18f880f55f8a40984e54a5b84f71817c2b69d",
+   "block_time": "2026-12-07T00:07:08Z",
+   "spend": {
+    "inputs": 3,
+    "other_inputs": 2,
+    "other_inputs_sats": 1094,
+    "same_key_dust_inputs": 2,
+    "fingerprint": {
+     "version": 1,
+     "locktime_zero": true,
+     "rbf": true,
+     "outputs": 1,
+     "output_types": [
+      "v0_p2wsh"
+     ]
+    },
+    "fee_sats": 1551,
+    "fee_rate_sat_vb": 2.95,
+    "outputs": [
+     {
+      "n": 0,
+      "sats": 4999999543,
+      "type": "v0_p2wsh",
+      "address": "bc1qysw2uqdakpm7p4zzvj4662z9g5f72t0fjzkx0zz6cf78ftax3enssfemzr",
+      "address_funded_txos": 1,
+      "address_spent_txos": 0,
+      "fresh_address": true,
+      "key_after_move": "hidden"
+     }
+    ],
+    "checked_at": "2026-12-07T00:07:47Z",
+    "wave_construction": true,
+    "bch_copy": "unspent",
+    "followed_at": "2026-12-07T00:20:06Z"
+   },
+   "confirmations": 6,
+   "source": "Movement Watch (verified block)"
+  },
+  {
+   "outpoint": "b8d8dd97e5b8e0904a3873d45a05b89efbdae241e450afd3d442b3723e3007a5:0",
+   "sats": 5000000000,
+   "created_height": 33303,
+   "created_date": "2010-01-05",
+   "dormant_days": 6179,
+   "key_fmt": "uncompressed",
+   "derived_p2pkh": "1LVWSzpeQyoHYPzDuYVktPuH8qJqBiskUF",
+   "spent_txid": "7bb75572144c2992fcca2cd0af2a6db0dbd36e97cb6e706c5a24966854a7092a",
+   "spent_vin": 0,
+   "height": 979088,
+   "block_hash": "00000000000000000000927d31f85706b232b41d31331320958bfc2bce9b1b18",
+   "block_time": "2026-12-07T00:35:20Z",
+   "spend": {
+    "inputs": 5,
+    "other_inputs": 4,
+    "other_inputs_sats": 2188,
+    "same_key_dust_inputs": 4,
+    "fingerprint": {
+     "version": 1,
+     "locktime_zero": true,
+     "rbf": true,
+     "outputs": 1,
+     "output_types": [
+      "v0_p2wsh"
+     ]
+    },
+    "fee_sats": 1369,
+    "fee_rate_sat_vb": 1.55,
+    "outputs": [
+     {
+      "n": 0,
+      "sats": 5000000819,
+      "type": "v0_p2wsh",
+      "address": "bc1q9s2d7urk70f8mz380we3k6f6fafxjjzrd6y4ae27uytg6gcvvl4q0jqe7y",
+      "address_funded_txos": 1,
+      "address_spent_txos": 0,
+      "fresh_address": true,
+      "key_after_move": "hidden"
+     }
+    ],
+    "checked_at": "2026-12-07T00:36:39Z",
+    "wave_construction": true,
     "bch_copy": "unspent"
    },
-   "confirmations": 1,
+   "confirmations": 4,
    "source": "Movement Watch (verified block)"
   }
  ],
  "sources": {
-  "Movement Watch (verified block)": 302
+  "Movement Watch (verified block)": 304
  },
  "bitcoin_cash_copies": {
-  "checked_at": "2026-12-06T23:56:31+00:00",
+  "checked_at": "2026-12-07T00:53:37+00:00",
   "servers": [
    "bch.loping.net",
    "fulcrum.criptolayer.net"
   ],
-  "bch_tip_height": 980585,
-  "coins": 302,
-  "bch_unspent": 302,
+  "bch_tip_height": 980594,
+  "coins": 304,
+  "bch_unspent": 304,
   "bch_spent": 0,
   "unverified": 0,
   "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
