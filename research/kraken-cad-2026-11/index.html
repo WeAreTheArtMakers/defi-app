@@ -40,7 +40,7 @@
         <div class="tile" role="listitem"><b>C$24,250</b><span>lowest BTC/CAD trade, 21 Nov 08:00:43.513 UTC (trade 5604686)</span><small>≈ US$16,928 at 1.4325</small></div>
         <div class="tile" role="listitem"><b>US$57,734</b><span>Kraken BTC/USD, last trade 3.3 s earlier (trade 117223959)</span><small>±5 min range US$57,652–57,938</small></div>
         <div class="tile" role="listitem"><b>−70.7%</b><span>gap between the two, same exchange</span><small>implied CAD per USD 0.42 vs 1.4325</small></div>
-        <div class="tile" role="listitem"><b>11 of 11</b><span>Kraken CAD markets dislocated: lowest 15-minute averages 54–65% below their 18:00–19:00 reference</span><small>single-trade lows −65.7% to −79.0%; one isolated USDT/CAD print −99.8%; USD and USDT markets −0.1% to −6%</small></div>
+        <div class="tile" role="listitem"><b>11 of 11</b><span>Kraken CAD markets dislocated: lowest 15-minute averages 54–65% below their reference (XDC/CAD: reference from the window’s first trades; the range is the same without it)</span><small>single-trade lows −65.7% to −79.0%; one isolated USDT/CAD print −99.8%; USD and USDT markets −0.1% to −6%</small></div>
       </div>
       <figure><img src="/assets/research-kraken-cad-2026-11/chart.png" width="1920" height="1080" alt="Kraken BTC/USDT near US$57–59k and BTC/CAD converted at the Bank of Canada rate falling to about US$16,900 on 21 Nov 2026; the implied CAD per USD and Kraken's own USD/CAD fall from 1.43 to about 0.5 and recover by midday." style="width:100%;height:auto"><figcaption>5-minute VWAPs of executed trades. Grey lines in the upper panel: the 29 inferred market-sell execution clusters of 5 BTC or more.</figcaption></figure>
       <figure class="demo-video">
@@ -70,7 +70,7 @@
         <li><b>21 Nov 09:45–10:15</b> — CAD prices snap back toward the USD-equivalent level; under 5% from 10:15, within 2% for two hours from <b>15:45</b>.</li>
       </ul>
       <h2 id="pairs">Every Kraken CAD market, and the USD markets beside them</h2>
-      <p>Reference = median trade 20 Nov 18:00–19:00 UTC. Lowest executed trade in the window. "Below 90%" = trades under 90% of the reference.</p>
+      <p>Reference = median trade 20 Nov 18:00–19:00 UTC, except XDC/CAD: it had no trade in that hour, so its reference is the median of the first 20 trades of the window (from 19:04 UTC), a price from the first minutes of the event. <em>(Corrected 7 Dec 2026.)</em> Lowest executed trade in the window. "Below 90%" = trades under 90% of the reference.</p>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table class="tbl"><thead><tr><th>Market</th><th>Kraken pair</th><th class="num">Reference</th><th class="num">Low</th><th class="num">Low at (UTC)</th><th class="num">Deviation</th><th class="num">Trades</th><th class="num">Below 90%</th></tr></thead><tbody>
 <tr><td>BTC/CAD</td><td><code>XXBTZCAD</code></td><td class="num">84,200.00</td><td class="num">24,250.00</td><td class="num"><span class="ts">11/21 08:00:43</span></td><td class="num">-71.2%</td><td class="num">24,564</td><td class="num">20,841</td></tr>
 <tr><td>USD/CAD</td><td><code>ZUSDZCAD</code></td><td class="num">1.4303</td><td class="num">0.30001</td><td class="num"><span class="ts">11/21 08:12:15</span></td><td class="num">-79.0%</td><td class="num">41,193</td><td class="num">29,844</td></tr>
