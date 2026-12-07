@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cross-Chain Forensics: who moved the 2009–2010 coins, and with what? | WATAM Research</title>
-<meta name="description" content="258 keys, 0 earlier signatures; a library-built signer, not Bitcoin Core or Electrum; the BCH, XEC and BSV copies untouched. Evidence file included.">
+<meta name="description" content="258 keys, 0 earlier signatures; signatures unlike Bitcoin Core or Electrum defaults; the BCH, XEC and BSV copies untouched. Evidence file included.">
 <link rel="canonical" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/">
 <link rel="alternate" hreflang="en" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/">
 <link rel="alternate" hreflang="tr" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/tr/">
@@ -12,13 +12,13 @@
 <meta property="og:site_name" content="WATAM DeFi Intelligence">
 <meta property="og:url" content="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/">
 <meta property="og:title" content="Cross-Chain Forensics: who moved the 2009–2010 coins, and with what? | WATAM Research">
-<meta property="og:description" content="258 keys, 0 earlier signatures; a library-built signer, not Bitcoin Core or Electrum; the BCH, XEC and BSV copies untouched. Evidence file included.">
+<meta property="og:description" content="258 keys, 0 earlier signatures; signatures unlike Bitcoin Core or Electrum defaults; the BCH, XEC and BSV copies untouched. Evidence file included.">
 <meta property="og:image" content="https://defi.wearetheartmakers.com/bitcoin-observatory/og-bitcoin-observatory.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Cross-Chain Forensics: who moved the 2009\u20132010 coins, and with what? | WATAM Research", "description": "258 keys, 0 earlier signatures; a library-built signer, not Bitcoin Core or Electrum; the BCH, XEC and BSV copies untouched. Evidence file included.", "url": "https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/", "inLanguage": "en", "creator": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-12-07T04:15:19+00:00", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/forensics.json"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Cross-Chain Forensics: who moved the 2009\u20132010 coins, and with what? | WATAM Research", "description": "258 keys, 0 earlier signatures; signatures unlike Bitcoin Core or Electrum defaults; the BCH, XEC and BSV copies untouched. Evidence file included.", "url": "https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/", "inLanguage": "en", "creator": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-12-07T04:15:19+00:00", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/forensics.json"}]}</script>
 <style>
 .fx-hero{background:radial-gradient(1000px 480px at 80% -20%,rgba(196,134,42,.18),transparent 60%),#0b0d12;color:#e8ebf2;border-bottom:1px solid #1a1e29}
 .fx-hero .wrap{padding-top:56px;padding-bottom:44px}.fx-k{color:#38d3f0;font-weight:700;letter-spacing:.16em;font-size:12.5px;text-transform:uppercase;margin:0 0 12px}
@@ -42,13 +42,14 @@
   <section class="fx-hero"><div class="wrap">
     <p class="fx-k">WATAM Research · Cross-Chain Forensics · 2026-12-07 04:15 UTC</p>
     <h1>Who moved the 2009–2010 coins, and with what?</h1>
-    <p style="margin:0 0 12px;padding:8px 12px;border:1px solid #c4862a;border-radius:10px;color:#f1d6a8;font-size:14px">Under correction, 7 December 2026: an independent audit found two statements on this page wrong (a claim about software defaults and a Bitcoin Cash comparison figure). Both were removed while the page is re-verified; a dated list of corrections will follow.</p>
+    <p style="margin:0 0 12px;padding:8px 12px;border:1px solid #c4862a;border-radius:10px;color:#f1d6a8;font-size:14px">Under correction, 7 December 2026: independent audits found several statements on this page wrong or based on wrongly filtered comparison groups (a claim about software defaults, a Bitcoin Cash comparison figure, and the comparisons with earlier movers). They were removed while the page is re-verified; each removal is noted where it stood, and corrected versions will follow after review.</p>
     <p class="fx-sub">A reader asked whether the Bitcoin Cash copies of the moved coins had stayed put, and what that says about who signed.
-      We checked every coin on four chains, read every signature, and compared the wave with everyone who moved such coins before it.</p>
+      We checked every coin on four chains and read every signature. Our comparison with earlier movers is under correction (section 3).</p>
+    <p class="fx-sub" style="font-size:14px;margin-top:8px">Data scope: every check on this page uses one frozen list of 258 moved coins
+      (spent in blocks 978,573–979,001); the wave has since reached 320 coins, which are not part of these checks.</p>
     <div class="fx-tiles">
-      <div><b>0 / 258</b><small>keys that had signed anything before the wave</small></div>
+      <div><b>0 / 258</b><small>keys that had signed anything before the wave, in any form we checked</small></div>
       <div><b>0</b><small>repeated nonces (R values) in the wave's 258 signatures</small></div>
-      <div><b>0 / 179</b><small>earlier 2025–2026 movers using the wave's construction</small></div>
       <div><b>258 / 258</b><small>Bitcoin Cash copies still unspent (also XEC 258, BSV 258)</small></div>
     </div>
     <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center">
@@ -67,14 +68,14 @@
   </div></section>
 
   <section class="fx-sec alt"><div class="wrap">
-    <h2 id="keys">1. Could the keys have leaked from old signatures? No.</h2>
+    <h2 id="keys">1. Could the keys have leaked from old signatures? Not in any form we checked.</h2>
     <p>A key's signature appears on chain only when something locked to it is spent. We looked for any spend before each coin moved: the coin's
       own P2PK output and the key's standard addresses (P2PKH of the key as stored, P2PKH and P2WPKH of its compressed form), on two Esplora
-      operators. <b>0 of 258 keys</b> had signed anything before their coin moved. With no earlier signature, there is nothing a nonce
-      flaw could have leaked: the first signatures by these keys are the wave's own, and those contain <b>0</b> repeated R
-      values. What remains possible is the owner signing, or someone deriving the key from the exposed public key alone, which no public
-      technique can do today.</p>
-    <p class="small">Not checked: P2SH-wrapped and Taproot forms of the keys. Each key locks exactly one P2PK output.</p>
+      operators. <b>0 of 258 keys</b> had signed anything before their coin moved, in the forms we checked. In those forms there is no earlier signature, so there is nothing
+      a nonce flaw could have leaked from them: the first signatures we found by these keys are the wave's own, and those contain
+      <b>0</b> repeated R values. Within those forms, what remains possible is the owner signing, or someone deriving the key
+      from the exposed public key alone, which no public technique can do today.</p>
+    <p class="small">Checked forms: P2PKH of the key as stored, P2PKH and P2WPKH of its compressed form (Esplora address index, positives re-checked on a second operator), and other P2PK outputs of the same key in the WATAM P2PK ledger (outputs created in blocks 0-277,999). NOT checked: P2SH-wrapped forms (e.g. P2SH-P2WPKH), Taproot, bare multisig, and P2PK outputs created after block 277,999. In our ledger (blocks 0–277,999), each key locks exactly one P2PK output.</p>
   </div></section>
 
   <section class="fx-sec"><div class="wrap">
@@ -83,16 +84,18 @@
       locktime 0, replace-by-fee signalled, one P2WSH output. Only <b>127 of 258</b> signatures
       (49%) have a "low R", what independent random nonces give. Bitcoin Core and Electrum grind every
       signature to low R and build version-2 transactions, so neither produced the wave with its default settings.</p>
-    <svg viewBox="0 0 640 172" role="img" class="fx-chart" aria-label="Share of low-R signatures"><text x="0" y="29" class="fx-l">December 2026 wave</text><rect x="210" y="14" width="176.4" height="22" rx="4" class="fx-b"><title>127 of 258</title></rect><text x="394.4" y="30" class="fx-v">49%</text><text x="0" y="75" class="fx-l">2025–2026 earlier movers</text><rect x="210" y="60" width="360.0" height="22" rx="4" class="fx-b"><title>179 of 179</title></rect><text x="578.0" y="76" class="fx-v">100%</text><text x="0" y="121" class="fx-l">2024–2025 P2PK spends</text><rect x="210" y="106" width="324.0" height="22" rx="4" class="fx-b"><title>500 of 557</title></rect><text x="542.0" y="122" class="fx-v">90%</text><line x1="390.0" x2="390.0" y1="6" y2="146" class="fx-50"/><text x="394.0" y="164" class="fx-n">50% = random nonces, no grinding</text></svg>
+    <svg viewBox="0 0 640 80" role="img" class="fx-chart" aria-label="Share of low-R signatures"><text x="0" y="29" class="fx-l">December 2026 wave</text><rect x="210" y="14" width="176.4" height="22" rx="4" class="fx-b"><title>127 of 258</title></rect><text x="394.4" y="30" class="fx-v">49%</text><line x1="390.0" x2="390.0" y1="6" y2="54" class="fx-50"/><text x="394.0" y="72" class="fx-n">50% = random nonces, no grinding</text></svg>
     <div class="fx-tbl"><table><thead><tr><th>Software (default settings)</th><th>Tx version</th><th>Grinds low R</th><th>Source code</th></tr></thead>
       <tbody><tr class="hl"><td>The wave (252 transactions)</td><td>1</td><td>no (49% low R)</td><td class=small>measured</td></tr><tr><td>Bitcoin Core</td><td>2</td><td>yes</td><td class=small>https://github.com/bitcoin/bitcoin/blob/master/src/primitives/transaction.h (CURRENT_VERSION{2})<br>https://github.com/bitcoin/bitcoin/blob/master/src/wallet/spend.cpp (DiscourageFeeSniping)<br>https://github.com/bitcoin/bitcoin/blob/master/src/key.cpp (Grind for low R)</td></tr><tr><td>Electrum</td><td>2</td><td>yes</td><td class=small>https://github.com/spesmilo/electrum/blob/master/electrum/transaction.py (self._version = 2)<br>https://github.com/spesmilo/electrum-ecc/blob/master/src/electrum_ecc/__init__.py (ENABLE_ECDSA_R_VALUE_GRINDING = True)</td></tr><tr><td>btcd (Go library)</td><td>1</td><td>no</td><td class=small>https://github.com/btcsuite/btcd/blob/master/wire/msgtx.go (TxVersion = 1)</td></tr><tr><td>bitcoinjs-lib Transaction + ecpair (JavaScript library)</td><td>1</td><td>no</td><td class=small>https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/ts_src/transaction.ts (version: number = 1; Psbt sets 2)<br>https://github.com/bitcoinjs/ecpair/blob/master/ts_src/ecpair.ts (lowR = false)</td></tr><tr><td>python-bitcoinlib</td><td>1</td><td>no</td><td class=small>https://github.com/petertodd/python-bitcoinlib/blob/master/bitcoin/core/__init__.py (nLockTime=0, nVersion=1)</td></tr></tbody></table></div>
   </div></section>
 
   <section class="fx-sec alt"><div class="wrap">
-    <h2 id="earlier">3. The same operation as earlier movers? No.</h2>
-    <p>From January 2025 until the wave, 179 early coinbase P2PK coins moved in 137 transactions. <b>None</b> used the
-      wave's construction, and <b>all 179</b> signatures had low R, the mark of standard wallets. The wave is a new signer that
-      appeared in December 2026, not the continuation of the 2025 moves.</p>
+    <h2 id="earlier">3. Comparison with earlier movers: under correction</h2>
+    <p class="small">Correction, 7 December 2026: the comparison that stood here used a group described as early coins moved from January 2025
+      until the wave. Of its 179 coins, 111 were created in 2013 and 3 in 2011;
+      only 65 were created in 2009–2010. The conclusion drawn from it (that the wave
+      is a new signer, not a continuation) is withdrawn. A 2024–2025 low-R comparison was removed for the same reason: its group had no creation
+      filter and included coins from this wave. A corrected comparison limited to coins created in 2009–2010 will be added after review.</p>
   </div></section>
 
   <section class="fx-sec"><div class="wrap">

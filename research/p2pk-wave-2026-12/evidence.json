@@ -1,6 +1,6 @@
 {
  "title": "The December 2026 P2PK wave",
- "generated_at": "2026-12-07T04:53:32Z",
+ "generated_at": "2026-12-07T05:00:38Z",
  "snapshot_block": 979115,
  "snapshot_block_hash": "00000000000000000000db7b64f6b7bd82df75e72caa3431a6c71f06c85693f6",
  "method": "p2pk-movement-watch/0.1-beta",
@@ -90,8 +90,8 @@
  "destination_watch": {
   "destinations": 320,
   "still_unspent": 320,
-  "unspent_hours_median": 44.9,
-  "unspent_hours_max": 96.4,
+  "unspent_hours_median": 45.1,
+  "unspent_hours_max": 96.6,
   "next_transactions": 0,
   "consolidations": 0,
   "outputs_consolidated": 0,
@@ -15238,12 +15238,12 @@
   "Movement Watch (verified block)": 320
  },
  "bitcoin_cash_copies": {
-  "checked_at": "2026-12-07T04:53:43+00:00",
+  "checked_at": "2026-12-07T05:01:23+00:00",
   "servers": [
    "bch.loping.net",
    "fulcrum.criptolayer.net"
   ],
-  "bch_tip_height": 980621,
+  "bch_tip_height": 980623,
   "coins": 320,
   "bch_unspent": 320,
   "bch_spent": 0,
