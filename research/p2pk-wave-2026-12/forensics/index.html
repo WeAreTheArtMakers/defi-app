@@ -42,6 +42,7 @@
   <section class="fx-hero"><div class="wrap">
     <p class="fx-k">WATAM Research · Cross-Chain Forensics · 2026-12-06 16:15 UTC</p>
     <h1>Who moved the 2009–2010 coins, and with what?</h1>
+    <p style="margin:0 0 12px;padding:8px 12px;border:1px solid #c4862a;border-radius:10px;color:#f1d6a8;font-size:14px">Under correction, 7 December 2026: an independent audit found two statements on this page wrong (a claim about software defaults and a Bitcoin Cash comparison figure). Both were removed while the page is re-verified; a dated list of corrections will follow.</p>
     <p class="fx-sub">A reader asked whether the Bitcoin Cash copies of the moved coins had stayed put, and what that says about who signed.
       We checked every coin on four chains, read every signature, and compared the wave with everyone who moved such coins before it.</p>
     <div class="fx-tiles">
@@ -81,8 +82,7 @@
     <p><b>252 of 258</b> wave transactions share one construction: version 1,
       locktime 0, replace-by-fee signalled, one P2WSH output. Only <b>127 of 258</b> signatures
       (49%) have a "low R", what independent random nonces give. Bitcoin Core and Electrum grind every
-      signature to low R and build version-2 transactions, so neither produced the wave with its default settings. Low-level libraries
-      default to exactly the wave's settings. Several share them, so we name none.</p>
+      signature to low R and build version-2 transactions, so neither produced the wave with its default settings.</p>
     <svg viewBox="0 0 640 172" role="img" class="fx-chart" aria-label="Share of low-R signatures"><text x="0" y="29" class="fx-l">December 2026 wave</text><rect x="210" y="14" width="176.4" height="22" rx="4" class="fx-b"><title>127 of 258</title></rect><text x="394.4" y="30" class="fx-v">49%</text><text x="0" y="75" class="fx-l">2025–2026 earlier movers</text><rect x="210" y="60" width="360.0" height="22" rx="4" class="fx-b"><title>179 of 179</title></rect><text x="578.0" y="76" class="fx-v">100%</text><text x="0" y="121" class="fx-l">2024–2025 P2PK spends</text><rect x="210" y="106" width="324.0" height="22" rx="4" class="fx-b"><title>500 of 557</title></rect><text x="542.0" y="122" class="fx-v">90%</text><line x1="390.0" x2="390.0" y1="6" y2="146" class="fx-50"/><text x="394.0" y="164" class="fx-n">50% = random nonces, no grinding</text></svg>
     <div class="fx-tbl"><table><thead><tr><th>Software (default settings)</th><th>Tx version</th><th>Grinds low R</th><th>Source code</th></tr></thead>
       <tbody><tr class="hl"><td>The wave (252 transactions)</td><td>1</td><td>no (49% low R)</td><td class=small>measured</td></tr><tr><td>Bitcoin Core</td><td>2</td><td>yes</td><td class=small>https://github.com/bitcoin/bitcoin/blob/master/src/primitives/transaction.h (CURRENT_VERSION{2})<br>https://github.com/bitcoin/bitcoin/blob/master/src/wallet/spend.cpp (DiscourageFeeSniping)<br>https://github.com/bitcoin/bitcoin/blob/master/src/key.cpp (Grind for low R)</td></tr><tr><td>Electrum</td><td>2</td><td>yes</td><td class=small>https://github.com/spesmilo/electrum/blob/master/electrum/transaction.py (self._version = 2)<br>https://github.com/spesmilo/electrum-ecc/blob/master/src/electrum_ecc/__init__.py (ENABLE_ECDSA_R_VALUE_GRINDING = True)</td></tr><tr><td>btcd (Go library)</td><td>1</td><td>no</td><td class=small>https://github.com/btcsuite/btcd/blob/master/wire/msgtx.go (TxVersion = 1)</td></tr><tr><td>bitcoinjs-lib Transaction + ecpair (JavaScript library)</td><td>1</td><td>no</td><td class=small>https://github.com/bitcoinjs/bitcoinjs-lib/blob/master/ts_src/transaction.ts (version: number = 1; Psbt sets 2)<br>https://github.com/bitcoinjs/ecpair/blob/master/ts_src/ecpair.ts (lowR = false)</td></tr><tr><td>python-bitcoinlib</td><td>1</td><td>no</td><td class=small>https://github.com/petertodd/python-bitcoinlib/blob/master/bitcoin/core/__init__.py (nLockTime=0, nVersion=1)</td></tr></tbody></table></div>
@@ -104,9 +104,7 @@
       <tr><td>Bitcoin Gold (2017, from BTC)</td><td colspan=2 class=small>not checked: no public Bitcoin Gold index answered on 2026-12-06</td></tr>
     </tbody></table></div>
     <p>A BTC signature cannot be replayed on these chains (their signatures commit to a fork ID), so moving a copy needs a new signature from the
-      same key, and whoever signed on BTC could sign there too. For comparison, of 1,768 early coins spent on BTC after 2017 and
-      before the wave, 1,157 have had their BCH spent too; of the 85 moved in 2025, 85
-      still have it. Untouched copies fit a holder who has not claimed them; they cannot tell who holds the keys.</p>
+      same key, and whoever signed on BTC could sign there too. Untouched copies fit a holder who has not claimed them; they cannot tell who holds the keys.</p>
   </div></section>
 
   <section class="fx-sec alt"><div class="wrap">
