@@ -1,17 +1,116 @@
 {
  "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
- "generated_at": "2026-12-07T08:26:37+00:00",
+ "generated_at": "2026-12-07T11:27:54+00:00",
  "servers": [
   "bch.loping.net",
   "fulcrum.criptolayer.net"
  ],
- "bch_tip_height": 980649,
- "coins": 333,
- "agreed": 333,
- "bch_unspent": 333,
+ "bch_tip_height": 980660,
+ "coins": 344,
+ "agreed": 344,
+ "bch_unspent": 344,
  "bch_spent": 0,
  "unverified": 0,
  "rows": [
+  {
+   "outpoint": "2a3cacc5857e84d95747c61b67e938465782036b4e7cef119a34b39de7442729:0",
+   "btc_spent_height": 979153,
+   "btc_block_time": "2026-12-07T11:19:09Z",
+   "created_height": 30231,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "bded9133bcd5dc183714eb2bc7d9266c352ceeb865453cae3bcdaf56e2c5ac16:0",
+   "btc_spent_height": 979152,
+   "btc_block_time": "2026-12-07T10:56:36Z",
+   "created_height": 31640,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "46518dd07e55555aab0fcf0675a0bbc01a1d2ef709ec5909d27a820f63233a13:0",
+   "btc_spent_height": 979151,
+   "btc_block_time": "2026-12-07T10:47:13Z",
+   "created_height": 32171,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "1e15bc0ab3140812be3473ede46a37d248979b85e6e9a3d4ab5c7f6cc1d142e1:0",
+   "btc_spent_height": 979150,
+   "btc_block_time": "2026-12-07T10:19:15Z",
+   "created_height": 33788,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "735982986bd23a6602ff3dd0b81bb37c744b0649ba821bc258ee0e4f7d2d5e9b:0",
+   "btc_spent_height": 979147,
+   "btc_block_time": "2026-12-07T10:03:45Z",
+   "created_height": 31896,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "ee4fc8ca50aa6579860dc9b9207f10be21d753fe3d383cd04c619330dec08248:0",
+   "btc_spent_height": 979146,
+   "btc_block_time": "2026-12-07T09:49:19Z",
+   "created_height": 30571,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "c2051edb494f675112ef3fea92ebabe2b03b67980078e40b37b60c438bf91035:0",
+   "btc_spent_height": 979144,
+   "btc_block_time": "2026-12-07T09:39:51Z",
+   "created_height": 31599,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "96a9406ee9832c84b6539b419414ce42d677ed595f089a7677f220003a382008:0",
+   "btc_spent_height": 979143,
+   "btc_block_time": "2026-12-07T09:36:06Z",
+   "created_height": 31593,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d450ba4cc8d2af4a323ea81e22a1408828c6c44f4dbc7d43af37ba5043831150:0",
+   "btc_spent_height": 979139,
+   "btc_block_time": "2026-12-07T09:05:52Z",
+   "created_height": 32548,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "699e04b381d4502e1ab0c7e60a39fa4884c43c244ae1f46bf5ad28d1dc547e52:0",
+   "btc_spent_height": 979136,
+   "btc_block_time": "2026-12-07T08:51:54Z",
+   "created_height": 30559,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "d7e2bd565205c91f09b4957ec0ca6a1896b48afe358d7645a77106da98ba694f:0",
+   "btc_spent_height": 979135,
+   "btc_block_time": "2026-12-07T08:38:30Z",
+   "created_height": 31954,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
   {
    "outpoint": "f045059dcd67159af8c5f113340793571731823a3a08c73a171e017d76ec89b8:0",
    "btc_spent_height": 979133,
