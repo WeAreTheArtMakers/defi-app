@@ -1,17 +1,188 @@
 {
  "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
- "generated_at": "2026-12-07T17:30:53+00:00",
+ "generated_at": "2026-12-07T20:32:12+00:00",
  "servers": [
   "bch.loping.net",
   "fulcrum.criptolayer.net"
  ],
- "bch_tip_height": 980699,
- "coins": 353,
- "agreed": 353,
- "bch_unspent": 353,
+ "bch_tip_height": 980723,
+ "coins": 372,
+ "agreed": 372,
+ "bch_unspent": 372,
  "bch_spent": 0,
  "unverified": 0,
  "rows": [
+  {
+   "outpoint": "62f8ae011fd05049379746d5443a748f7fd0e3dacf09f35f323472206fa7f921:0",
+   "btc_spent_height": 979190,
+   "btc_block_time": "2026-12-07T19:34:31Z",
+   "created_height": 33819,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "3274b2cfac15bccc2a444e302a46ce7813b44f9a2733bc5a6cfe1b3e5679e15e:0",
+   "btc_spent_height": 979188,
+   "btc_block_time": "2026-12-07T19:33:39Z",
+   "created_height": 31299,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6c3e79f9f14d70282fc069dd6b9057e2533a06b6e50866fbf6ab8ad40bc23ea1:0",
+   "btc_spent_height": 979187,
+   "btc_block_time": "2026-12-07T19:28:15Z",
+   "created_height": 33571,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "0aee1e51b2b2a0ffdcf5910c11d38b42e5f596e28d63e38dcc5a981362679644:0",
+   "btc_spent_height": 979186,
+   "btc_block_time": "2026-12-07T19:23:36Z",
+   "created_height": 33915,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "89816e5e4fdc1590b8bad882eff0fc3d54e301871500a007959c3a8653c9c4de:0",
+   "btc_spent_height": 979185,
+   "btc_block_time": "2026-12-07T19:06:29Z",
+   "created_height": 32913,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "4b145aa2537119fcac5bac785982595977f0c35bf7869332e36f1f9de80b1349:0",
+   "btc_spent_height": 979185,
+   "btc_block_time": "2026-12-07T19:06:29Z",
+   "created_height": 30038,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "83a9b8f17f4133e1b9d7d307e9549936d62162dea2dbf34e5ef6972c6bdf426b:0",
+   "btc_spent_height": 979185,
+   "btc_block_time": "2026-12-07T19:06:29Z",
+   "created_height": 32057,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "69525451df790a9976233f955576943db95ad2ac7b58ff79858dea571b10b9ab:0",
+   "btc_spent_height": 979185,
+   "btc_block_time": "2026-12-07T19:06:29Z",
+   "created_height": 32488,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "6f6112f6f5c89047ace0e5648a27ce42728003dd39771a0d0d8e55c9d97b1083:0",
+   "btc_spent_height": 979185,
+   "btc_block_time": "2026-12-07T19:06:29Z",
+   "created_height": 31419,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "f1747c827bc38e13fe47e952da470f24302d2d7138eb1e3295cb5bc45e945de1:0",
+   "btc_spent_height": 979185,
+   "btc_block_time": "2026-12-07T19:06:29Z",
+   "created_height": 30356,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5fbdc6e6fa1c5832ef9e22e4eac21ad5271243263298dbd38e4a843b679f8748:0",
+   "btc_spent_height": 979184,
+   "btc_block_time": "2026-12-07T19:05:20Z",
+   "created_height": 33351,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "51949c1cb56d1e353d709a695e451c9413b828db4cde7cd8560d613ff4b5642e:0",
+   "btc_spent_height": 979184,
+   "btc_block_time": "2026-12-07T19:05:20Z",
+   "created_height": 30250,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "79d2e894854aef8261c054253b0f2472b85425460ee1abae7edd1cd5eae6c9a6:0",
+   "btc_spent_height": 979184,
+   "btc_block_time": "2026-12-07T19:05:20Z",
+   "created_height": 33783,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "274729e448b141ac763e465fd20aa08d184f5c8a64f0eb75df91c8ef8b49cc08:0",
+   "btc_spent_height": 979183,
+   "btc_block_time": "2026-12-07T18:52:16Z",
+   "created_height": 32099,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "427386dd6e460f270c235c708881efe119da771b0235e3a4af2f3a6ca313b807:0",
+   "btc_spent_height": 979179,
+   "btc_block_time": "2026-12-07T18:04:26Z",
+   "created_height": 30721,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5486d4dfca97b607696977dc1e12d2326e5f919df8b02463a0ad418252ad3a1b:0",
+   "btc_spent_height": 979179,
+   "btc_block_time": "2026-12-07T18:04:26Z",
+   "created_height": 30830,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "5fb27523d1594c9a24e82be3bf35ab46b9e4e4e725d9ecb09a051892cf08ab41:0",
+   "btc_spent_height": 979178,
+   "btc_block_time": "2026-12-07T17:58:58Z",
+   "created_height": 33603,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "25e68757e601deeabb0337b276679f80f55dd0fc356d7364779a32ef82e91f83:0",
+   "btc_spent_height": 979178,
+   "btc_block_time": "2026-12-07T17:58:58Z",
+   "created_height": 30374,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
+  {
+   "outpoint": "823b89a983e5080d870a9ceed5d15fe1fedeebbb56ef47c0c9a4dd7586d64226:0",
+   "btc_spent_height": 979178,
+   "btc_block_time": "2026-12-07T17:58:58Z",
+   "created_height": 32014,
+   "sats": 5000000000,
+   "bch": "unspent",
+   "source": "watch"
+  },
   {
    "outpoint": "307b99201b5dd4a633a65f576e8909d9778cf15db0e1bd686e7847db1822012a:0",
    "btc_spent_height": 979165,
