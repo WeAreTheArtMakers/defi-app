@@ -20,6 +20,10 @@
     var h = a.getAttribute("href") || "";
     if (h.indexOf("app.wearetheartmakers.com/checkout") >= 0) hit("buy", a.getAttribute("data-sym") || "");
     else if (/\.pdf($|\?)/.test(h)) hit("sample", (h.match(/sample-([A-Z0-9]+)-/) || [])[1] || "");
+    else if (h.indexOf("t.me/") >= 0) hit("tg", h.indexOf("start=trial") >= 0 ? "TRIAL" : "CHANNEL");          // Telegram trial / channel
+    else { var m = (a.href || h).match(/(?:^|wearetheartmakers\.com)\/(quantum-readiness|cyber-week|pricing|quantum-check|key-exposure-index)\//);
+      if (m) hit("cta", { "quantum-readiness": "QREADY", "cyber-week": "CYBERWEEK", "pricing": "PRICING", "quantum-check": "QCHECK",
+                          "key-exposure-index": "KEI" }[m[1]]); }                                                  // on-site product pages
   }, true);
   document.querySelectorAll("video").forEach(function (v) { v.addEventListener("play", function () { hit("play", "", true); }); });
 })();
