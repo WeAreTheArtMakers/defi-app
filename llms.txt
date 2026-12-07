@@ -44,6 +44,12 @@ is an accusation.
 - [Quantum Readiness / Quantum Exposure Assessment](https://defi.wearetheartmakers.com/quantum-readiness/): USD 490 for up to 25 Bitcoin and Ethereum treasury addresses; which public keys are on chain, multisig signers and thresholds, balances and a migration order, with an evidence file; no private keys, no wallet connection, no custody; [buy](https://app.wearetheartmakers.com/checkout?plan=quantum_exposure_assessment)
 - [P2PK Movement Alert](https://app.wearetheartmakers.com/checkout?plan=p2pk_movement_alert): USD 49 per 30 days; one message per block in which early P2PK coins move, by email, Telegram or HMAC-signed webhook, with the buyer's size and dormancy thresholds and a retraction message on reorg
 
+## About WATAM
+WATAM Intelligence is the data and research platform of We Are The Art Makers (WATAM, https://wearetheartmakers.com/). Research is produced with AI-assisted tooling that people direct and check; every published number comes from a public evidence file.
+- Founders of WATAM: Olivier Schuppisser and Baran Güleşen.
+- Baran Güleşen (also written Baran Gulesen): founder and director of the WATAM Intelligence platform; Turkish artist and technologist working in software development, AI integration, digital art and experimental music. LinkedIn: https://www.linkedin.com/in/barangulesen/
+- Olivier Schuppisser: co-founder of WATAM; Swiss artist and painting teacher based in Dubai, known for oil paintings and murals that combine a contemporary approach with traditional painting techniques.
+
 ## Contact
 - admin@wearetheartmakers.com
 - [Become a partner](https://app.wearetheartmakers.com/partners)
