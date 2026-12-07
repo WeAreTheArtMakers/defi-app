@@ -280,8 +280,17 @@ h3{font:600 23px/1.15 var(--display);margin:0 0 8px}
 <main id="main">
 <style>
 .annc{background:#0c111b;border-bottom:1px solid #1d2433;padding:10px 16px}
-.annc .row{display:flex;gap:10px;justify-content:center;max-width:1180px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+.annc .wrap2{display:flex;align-items:center;gap:8px;max-width:1180px;margin:0 auto}
+.annc .row{flex:1 1 auto;min-width:0;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
 .annc .row::-webkit-scrollbar{display:none}
+.annc.marq .row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+.annc .track{display:flex;gap:10px;width:max-content}
+.annc.marq .track{padding-right:10px;animation:anncm var(--annc-dur,56s) linear infinite}
+.annc.marq .row:hover .track,.annc.marq .row:focus-within .track{animation-play-state:paused}
+.annc.marq.paused .row{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.annc.marq.paused .track{animation:none;padding-right:0}.annc.marq.paused .dup{display:none}
+@keyframes anncm{to{transform:translateX(-50%)}}
+.annc .pp{flex:0 0 auto;display:none;width:34px;height:34px;border-radius:50%;border:1px solid #2a3244;background:#121927;color:#e9ecf2;cursor:pointer;font-size:13px;line-height:1}
+.annc.marq .pp{display:inline-grid;place-items:center}.annc .pp:hover,.annc .pp:focus-visible{border-color:#4b5872;background:#172033}
 .annc a{flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;border:1px solid #2a3244;background:#121927;color:#e9ecf2;text-decoration:none;font-size:14px;line-height:1.25;white-space:nowrap;transition:border-color .15s,background .15s}
 .annc a:hover,.annc a:focus-visible{border-color:#4b5872;background:#172033}
 .annc b{font-size:11px;letter-spacing:.12em;font-weight:800;padding:3px 8px;border-radius:999px}
@@ -289,17 +298,22 @@ h3{font:600 23px/1.15 var(--display);margin:0 0 8px}
 .annc .live b::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#38d3f0;margin-right:6px;vertical-align:1px;animation:anncp 1.6s ease-in-out infinite}
 @keyframes anncp{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.annc .live b::before{animation:none}}
 .annc s{opacity:.55}.annc i{font-style:normal;opacity:.6}
-@media (max-width:860px){.annc .row{justify-content:flex-start}}
 </style>
-<div class="annc" role="region" aria-label="Announcements"><div class="row">
-<a class="live" href="/research/p2pk-wave-2026-12/?src=home"><b>LIVE</b><span id="anncWave">2009–2010 Bitcoin is moving: where did it go?</span><i>→</i></a>
+<div class="annc" role="region" aria-label="Announcements"><div class="wrap2"><div class="row"><div class="track">
+<a class="live" href="/research/p2pk-wave-2026-12/?src=home"><b>LIVE</b><span data-annc-wave>2009–2010 Bitcoin is moving: where did it go?</span><i>→</i></a>
 <a class="live" href="/research/p2pk-wave-2026-12/forensics/?src=home"><b>NEW</b><span>Who moved the 2009–2010 coins? Keys, signatures, fork copies + film</span><i>→</i></a>
 <a class="cw" data-cw href="/cyber-week/"><b>CYBER WEEK</b><span>Key Risk Report &amp; Listing Dossier <s>$750</s> <strong>$149</strong> · until 18 Dec</span><i>→</i></a>
 <a class="free" href="/quantum-check/?src=home"><b>FREE</b><span>Is your address quantum-exposed? Check it in your browser</span><i>→</i></a>
-</div></div>
-<script>(function(){fetch("/research/p2pk-wave-2026-12/evidence.json").then(function(r){return r.json()}).then(function(e){var s=e.summary,w=e.destination_watch||{},el=document.getElementById("anncWave");if(!el||!s)return;
-var t=Number(s.sats_moved/1e8).toLocaleString("en-US",{maximumFractionDigits:0})+" BTC of 2009–2010 Bitcoin moved since "+new Date(s.first_time).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
-if(w.destinations&&w.still_unspent===w.destinations&&!w.to_high_activity_sats)t+=" · no sign of selling so far";el.textContent=t}).catch(function(){})})();</script>
+</div></div><button type="button" class="pp" aria-label="Pause announcements" aria-pressed="false">❚❚</button></div></div>
+<script>(function(){fetch("/research/p2pk-wave-2026-12/evidence.json").then(function(r){return r.json()}).then(function(e){var s=e.summary,w=e.destination_watch||{},els=document.querySelectorAll("[data-annc-wave]");if(!els.length||!s)return;
+var t=Number(s.sats_moved/1e8).toLocaleString("en-US",{maximumFractionDigits:0})+" BTC of 2009–2010 Bitcoin moved since "+new Date(s.first_time).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"});
+if(w.destinations&&w.still_unspent===w.destinations&&!w.to_high_activity_sats)t+=" · none of it has moved on since";els.forEach(function(el){el.textContent=t});if(window.anncDur)window.anncDur()}).catch(function(){})})();
+(function(){var a=document.querySelector(".annc"),r=a&&a.querySelector(".row"),t=a&&a.querySelector(".track"),b=a&&a.querySelector(".pp");
+if(!t||!b||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+[].slice.call(t.children).forEach(function(n){var c=n.cloneNode(true);c.setAttribute("aria-hidden","true");c.setAttribute("tabindex","-1");c.classList.add("dup");t.appendChild(c)});
+function d(){t.style.setProperty("--annc-dur",Math.max(30,Math.round(t.scrollWidth/2/40))+"s")}window.anncDur=d;d();addEventListener("resize",d);
+a.classList.add("marq");r.addEventListener("focusout",function(){if(!a.classList.contains("paused"))r.scrollLeft=0});
+b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAttribute("aria-pressed",p?"true":"false");b.setAttribute("aria-label",p?"Play announcements":"Pause announcements");b.textContent=p?"▶":"❚❚";r.scrollLeft=0})})();</script>
   <div class="hero">
     <canvas id="field" aria-hidden="true"></canvas>
     <div class="wrap">
