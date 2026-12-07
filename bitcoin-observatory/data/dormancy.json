@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:27:21Z",
+ "generated_at": "2026-12-07T14:28:43Z",
  "coverage": {
   "blocks": [
    0,
@@ -9,9 +9,9 @@
   "last_block_time": "2014-01-01T00:30:26Z"
  },
  "chain_tip_at_export": {
-  "height": 979153,
-  "hash": "00000000000000000000cea04e468c43e8f9527097d5f7217c32e32a399b4a0e",
-  "read_at": "2026-12-07T11:27:23Z",
+  "height": 979165,
+  "hash": "000000000000000000001bb014178f7e2ea0b02ae6ead6c3458e89ce1e8a87b3",
+  "read_at": "2026-12-07T14:28:44Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -24,14 +24,14 @@
   "2009": {
    "created_outputs": 32632,
    "created_sats": 171933204000000,
-   "unspent_outputs": 21296,
-   "unspent_sats": 106746553000000
+   "unspent_outputs": 21289,
+   "unspent_sats": 106711553000000
   },
   "2010": {
    "created_outputs": 70285,
    "created_sats": 378766606141554,
-   "unspent_outputs": 11414,
-   "unspent_sats": 57391863748326
+   "unspent_outputs": 11412,
+   "unspent_sats": 57381863748326
   },
   "2011": {
    "created_outputs": 116128,
@@ -72,8 +72,8 @@
    "sats": 7833435129333
   },
   "10y+": {
-   "outputs": 1170,
-   "sats": 5307900321727
+   "outputs": 1179,
+   "sats": 5352900321727
   }
  }
 }
