@@ -7,7 +7,7 @@
   979094
  ],
  "source": {
-  "address_list": "DefiLlama-Adapters projects/helper/bitcoin-book (exchange proof-of-reserve addresses as tracked by DefiLlama)",
+  "address_list": "DefiLlama-Adapters projects/helper/bitcoin-book (Bitcoin addresses DefiLlama attributes to named entities); WATAM maps keys to exchanges",
   "commit": "a387dda0c97432de7f6352b0836d6f316a62811b",
   "explorers": [
    "blockstream.info",
@@ -32,10 +32,11 @@
   "held_btc": 1034315.0,
   "exposed_btc": 952704.0,
   "exposed_pct": 92.1,
+  "exposed_on_script_types_pct": 58.6,
   "all_exposed_1000_plus": [
    "Binance",
    "Bitfinex",
-   "Robinhood",
+   "Robinhood (broker)",
    "Bybit",
    "Deribit",
    "Bitget",
@@ -82,6 +83,11 @@
      "p2sh": 19751225300054,
      "p2wpkh": 1329048187678
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 4563157811551,
+     "p2sh": 19751225300054,
+     "p2wpkh": 1329048187678
+    },
     "held_btc": 256434.31,
     "exposed_btc": 256434.31,
     "exposed_pct": 100.0
@@ -98,6 +104,11 @@
     "exposed_spent_before_sats": 11460597540383,
     "held_by_type_sats": {
      "p2pkh": 7210099920792,
+     "p2wsh": 10938599435932,
+     "p2sh": 21997767236
+    },
+    "exposed_by_type_sats": {
+     "p2pkh": 500000337215,
      "p2wsh": 10938599435932,
      "p2sh": 21997767236
     },
@@ -120,13 +131,18 @@
      "p2sh": 983035622100,
      "p2wsh": 15701008337263
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 67762759968,
+     "p2sh": 983035622100,
+     "p2wsh": 15701008337263
+    },
     "held_btc": 167518.07,
     "exposed_btc": 167518.07,
     "exposed_pct": 100.0
    },
    {
     "key": "robinhood",
-    "name": "Robinhood",
+    "name": "Robinhood (broker)",
     "addresses_listed": 3,
     "addresses_funded": 3,
     "held_sats": 14085326433926,
@@ -135,6 +151,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 14085326433926,
     "held_by_type_sats": {
+     "p2wpkh": 14085326433926
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 14085326433926
     },
     "held_btc": 140853.26,
@@ -152,6 +171,11 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 7462478637109,
     "held_by_type_sats": {
+     "p2wpkh": 2980050577914,
+     "p2wsh": 3819437301171,
+     "p2pkh": 662990758024
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 2980050577914,
      "p2wsh": 3819437301171,
      "p2pkh": 662990758024
@@ -175,6 +199,11 @@
      "p2pkh": 89040,
      "p2sh": 20766
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 4442266344865,
+     "p2pkh": 89040,
+     "p2sh": 20766
+    },
     "held_btc": 44422.66,
     "exposed_btc": 44422.66,
     "exposed_pct": 100.0
@@ -190,6 +219,11 @@
     "exposed_taproot_sats": 90499565,
     "exposed_spent_before_sats": 2611165969055,
     "held_by_type_sats": {
+     "p2pkh": 76884967654,
+     "p2sh": 2534281001401,
+     "p2tr": 90499565
+    },
+    "exposed_by_type_sats": {
      "p2pkh": 76884967654,
      "p2sh": 2534281001401,
      "p2tr": 90499565
@@ -212,6 +246,10 @@
      "p2wpkh": 2467240986684,
      "p2sh": 9971
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 2467240986684,
+     "p2sh": 9971
+    },
     "held_btc": 24672.41,
     "exposed_btc": 24672.41,
     "exposed_pct": 100.0
@@ -231,6 +269,11 @@
      "p2sh": 614637216382,
      "p2tr": 501000000
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 1760757218307,
+     "p2sh": 614637216382,
+     "p2tr": 501000000
+    },
     "held_btc": 23758.95,
     "exposed_btc": 23758.95,
     "exposed_pct": 100.0
@@ -246,6 +289,11 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 1532678387233,
     "held_by_type_sats": {
+     "p2pkh": 740792703312,
+     "p2wpkh": 753120847163,
+     "p2sh": 38764836758
+    },
+    "exposed_by_type_sats": {
      "p2pkh": 740792703312,
      "p2wpkh": 753120847163,
      "p2sh": 38764836758
@@ -270,6 +318,12 @@
      "p2wsh": 696494885449,
      "p2pkh": 1000000000
     },
+    "exposed_by_type_sats": {
+     "p2sh": 142115282869,
+     "p2wpkh": 14965576264,
+     "p2wsh": 260000022210,
+     "p2pkh": 1000000000
+    },
     "held_btc": 13288.28,
     "exposed_btc": 4180.81,
     "exposed_pct": 31.5
@@ -285,6 +339,10 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 1164487858602,
     "held_by_type_sats": {
+     "p2wpkh": 1144959764935,
+     "p2pkh": 19528093667
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 1144959764935,
      "p2pkh": 19528093667
     },
@@ -307,6 +365,11 @@
      "p2wpkh": 31211064299,
      "p2wsh": 744662236271
     },
+    "exposed_by_type_sats": {
+     "p2sh": 124723678340,
+     "p2wpkh": 31211064299,
+     "p2wsh": 744662236271
+    },
     "held_btc": 9005.97,
     "exposed_btc": 9005.97,
     "exposed_pct": 100.0
@@ -324,6 +387,9 @@
     "held_by_type_sats": {
      "p2pkh": 796682011050
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 796682011050
+    },
     "held_btc": 7966.82,
     "exposed_btc": 7966.82,
     "exposed_pct": 100.0
@@ -339,6 +405,10 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 739870851474,
     "held_by_type_sats": {
+     "p2sh": 540,
+     "p2wpkh": 739870850934
+    },
+    "exposed_by_type_sats": {
      "p2sh": 540,
      "p2wpkh": 739870850934
     },
@@ -360,6 +430,9 @@
      "p2sh": 950000000,
      "p2pkh": 617553268966
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 617553268966
+    },
     "held_btc": 6185.03,
     "exposed_btc": 6175.53,
     "exposed_pct": 99.8
@@ -375,6 +448,10 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 547153808063,
     "held_by_type_sats": {
+     "p2wpkh": 481008858781,
+     "p2pkh": 66144949282
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 481008858781,
      "p2pkh": 66144949282
     },
@@ -395,6 +472,9 @@
     "held_by_type_sats": {
      "p2wpkh": 488299664267
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 488299664267
+    },
     "held_btc": 4883.0,
     "exposed_btc": 4883.0,
     "exposed_pct": 100.0
@@ -411,6 +491,9 @@
     "exposed_spent_before_sats": 100064493737,
     "held_by_type_sats": {
      "p2wpkh": 200132793133
+    },
+    "exposed_by_type_sats": {
+     "p2wpkh": 100064493737
     },
     "held_btc": 2001.33,
     "exposed_btc": 1000.64,
@@ -430,6 +513,9 @@
      "p2wpkh": 125693353613,
      "p2sh": 50575001093
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 13191079572
+    },
     "held_btc": 1762.68,
     "exposed_btc": 131.91,
     "exposed_pct": 7.5
@@ -447,6 +533,9 @@
     "held_by_type_sats": {
      "p2wpkh": 135197831926
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 135197831926
+    },
     "held_btc": 1351.98,
     "exposed_btc": 1351.98,
     "exposed_pct": 100.0
@@ -462,6 +551,10 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 130508194879,
     "held_by_type_sats": {
+     "p2sh": 130011603839,
+     "p2wpkh": 496591040
+    },
+    "exposed_by_type_sats": {
      "p2sh": 130011603839,
      "p2wpkh": 496591040
     },
@@ -483,6 +576,9 @@
      "p2wpkh": 124654692818,
      "p2pkh": 108545548
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 124654692818
+    },
     "held_btc": 1247.63,
     "exposed_btc": 1246.55,
     "exposed_pct": 99.9
@@ -502,6 +598,10 @@
      "p2wpkh": 100100043827,
      "p2sh": 14210824364
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 6320,
+     "p2sh": 14210824364
+    },
     "held_btc": 1143.11,
     "exposed_btc": 142.11,
     "exposed_pct": 12.4
@@ -517,6 +617,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 100000000000,
     "held_by_type_sats": {
+     "p2wpkh": 100000000000
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 100000000000
     },
     "held_btc": 1000.0,
@@ -537,6 +640,9 @@
      "p2wpkh": 83081941316,
      "p2pkh": 111721160
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 111721160
+    },
     "held_btc": 831.94,
     "exposed_btc": 1.12,
     "exposed_pct": 0.1
@@ -552,6 +658,10 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 48082784564,
     "held_by_type_sats": {
+     "p2wpkh": 3932047722,
+     "p2pkh": 44150736842
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 3932047722,
      "p2pkh": 44150736842
     },
@@ -573,6 +683,7 @@
      "p2wsh": 19009942683,
      "p2wpkh": 24121714443
     },
+    "exposed_by_type_sats": {},
     "held_btc": 431.32,
     "exposed_btc": 0.0,
     "exposed_pct": 0.0
@@ -589,6 +700,9 @@
     "exposed_spent_before_sats": 3958482400,
     "held_by_type_sats": {
      "p2pkh": 38823466771
+    },
+    "exposed_by_type_sats": {
+     "p2pkh": 3958482400
     },
     "held_btc": 388.23,
     "exposed_btc": 39.58,
@@ -608,6 +722,10 @@
      "p2pkh": 1577376930,
      "p2wpkh": 32493961584
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 1577376930,
+     "p2wpkh": 30493970666
+    },
     "held_btc": 340.71,
     "exposed_btc": 320.71,
     "exposed_pct": 94.1
@@ -623,6 +741,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 20012560960,
     "held_by_type_sats": {
+     "p2sh": 20012560960
+    },
+    "exposed_by_type_sats": {
      "p2sh": 20012560960
     },
     "held_btc": 200.13,
@@ -643,6 +764,10 @@
      "p2tr": 18522285674,
      "p2wpkh": 7528
     },
+    "exposed_by_type_sats": {
+     "p2tr": 18522285674,
+     "p2wpkh": 7528
+    },
     "held_btc": 185.22,
     "exposed_btc": 185.22,
     "exposed_pct": 100.0
@@ -658,6 +783,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 12633032790,
     "held_by_type_sats": {
+     "p2wsh": 12633032790
+    },
+    "exposed_by_type_sats": {
      "p2wsh": 12633032790
     },
     "held_btc": 126.33,
@@ -677,6 +805,9 @@
     "held_by_type_sats": {
      "p2pkh": 7681137245
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 7681137245
+    },
     "held_btc": 76.81,
     "exposed_btc": 76.81,
     "exposed_pct": 100.0
@@ -694,6 +825,7 @@
     "held_by_type_sats": {
      "p2wpkh": 7089472747
     },
+    "exposed_by_type_sats": {},
     "held_btc": 70.89,
     "exposed_btc": 0.0,
     "exposed_pct": 0.0
@@ -711,6 +843,7 @@
     "held_by_type_sats": {
      "p2wpkh": 3740462907
     },
+    "exposed_by_type_sats": {},
     "held_btc": 37.4,
     "exposed_btc": 0.0,
     "exposed_pct": 0.0
@@ -728,6 +861,7 @@
     "held_by_type_sats": {
      "p2wpkh": 2000201248
     },
+    "exposed_by_type_sats": {},
     "held_btc": 20.0,
     "exposed_btc": 0.0,
     "exposed_pct": 0.0
@@ -745,6 +879,9 @@
     "held_by_type_sats": {
      "p2pkh": 1991360745
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 1991360745
+    },
     "held_btc": 19.91,
     "exposed_btc": 19.91,
     "exposed_pct": 100.0
@@ -760,6 +897,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 1477432213,
     "held_by_type_sats": {
+     "p2wpkh": 1477432213
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 1477432213
     },
     "held_btc": 14.77,
@@ -780,6 +920,10 @@
      "p2pkh": 197335500,
      "p2tr": 36512061
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 197335500,
+     "p2tr": 36512061
+    },
     "held_btc": 2.34,
     "exposed_btc": 2.34,
     "exposed_pct": 100.0
@@ -797,6 +941,7 @@
     "held_by_type_sats": {
      "p2wpkh": 70537985
     },
+    "exposed_by_type_sats": {},
     "held_btc": 0.71,
     "exposed_btc": 0.0,
     "exposed_pct": 0.0
@@ -812,6 +957,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 41821062,
     "held_by_type_sats": {
+     "p2wpkh": 41821062
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 41821062
     },
     "held_btc": 0.42,
@@ -831,6 +979,9 @@
     "held_by_type_sats": {
      "p2pkh": 9932588
     },
+    "exposed_by_type_sats": {
+     "p2pkh": 9932588
+    },
     "held_btc": 0.1,
     "exposed_btc": 0.1,
     "exposed_pct": 100.0
@@ -846,6 +997,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 2512134,
     "held_by_type_sats": {
+     "p2pkh": 2512134
+    },
+    "exposed_by_type_sats": {
      "p2pkh": 2512134
     },
     "held_btc": 0.03,
@@ -865,6 +1019,9 @@
     "held_by_type_sats": {
      "p2sh": 166639
     },
+    "exposed_by_type_sats": {
+     "p2sh": 166639
+    },
     "held_btc": 0.0,
     "exposed_btc": 0.0,
     "exposed_pct": 100.0
@@ -880,6 +1037,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 24361,
     "held_by_type_sats": {
+     "p2sh": 24361
+    },
+    "exposed_by_type_sats": {
      "p2sh": 24361
     },
     "held_btc": 0.0,
@@ -899,6 +1059,9 @@
     "held_by_type_sats": {
      "p2sh": 10173
     },
+    "exposed_by_type_sats": {
+     "p2sh": 10173
+    },
     "held_btc": 0.0,
     "exposed_btc": 0.0,
     "exposed_pct": 100.0
@@ -914,6 +1077,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 9828,
     "held_by_type_sats": {
+     "p2sh": 9828
+    },
+    "exposed_by_type_sats": {
      "p2sh": 9828
     },
     "held_btc": 0.0,
@@ -933,6 +1099,9 @@
     "held_by_type_sats": {
      "p2wpkh": 1166
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 1166
+    },
     "held_btc": 0.0,
     "exposed_btc": 0.0,
     "exposed_pct": 100.0
@@ -948,6 +1117,9 @@
     "exposed_taproot_sats": 0,
     "exposed_spent_before_sats": 918,
     "held_by_type_sats": {
+     "p2wpkh": 918
+    },
+    "exposed_by_type_sats": {
      "p2wpkh": 918
     },
     "held_btc": 0.0,
@@ -967,6 +1139,9 @@
     "held_by_type_sats": {
      "p2wpkh": 600
     },
+    "exposed_by_type_sats": {
+     "p2wpkh": 600
+    },
     "held_btc": 0.0,
     "exposed_btc": 0.0,
     "exposed_pct": 100.0
@@ -976,7 +1151,7 @@
  "wrapped_reserves": [
   {
    "key": "binance2",
-   "name": "BTCB reserve (Binance)",
+   "name": "binance-btc",
    "addresses_listed": 1,
    "addresses_funded": 1,
    "held_sats": 6820000614890,
@@ -987,13 +1162,16 @@
    "held_by_type_sats": {
     "p2sh": 6820000614890
    },
+   "exposed_by_type_sats": {
+    "p2sh": 6820000614890
+   },
    "held_btc": 68200.01,
    "exposed_btc": 68200.01,
    "exposed_pct": 100.0
   },
   {
    "key": "krakenBTC",
-   "name": "kBTC reserve (Kraken)",
+   "name": "kraken-btc",
    "addresses_listed": 2,
    "addresses_funded": 2,
    "held_sats": 1242696127277,
@@ -1004,13 +1182,16 @@
    "held_by_type_sats": {
     "p2wpkh": 1242696127277
    },
+   "exposed_by_type_sats": {
+    "p2wpkh": 294
+   },
    "held_btc": 12426.96,
    "exposed_btc": 0.0,
    "exposed_pct": 0.0
   },
   {
    "key": "gateBtc",
-   "name": "GateBTC reserve (Gate)",
+   "name": "gate-btc",
    "addresses_listed": 13,
    "addresses_funded": 13,
    "held_sats": 346375704885,
@@ -1022,13 +1203,17 @@
     "p2tr": 345090009863,
     "p2pkh": 1285695022
    },
+   "exposed_by_type_sats": {
+    "p2tr": 345090009863,
+    "p2pkh": 1285695022
+   },
    "held_btc": 3463.76,
    "exposed_btc": 3463.76,
    "exposed_pct": 100.0
   },
   {
    "key": "bitgetBtc",
-   "name": "bgBTC reserve (Bitget)",
+   "name": "bitget-btc (bgBTC)",
    "addresses_listed": 3,
    "addresses_funded": 3,
    "held_sats": 141999982500,
@@ -1037,6 +1222,10 @@
    "exposed_taproot_sats": 15500,
    "exposed_spent_before_sats": 141999967000,
    "held_by_type_sats": {
+    "p2tr": 15500,
+    "p2pkh": 141999967000
+   },
+   "exposed_by_type_sats": {
     "p2tr": 15500,
     "p2pkh": 141999967000
    },
@@ -12232,9 +12421,10 @@
   ]
  ],
  "caveats": [
-  "Covers only the addresses DefiLlama lists for each exchange; exchanges hold BTC elsewhere too, and some (e.g. Coinbase) publish no addresses.",
+  "Covers only the addresses DefiLlama lists for each exchange; exchanges can hold BTC elsewhere, and some (e.g. Coinbase) have no addresses in the book.",
   "A public key on chain matters only if a cryptographically relevant quantum computer exists; it is not a vulnerability today.",
-  "Multisig (P2SH/P2WSH) needs several keys; exposure means the keys are visible, not that any key is weak.",
-  "No exchange is accused of anything; address reuse is a common, documented operating practice."
+  "For P2SH and P2WSH addresses, exposure means a spend revealed the script; that the script contains the public keys is assumed, not checked per script.",
+  "Multisig needs several keys; a visible key is not a weak key.",
+  "No exchange is accused of anything; this measures how much value sits behind keys already on chain, not any exchange's security."
  ]
 }
