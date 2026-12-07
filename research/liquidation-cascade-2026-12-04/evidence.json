@@ -1,0 +1,329 @@
+{
+ "generated_by": "research/liquidation-cascade-2026-12-04/evidence.py",
+ "generated_at": "2026-12-07T08:19:06+00:00",
+ "constants": {
+  "depth_band_pct": 2,
+  "window_minutes": 15,
+  "min_books_per_exchange": 8,
+  "event_slot_utc": "2026-12-04 22:55:00",
+  "event_hour_utc": "2026-12-04 23:00:00",
+  "baseline_window_utc": "2026-12-04 06:00:00 to 2026-12-04 20:00:00 (half-open)",
+  "event_day": "2026-12-04"
+ },
+ "liq_record_first_ts_utc": "2026-11-06 05:40:57.205",
+ "liq_record_last_ts_utc": "2026-12-07 08:17:52.147",
+ "liq_record_first_date": "2026-11-06",
+ "liq_all_feed_venues_peak_quarter_usd_m_context": 927.0,
+ "peak_quarter_utc_start": "2026-12-04 22:45:00",
+ "peak_quarter_usd": 615647493,
+ "peak_quarter_usd_m": 615.6,
+ "peak_quarter_events": 124682,
+ "next_quarter_utc_start": "2026-11-08 21:45:00",
+ "next_quarter_usd_m": 538.1,
+ "peak_quarter_is_largest_in_record": true,
+ "peak_quarter_rank_second_usd_m": 538.1,
+ "peak_quarter_by_venue_usd_m": {
+  "binance": 368.8,
+  "bybit": 174.4,
+  "okx": 72.4
+ },
+ "peak_quarter_by_venue_events": {
+  "binance": 40237,
+  "bybit": 60955,
+  "okx": 23490
+ },
+ "peak_quarter_by_venue": [
+  {
+   "venue": "binance",
+   "usd_m": 368.8,
+   "events": 40237
+  },
+  {
+   "venue": "bybit",
+   "usd_m": 174.4,
+   "events": 60955
+  },
+  {
+   "venue": "okx",
+   "usd_m": 72.4,
+   "events": 23490
+  }
+ ],
+ "venues_in_feed": [
+  "binance",
+  "bybit",
+  "okx"
+ ],
+ "day_2026_12_03_usd_m": 1448,
+ "day_2026_12_04_usd_m": 1993,
+ "day_2026_12_04_events": 376504,
+ "best_rolling_15min_usd_m": 697.8,
+ "best_rolling_15min_start_utc": "2026-12-04 22:38:35",
+ "dec3_peak_quarter_utc_start": "2026-12-03 09:30:00",
+ "dec3_peak_quarter_usd_m": 210.2,
+ "dec3_second_quarter_usd_m": 195.1,
+ "cex_two_path_check": "SQL and full-scan Python agree on books, base sum, event sum, floor and cap counts",
+ "cex_books_matched": 627,
+ "cex_tokens": 67,
+ "cex_bid2_base_usd_m": 182.3,
+ "cex_bid2_event_usd_m": 133.2,
+ "cex_bid2_change_pct": -26.9,
+ "cex_bid2_drop_pct": 26.9,
+ "cex_bid2_kept_pct": 73.1,
+ "cex_eth_books": 62,
+ "cex_eth_share_of_baseline_pct": 86.0,
+ "cex_eth_kept_pct": 75.8,
+ "cex_non_eth_tokens": 66,
+ "cex_non_eth_kept_pct": 56.5,
+ "cex_eth_token_note": "ETH = the wrapped-ether token 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2 (all its matched books); non-ETH = every other matched token",
+ "cex_tokens_kept_under_half": 21,
+ "cex_books_floor_at_event": 17,
+ "cex_books_levels_at_cap_at_event": 65,
+ "cex_books_floor_or_cap_at_event": 66,
+ "cex_books_baseline_had_floor_sample": 25,
+ "cex_books_baseline_only_no_event_sample": 13,
+ "cex_min_baseline_samples_per_book": 29,
+ "cex_exchanges_total": 23,
+ "cex_exchanges_ge8_books": 20,
+ "cex_exchange_kept_pct_min": 39,
+ "cex_exchange_kept_pct_max": 127,
+ "cex_exchange_min_name": "digifinex",
+ "cex_exchange_max_name": "kucoin",
+ "cex_exchange_table": [
+  {
+   "venue": "digifinex",
+   "books": 9,
+   "kept_pct": 39,
+   "floor_books": 1,
+   "cap_books": 2
+  },
+  {
+   "venue": "okx",
+   "books": 16,
+   "kept_pct": 46,
+   "floor_books": 0,
+   "cap_books": 1
+  },
+  {
+   "venue": "bybit",
+   "books": 20,
+   "kept_pct": 49,
+   "floor_books": 1,
+   "cap_books": 7
+  },
+  {
+   "venue": "lbank",
+   "books": 36,
+   "kept_pct": 62,
+   "floor_books": 0,
+   "cap_books": 1
+  },
+  {
+   "venue": "kraken",
+   "books": 35,
+   "kept_pct": 63,
+   "floor_books": 0,
+   "cap_books": 3
+  },
+  {
+   "venue": "htx",
+   "books": 17,
+   "kept_pct": 64,
+   "floor_books": 0,
+   "cap_books": 1
+  },
+  {
+   "venue": "bitget",
+   "books": 37,
+   "kept_pct": 68,
+   "floor_books": 1,
+   "cap_books": 5
+  },
+  {
+   "venue": "coinw",
+   "books": 11,
+   "kept_pct": 69,
+   "floor_books": 4,
+   "cap_books": 11
+  },
+  {
+   "venue": "mexc",
+   "books": 71,
+   "kept_pct": 69,
+   "floor_books": 0,
+   "cap_books": 0
+  },
+  {
+   "venue": "bingx",
+   "books": 29,
+   "kept_pct": 69,
+   "floor_books": 0,
+   "cap_books": 1
+  },
+  {
+   "venue": "bitrue",
+   "books": 26,
+   "kept_pct": 73,
+   "floor_books": 1,
+   "cap_books": 0
+  },
+  {
+   "venue": "binance",
+   "books": 28,
+   "kept_pct": 75,
+   "floor_books": 0,
+   "cap_books": 3
+  },
+  {
+   "venue": "gate",
+   "books": 54,
+   "kept_pct": 82,
+   "floor_books": 0,
+   "cap_books": 1
+  },
+  {
+   "venue": "whitebit",
+   "books": 16,
+   "kept_pct": 82,
+   "floor_books": 1,
+   "cap_books": 12
+  },
+  {
+   "venue": "toobit",
+   "books": 41,
+   "kept_pct": 83,
+   "floor_books": 2,
+   "cap_books": 3
+  },
+  {
+   "venue": "biconomy",
+   "books": 48,
+   "kept_pct": 101,
+   "floor_books": 2,
+   "cap_books": 2
+  },
+  {
+   "venue": "xt",
+   "books": 34,
+   "kept_pct": 103,
+   "floor_books": 1,
+   "cap_books": 1
+  },
+  {
+   "venue": "coinbase",
+   "books": 22,
+   "kept_pct": 103,
+   "floor_books": 0,
+   "cap_books": 0
+  },
+  {
+   "venue": "cryptocom",
+   "books": 14,
+   "kept_pct": 105,
+   "floor_books": 0,
+   "cap_books": 1
+  },
+  {
+   "venue": "kucoin",
+   "books": 46,
+   "kept_pct": 127,
+   "floor_books": 2,
+   "cap_books": 7
+  }
+ ],
+ "cex_exchanges_under_30_books_n": 11,
+ "cex_exchanges_under_8_books_n": 3,
+ "cex_context_other_slots_kept_pct": {
+  "21:55": {
+   "books": 621,
+   "kept_pct": 128.1
+  },
+  "22:40": {
+   "books": 628,
+   "kept_pct": 108.0
+  },
+  "22:55": {
+   "books": 627,
+   "kept_pct": 73.1
+  },
+  "23:10": {
+   "books": 621,
+   "kept_pct": 49.6
+  },
+  "23:55": {
+   "books": 615,
+   "kept_pct": 79.1
+  }
+ },
+ "cex_context_slots": [
+  {
+   "slot_utc": "21:55",
+   "books": 621,
+   "kept_pct": 128.1
+  },
+  {
+   "slot_utc": "22:40",
+   "books": 628,
+   "kept_pct": 108.0
+  },
+  {
+   "slot_utc": "22:55",
+   "books": 627,
+   "kept_pct": 73.1
+  },
+  {
+   "slot_utc": "23:10",
+   "books": 621,
+   "kept_pct": 49.6
+  },
+  {
+   "slot_utc": "23:55",
+   "books": 615,
+   "kept_pct": 79.1
+  }
+ ],
+ "cex_control_days": [
+  {
+   "date": "2026-11-30",
+   "books": 513,
+   "kept_pct": 106.3
+  },
+  {
+   "date": "2026-12-01",
+   "books": 484,
+   "kept_pct": 103.1
+  },
+  {
+   "date": "2026-12-02",
+   "books": 635,
+   "kept_pct": 110.1
+  },
+  {
+   "date": "2026-12-03",
+   "books": 640,
+   "kept_pct": 95.1
+  }
+ ],
+ "cex_control_kept_pct_min": 95.1,
+ "cex_control_kept_pct_max": 110.1,
+ "dex_tokens": 97,
+ "dex_kept_median_pct": 99,
+ "dex_kept_mean_pct": 314,
+ "dex_tokens_kept_under_half": 10,
+ "dex_tokens_kept_over_300pct": 2,
+ "dex_top_token_x": 210,
+ "dex_tokens_distinct": 96,
+ "dex_chains": 6,
+ "dex_median_sql_check_pct": 99,
+ "eth_binance_ethusdt_mid": {
+  "22:40": 1483.205,
+  "22:55": 1403.225,
+  "23:55": 1415.155
+ },
+ "eth_mid_change_2240_to_2255_pct": -5.4,
+ "eth_mid_change_2240_to_2355_pct": -4.6,
+ "eth_mid_2240_usd": 1483.205,
+ "eth_mid_2255_usd": 1403.225,
+ "eth_mid_drop_2240_to_2255_pct": 5.4,
+ "btc_price_context": "not available: no BTC book in our depth samples on 4 Dec (Binance BTCUSDT absent)"
+}

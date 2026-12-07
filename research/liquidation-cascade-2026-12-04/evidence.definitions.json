@@ -1,0 +1,547 @@
+{
+ "constants": {
+  "window_minutes": 15,
+  "depth_band_pct": 2,
+  "half_pct": 50,
+  "min_books_per_exchange": 8,
+  "min_n_small": 30,
+  "sample_interval_minutes": 5
+ },
+ "constants.window_minutes": {
+  "scope": "length of the fixed UTC bucket and of the rolling window, minutes",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "constants.depth_band_pct": {
+  "scope": "depth band around the mid price, percent",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "constants.half_pct": {
+  "scope": "threshold used to count tokens that kept less than half of their baseline depth, percent",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "constants.min_books_per_exchange": {
+  "scope": "minimum matched books for an exchange to appear in the per-exchange table",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "constants.min_n_small": {
+  "scope": "groups with fewer matched books than this are small and are described, never generalised from",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "constants.sample_interval_minutes": {
+  "scope": "spacing of exchange order-book samples, minutes",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "peak_quarter_usd_m": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "USD millions, as reported by each stream (quantity x price)",
+  "window": "one fixed UTC quarter-hour, 2026-12-04 22:45-23:00, the largest in the record of all three venues (since 2026-11-06)",
+  "label_any": [
+   "liquidat"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market",
+   "total liquidations"
+  ],
+  "label_rule": "say 'at least', name the three venues; never 'the market' or 'total liquidations'"
+ },
+ "next_quarter_usd_m": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "USD millions",
+  "window": "the second-largest UTC quarter-hour in the same record (2026-11-08 21:45-22:00)",
+  "label_any": [
+   "liquidat|next|second"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market",
+   "total liquidations"
+  ]
+ },
+ "best_rolling_15min_usd_m": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "USD millions",
+  "window": "best rolling 15 minutes on 2026-12-04 (start 22:38:35 UTC), computed from the deduplicated events",
+  "label_any": [
+   "at least"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market",
+   "total liquidations"
+  ]
+ },
+ "peak_quarter_events": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "count of deduplicated liquidation records in the peak quarter",
+  "label_any": [
+   "records?|events?|liquidations?"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market"
+  ]
+ },
+ "peak_quarter_by_venue[].usd_m": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "USD millions, per venue, peak quarter",
+  "label_any": [
+   "binance|bybit|okx"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market",
+   "total liquidations"
+  ]
+ },
+ "peak_quarter_by_venue[].events": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "count, per venue, peak quarter",
+  "label_any": [
+   "binance|bybit|okx"
+  ]
+ },
+ "day_2026_12_03_usd_m": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "USD millions",
+  "window": "UTC calendar day 2026-12-03 (00:00 to 24:00)",
+  "label_any": [
+   "liquidat|3 December"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market",
+   "total liquidations"
+  ]
+ },
+ "day_2026_12_04_usd_m": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "USD millions",
+  "window": "UTC calendar day 2026-12-04 (00:00 to 24:00)",
+  "label_any": [
+   "liquidat|4 December"
+  ],
+  "label_forbidden": [
+   "^(?:the )?market",
+   "total liquidations"
+  ]
+ },
+ "day_2026_12_04_events": {
+  "scope": "liquidations on the public liquidation streams of Binance, Bybit and OKX that WATAM records, deduplicated by venue and uid; the streams are a subset of all liquidations (Binance pushes at most one liquidation per symbol per second), so every value is a lower bound for these three venues and excludes all other venues",
+  "unit": "count of deduplicated records on 2026-12-04",
+  "label_any": [
+   "records?|events?"
+  ]
+ },
+ "cex_books_matched": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of books",
+  "label_any": [
+   "books?"
+  ],
+  "label_forbidden": [
+   "exchange(?:s|es)?$"
+  ],
+  "denominator": null
+ },
+ "cex_tokens": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of distinct tokens with at least one matched book",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "cex_bid2_drop_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "percent below the sum of the books' own baselines (sum of event depth / sum of baselines, minus one, sign flipped)",
+  "denominator": "sum of the matched books' baseline medians",
+  "label_any": [
+   "lower|below|less"
+  ],
+  "label_forbidden": [
+   "the market"
+  ],
+  "label_rule": "say 'on the books we sample'; never 'the market lost'"
+ },
+ "cex_bid2_kept_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "percent of the summed baselines kept at the event slot",
+  "denominator": "sum of the matched books' baseline medians",
+  "label_any": [
+   "kept|of their|baseline"
+  ]
+ },
+ "cex_bid2_base_usd_m": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "USD millions, sum over matched books of each book's baseline median",
+  "label_any": [
+   "baseline|median|daytime"
+  ]
+ },
+ "cex_bid2_event_usd_m": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "USD millions, sum over matched books of the event-slot value",
+  "label_any": [
+   "22:55|slot|event"
+  ]
+ },
+ "cex_eth_share_of_baseline_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; ETH = the wrapped-ether token 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2, all its matched books",
+  "unit": "percent of the summed baselines that belongs to ETH books",
+  "denominator": "sum of all matched books' baseline medians",
+  "label_any": [
+   "ETH"
+  ]
+ },
+ "cex_eth_kept_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; ETH books only",
+  "unit": "percent of ETH books' summed baselines kept at the event slot",
+  "denominator": "sum of the ETH books' baseline medians",
+  "label_any": [
+   "ETH"
+  ]
+ },
+ "cex_non_eth_kept_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; every matched token except ETH, combined (dollar-weighted)",
+  "unit": "percent of the non-ETH books' summed baselines kept at the event slot",
+  "denominator": "sum of the non-ETH books' baseline medians",
+  "label_any": [
+   "other|tokens?"
+  ]
+ },
+ "cex_non_eth_tokens": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched tokens other than ETH",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "cex_eth_books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched ETH books",
+  "label_any": [
+   "books?"
+  ]
+ },
+ "cex_control_days[].kept_pct": {
+  "scope": "the same rules as the event measure (own baseline 06:00-20:00 UTC that day, books matched at the 22:55 UTC slot, combined = sum of slot depth over sum of baselines) on a previous day",
+  "unit": "percent of that day's summed baselines at 22:55",
+  "denominator": "sum of that day's matched books' baseline medians",
+  "label_any": [
+   "UTC|baseline"
+  ]
+ },
+ "cex_control_kept_pct_min": {
+  "scope": "same as cex_control_days[].kept_pct, minimum over the four days 30 Nov-3 Dec",
+  "unit": "percent",
+  "denominator": "each day's summed baselines",
+  "label_any": [
+   "baseline|between"
+  ]
+ },
+ "cex_control_kept_pct_max": {
+  "scope": "same as cex_control_days[].kept_pct, maximum over the four days 30 Nov-3 Dec",
+  "unit": "percent",
+  "denominator": "each day's summed baselines",
+  "label_any": [
+   "baseline|between|to"
+  ]
+ },
+ "cex_tokens_kept_under_half": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; a token's figure is the sum of its books' event depth over the sum of their baselines",
+  "unit": "count of tokens whose books together kept less than 50%",
+  "denominator": "cex_tokens",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "cex_books_floor_at_event": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched books whose event-slot sample is flagged floor (the 2% band reaches beyond the fetched levels, so depth is a lower bound)",
+  "denominator": "cex_books_matched",
+  "label_any": [
+   "floor|lower bound|understat"
+  ]
+ },
+ "cex_books_levels_at_cap_at_event": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched books whose event-slot sample returned as many bid levels as the sampler's cap for that book",
+  "denominator": "cex_books_matched",
+  "label_any": [
+   "cap"
+  ]
+ },
+ "cex_books_floor_or_cap_at_event": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched books in either group at the event slot",
+  "denominator": "cex_books_matched",
+  "label_any": [
+   "either|floor|cap"
+  ]
+ },
+ "cex_books_baseline_had_floor_sample": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched books with at least one floor-flagged sample in the baseline window",
+  "denominator": "cex_books_matched",
+  "label_any": [
+   "baseline"
+  ]
+ },
+ "cex_books_baseline_only_no_event_sample": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of books with a baseline but no ok sample at the event slot (excluded)",
+  "label_any": [
+   "no (?:usable|ok)|without|excluded"
+  ]
+ },
+ "cex_min_baseline_samples_per_book": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "smallest number of baseline samples (05-minute slots, 06:00-20:00) behind any matched book's median",
+  "label_any": [
+   "baseline|samples?"
+  ]
+ },
+ "cex_exchanges_ge8_books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; exchanges with >= 8 matched books",
+  "unit": "count of exchanges",
+  "label_any": [
+   "exchanges?"
+  ]
+ },
+ "cex_exchanges_total": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of exchanges with at least one matched book",
+  "label_any": [
+   "exchanges?"
+  ]
+ },
+ "cex_exchanges_under_8_books_n": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of exchanges with fewer than 8 matched books (not shown in the table)",
+  "label_any": [
+   "exchanges?"
+  ]
+ },
+ "cex_exchanges_under_30_books_n": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; among exchanges with >= 8 matched books",
+  "unit": "count of exchanges with fewer than 30 matched books (small groups)",
+  "label_any": [
+   "exchanges?"
+  ]
+ },
+ "cex_exchange_kept_pct_min": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; exchanges with >= 8 matched books only",
+  "unit": "percent of the exchange's summed baselines kept at the event slot",
+  "denominator": "sum of that exchange's matched books' baseline medians",
+  "label_any": [
+   "kept|of their|baseline"
+  ],
+  "label_rule": "say 'on the exchanges where we hold 8 or more of these books'"
+ },
+ "cex_exchange_kept_pct_max": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; exchanges with >= 8 matched books only",
+  "unit": "percent",
+  "denominator": "sum of that exchange's matched books' baseline medians",
+  "label_any": [
+   "kept|of their|baseline"
+  ]
+ },
+ "cex_exchange_table[].books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of matched books on that exchange",
+  "label_any": [
+   "digifinex",
+   "okx",
+   "bybit",
+   "lbank",
+   "kraken",
+   "htx",
+   "bitget",
+   "coinw",
+   "mexc",
+   "bingx",
+   "bitrue",
+   "binance",
+   "gate",
+   "whitebit",
+   "toobit",
+   "biconomy",
+   "xt",
+   "coinbase",
+   "cryptocom",
+   "kucoin"
+  ]
+ },
+ "cex_exchange_table[].kept_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "percent of that exchange's summed baselines kept at the event slot (can exceed 100)",
+  "denominator": "sum of that exchange's matched books' baseline medians",
+  "label_any": [
+   "digifinex",
+   "okx",
+   "bybit",
+   "lbank",
+   "kraken",
+   "htx",
+   "bitget",
+   "coinw",
+   "mexc",
+   "bingx",
+   "bitrue",
+   "binance",
+   "gate",
+   "whitebit",
+   "toobit",
+   "biconomy",
+   "xt",
+   "coinbase",
+   "cryptocom",
+   "kucoin"
+  ]
+ },
+ "cex_exchange_table[].floor_books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of that exchange's matched books flagged floor at the event slot",
+  "label_any": [
+   "digifinex",
+   "okx",
+   "bybit",
+   "lbank",
+   "kraken",
+   "htx",
+   "bitget",
+   "coinw",
+   "mexc",
+   "bingx",
+   "bitrue",
+   "binance",
+   "gate",
+   "whitebit",
+   "toobit",
+   "biconomy",
+   "xt",
+   "coinbase",
+   "cryptocom",
+   "kucoin"
+  ]
+ },
+ "cex_exchange_table[].cap_books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero",
+  "unit": "count of that exchange's matched books at the level cap at the event slot",
+  "label_any": [
+   "digifinex",
+   "okx",
+   "bybit",
+   "lbank",
+   "kraken",
+   "htx",
+   "bitget",
+   "coinw",
+   "mexc",
+   "bingx",
+   "bitrue",
+   "binance",
+   "gate",
+   "whitebit",
+   "toobit",
+   "biconomy",
+   "xt",
+   "coinbase",
+   "cryptocom",
+   "kucoin"
+  ]
+ },
+ "cex_context_slots[].kept_pct": {
+  "scope": "the same books-vs-baseline measure computed at other slots on 2026-12-04, shown for context after the pre-registered slot was fixed; the books matched at each slot differ slightly",
+  "unit": "percent of summed baselines kept at that slot",
+  "denominator": "sum of the matched books' baseline medians",
+  "label_any": [
+   "UTC|slot|\\d\\d:\\d\\d"
+  ]
+ },
+ "dex_tokens": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "count of (chain, token) pairs with both a baseline and an event-hour value",
+  "label_any": [
+   "tokens?|pairs"
+  ]
+ },
+ "dex_kept_median_pct": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "percent, median across tokens of event/baseline",
+  "denominator": "each token's own baseline",
+  "label_any": [
+   "median"
+  ]
+ },
+ "dex_kept_mean_pct": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "percent, unweighted mean across tokens of event/baseline; pulled up by tokens whose event-hour value was many times their baseline",
+  "denominator": "each token's own baseline",
+  "label_any": [
+   "mean|average"
+  ]
+ },
+ "dex_tokens_kept_under_half": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "count of tokens with event/baseline below 50%",
+  "denominator": "dex_tokens",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "dex_tokens_kept_over_300pct": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "count of tokens with event/baseline above 3 (300%)",
+  "denominator": "dex_tokens",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "dex_top_token_x": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "the largest token's event/baseline ratio, as a multiple, rounded",
+  "label_any": [
+   "times|one token"
+  ]
+ },
+ "dex_tokens_distinct": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "count of distinct token addresses among the (chain, token) pairs",
+  "label_any": [
+   "distinct"
+  ]
+ },
+ "dex_chains": {
+  "scope": "on-chain exit-pool depth, WATAM's token_depth_hourly, complete=1 and sell_token_2>0, one value per chain, token and hour; sell_token_2 is the pool depth for selling the token at a 2% price move, in the token's own units, so values are never summed across tokens; baseline = each token's median over 06:00-20:00 UTC on 2026-12-04; event = the 23:00 UTC hour; kept = event / baseline per token",
+  "unit": "count of distinct chains among the tokens",
+  "label_any": [
+   "chains?|networks?"
+  ]
+ },
+ "eth_mid_2240_usd": {
+  "scope": "mid price of Binance's ETH/USDT order book from WATAM's sample at the 22:40 UTC slot, 2026-12-04",
+  "unit": "USDT per ETH (about USD)",
+  "label_any": [
+   "mid|price"
+  ],
+  "label_rule": "a book sample, not a price feed"
+ },
+ "eth_mid_2255_usd": {
+  "scope": "mid price of Binance's ETH/USDT order book from WATAM's sample at the 22:55 UTC slot, 2026-12-04",
+  "unit": "USDT per ETH (about USD)",
+  "label_any": [
+   "mid|price"
+  ],
+  "label_rule": "a book sample, not a price feed"
+ },
+ "eth_mid_drop_2240_to_2255_pct": {
+  "scope": "percent fall of that mid from 22:40 to 22:55 UTC",
+  "unit": "percent",
+  "denominator": "the 22:40 mid",
+  "label_any": [
+   "fall|lower|mid"
+  ],
+  "label_rule": "a book sample, not a price feed; no BTC figure is given because we hold no BTC book sample that day"
+ }
+}
