@@ -124,6 +124,95 @@ for d in ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"]:
 ev["cex_control_days"] = ctl
 ev["cex_control_kept_pct_min"] = min(c["kept_pct"] for c in ctl); ev["cex_control_kept_pct_max"] = max(c["kept_pct"] for c in ctl)
 
+# ---------- 2b. per-token table (task R-LIQ-PERTOKEN): every token with >= 8 matched books at the event slot ----------
+# Same rules as the combined measure, grouped by token (lowercase address): kept = sum(event)/sum(baseline) over the token's matched books.
+# Two paths: SQL (M above, group by token) and the Python full scan (mb above). Control: same slot on 30 Nov-3 Dec, each day's own baseline,
+# only days on which the token has >= 1 matched book (the same logic as sales/outreach/followups-20261208-liq/evidence.py).
+MIN_TOKEN_BOOKS = 8
+tsql = {r["t"]: r for r in rows(f"select lower(token) t, count() books, sum(base) base, sum(val) val from {M} group by t")}
+tpy = defaultdict(lambda: [0, 0.0, 0.0])
+for k, b, v, *_ in mb:
+    a = tpy[k[0].lower()]; a[0] += 1; a[1] += b; a[2] += v
+assert set(tsql) == set(tpy), "per-token SQL vs Python: token sets differ"
+for t, a in tpy.items():
+    r = tsql[t]
+    assert int(r["books"]) == a[0] and abs(r["base"] - a[1]) < 1e-6 * a[1] and abs(r["val"] - a[2]) < 1e-6 * a[2], ("per-token SQL vs Python mismatch", t)
+def day_tokens(day, slot_t="22:55:00"):
+    """per lowercase token: (books, sum base, sum event) on `day`, baseline 06-20 of that day, slot day+slot_t; full scan, ties by max ver"""
+    rawd = ch(f"select lower(token), venue, symbol, quote, toString(slot), ver, bid_usd_2 from defi_chain.cex_depth_samples where toDate(slot)='{day}' and status='ok' and bid_usd_2 is not null", "TSV").splitlines()
+    bst = {}
+    for l in rawd:
+        t, v, s, q, sl, ver, b = l.split("\t"); k = (t, v, s, q, sl)
+        if k not in bst or int(ver) > bst[k][0]: bst[k] = (int(ver), float(b))
+    ser = defaultdict(list); evd = {}
+    for (t, v, s, q, sl), (ver, b) in bst.items():
+        if f"{day} 06:00:00" <= sl < f"{day} 20:00:00": ser[(t, v, s, q)].append(b)
+        if sl == f"{day} {slot_t}": evd[(t, v, s, q)] = b
+    out = defaultdict(lambda: [0, 0.0, 0.0])
+    for k, xs in ser.items():
+        base = sorted(xs)[len(xs) // 2]
+        if base > 0 and k in evd: o = out[k[0]]; o[0] += 1; o[1] += base; o[2] += evd[k]
+    return out
+CTRL_DAYS = ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03"]
+ctl_tok = {d: day_tokens(d) for d in CTRL_DAYS}
+# symbol resolution: tokens table (chain_id, address) when it has exactly one symbol; else the exchange-symbol base when every exchange symbol of the token
+# on 4 Dec reduces to the same base after removing the quote suffix; else None (page shows the short address)
+tsyms = {}
+for r in rows("select c.token t, groupUniqArray(tk.symbol) ts from (select distinct chain_id, lower(token) token from defi_chain.cex_depth_samples where toDate(slot)='2026-12-04') c "
+              "left join (select chain_id, lower(address) a, symbol from defi_chain.tokens where symbol is not null and symbol != '') tk on tk.chain_id=c.chain_id and tk.a=c.token group by c.token"):
+    tsyms[r["t"]] = [x for x in r["ts"] if x]
+cexs = defaultdict(set)
+for l in ch(f"select distinct lower(token), symbol from defi_chain.cex_depth_samples where toDate(slot)='{DAY}'", "TSV").splitlines():
+    t, s = l.split("\t"); cexs[t].add(s)
+import re as _re
+def cex_base(s):
+    s = s.upper().replace("-", "_")
+    for q in ("_USDT", "_USDC", "_USD1", "_FDUSD", "_USD", "USDT", "USDC", "USD1", "FDUSD", "USD"):
+        if s.endswith(q) and len(s) > len(q): return s[: -len(q)].rstrip("_")
+    return s
+def resolve_symbol(t):
+    ts = tsyms.get(t, [])
+    if len(ts) == 1: return ts[0], "tokens table"
+    bases = {cex_base(s) for s in cexs.get(t, [])}
+    if not ts and len(bases) == 1: return next(iter(bases)), "exchange symbol base"
+    return None, "unresolved"
+ev["cex_token_min_books"] = MIN_TOKEN_BOOKS
+first_seen = {}
+for l in ch("select lower(token), toString(min(toDate(slot))) from defi_chain.cex_depth_samples where status='ok' and bid_usd_2 is not null group by lower(token)", "TSV").splitlines():
+    t, d = l.split("\t"); first_seen[t] = d
+# composition of the whole-market control days (added 8 Dec 2026): ETH books per control day, and the range over the days that include ETH
+ctl_comp = []
+for c in ev["cex_control_days"]:
+    d = c["date"]; eb = ctl_tok[d][WETH][0] if WETH in ctl_tok[d] else 0
+    ctl_comp.append({"date": d, "books": c["books"], "eth_books": eb, "eth_present": eb > 0, "kept_pct": c["kept_pct"]})
+ev["cex_control_composition"] = ctl_comp
+wi = [c["kept_pct"] for c in ctl_comp if c["eth_present"]]
+ev["cex_control_days_with_eth_count"] = len(wi); ev["cex_control_days_without_eth_count"] = len(ctl_comp) - len(wi)
+ev["cex_control_with_eth_kept_pct_min"] = min(wi); ev["cex_control_with_eth_kept_pct_max"] = max(wi)
+ev["cex_control_books_min_without_eth"] = min(c["books"] for c in ctl_comp if not c["eth_present"]); ev["cex_control_books_max_without_eth"] = max(c["books"] for c in ctl_comp if not c["eth_present"])
+ev["cex_eth_first_sampled_date"] = first_seen[WETH]
+tbl = []
+for t, a in tpy.items():
+    if a[0] < MIN_TOKEN_BOOKS: continue
+    cd = {d: ctl_tok[d][t][2] / ctl_tok[d][t][1] * 100 for d in CTRL_DAYS if t in ctl_tok[d] and ctl_tok[d][t][1] > 0}
+    sym, src = resolve_symbol(t)
+    tbl.append({"token": t, "short_address": t[:6] + "\u2026" + t[-4:], "symbol": sym or (t[:6] + "\u2026" + t[-4:]), "symbol_source": src, "books": a[0], "kept_pct": round(a[2] / a[1] * 100),
+                "kept_pct_exact": round(a[2] / a[1] * 100, 2), "small_sample": a[0] < 30,
+                "control_days_count": len(cd), "control_days_used": sorted(cd), "control_kept_pct_min": round(min(cd.values())) if cd else None, "control_kept_pct_max": round(max(cd.values())) if cd else None,
+                "control_books_by_day": {d: ctl_tok[d][t][0] for d in sorted(cd)},
+                "control_books_min": min(ctl_tok[d][t][0] for d in cd) if cd else None, "control_books_max": max(ctl_tok[d][t][0] for d in cd) if cd else None,
+                "first_sampled_date": first_seen[t], "control_days_limited_by_sampler_start": len(cd) < 4 and first_seen[t] > min(CTRL_DAYS)})
+tbl.sort(key=lambda r: (r["kept_pct_exact"], r["token"]))
+for i, r in enumerate(tbl): r["rank"] = i + 1
+ev["cex_token_table"] = tbl
+ev["cex_tokens_ge8_books"] = len(tbl)
+ev["cex_tokens_under_8_books_n"] = sum(1 for a in tpy.values() if a[0] < MIN_TOKEN_BOOKS)
+ev["cex_tokens_under_8_books_books"] = sum(a[0] for a in tpy.values() if a[0] < MIN_TOKEN_BOOKS)
+ev["cex_tokens_ge8_books_small_n"] = sum(1 for r in tbl if r["small_sample"])
+ev["cex_token_table_note"] = ("per token (lowercase address), combined dollar-weighted kept share at the 22:55 UTC slot over the token's matched exchange books; tokens with >= 8 matched books only; "
+                              "control = same slot and rules on the previous days 30 Nov-3 Dec (each day's own 06:00-20:00 baseline), counting only days on which the token has at least one matched book")
+ev["cex_token_two_path_check"] = "SQL (group by token) and the full-scan Python agree on books, baseline sum and event sum for every token"
+
 # ---------- 3. DEX ----------
 D2 = f"(select chain_id, token, hour, sell_token_2 v from defi_chain.token_depth_hourly where toDate(hour)='{DAY}' and complete=1 and sell_token_2 > 0 limit 1 by chain_id, token, hour)"
 dexr = rows(f"select chain_id, token, v/base r from (select chain_id, token, median(v) base from {D2} where hour >= toDateTime('{B0}','UTC') and hour < toDateTime('{B1}','UTC') group by chain_id, token) b "

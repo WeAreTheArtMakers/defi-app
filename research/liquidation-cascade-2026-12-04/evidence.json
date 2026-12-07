@@ -1,6 +1,6 @@
 {
  "generated_by": "research/liquidation-cascade-2026-12-04/evidence.py",
- "generated_at": "2026-12-07T08:19:06+00:00",
+ "generated_at": "2026-12-07T23:29:18+00:00",
  "constants": {
   "depth_band_pct": 2,
   "window_minutes": 15,
@@ -11,7 +11,7 @@
   "event_day": "2026-12-04"
  },
  "liq_record_first_ts_utc": "2026-11-06 05:40:57.205",
- "liq_record_last_ts_utc": "2026-12-07 08:17:52.147",
+ "liq_record_last_ts_utc": "2026-12-07 23:29:15.303",
  "liq_record_first_date": "2026-11-06",
  "liq_all_feed_venues_peak_quarter_usd_m_context": 927.0,
  "peak_quarter_utc_start": "2026-12-04 22:45:00",
@@ -306,6 +306,968 @@
  ],
  "cex_control_kept_pct_min": 95.1,
  "cex_control_kept_pct_max": 110.1,
+ "cex_token_min_books": 8,
+ "cex_control_composition": [
+  {
+   "date": "2026-11-30",
+   "books": 513,
+   "eth_books": 0,
+   "eth_present": false,
+   "kept_pct": 106.3
+  },
+  {
+   "date": "2026-12-01",
+   "books": 484,
+   "eth_books": 0,
+   "eth_present": false,
+   "kept_pct": 103.1
+  },
+  {
+   "date": "2026-12-02",
+   "books": 635,
+   "eth_books": 62,
+   "eth_present": true,
+   "kept_pct": 110.1
+  },
+  {
+   "date": "2026-12-03",
+   "books": 640,
+   "eth_books": 63,
+   "eth_present": true,
+   "kept_pct": 95.1
+  }
+ ],
+ "cex_control_days_with_eth_count": 2,
+ "cex_control_days_without_eth_count": 2,
+ "cex_control_with_eth_kept_pct_min": 95.1,
+ "cex_control_with_eth_kept_pct_max": 110.1,
+ "cex_control_books_min_without_eth": 484,
+ "cex_control_books_max_without_eth": 513,
+ "cex_eth_first_sampled_date": "2026-12-02",
+ "cex_token_table": [
+  {
+   "token": "0xd82544bf0dfe8385ef8fa34d67e6e4940cc63e16",
+   "short_address": "0xd825\u20263e16",
+   "symbol": "MYX",
+   "symbol_source": "exchange symbol base",
+   "books": 10,
+   "kept_pct": 18,
+   "kept_pct_exact": 18.22,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 89,
+   "control_kept_pct_max": 121,
+   "control_books_by_day": {
+    "2026-11-30": 10,
+    "2026-12-01": 10,
+    "2026-12-02": 10,
+    "2026-12-03": 10
+   },
+   "control_books_min": 10,
+   "control_books_max": 10,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 1
+  },
+  {
+   "token": "0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
+   "short_address": "0x6e84\u20260fdd",
+   "symbol": "JOE",
+   "symbol_source": "tokens table",
+   "books": 12,
+   "kept_pct": 22,
+   "kept_pct_exact": 21.83,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 106,
+   "control_kept_pct_max": 128,
+   "control_books_by_day": {
+    "2026-11-30": 13,
+    "2026-12-01": 13,
+    "2026-12-02": 13,
+    "2026-12-03": 13
+   },
+   "control_books_min": 13,
+   "control_books_max": 13,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 2
+  },
+  {
+   "token": "0xe76c5b78f93909d34404e9eb4c1f19e7582a5de1",
+   "short_address": "0xe76c\u20265de1",
+   "symbol": "H",
+   "symbol_source": "exchange symbol base",
+   "books": 8,
+   "kept_pct": 22,
+   "kept_pct_exact": 22.0,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 114,
+   "control_kept_pct_max": 155,
+   "control_books_by_day": {
+    "2026-11-30": 8,
+    "2026-12-01": 8,
+    "2026-12-02": 8,
+    "2026-12-03": 8
+   },
+   "control_books_min": 8,
+   "control_books_max": 8,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 3
+  },
+  {
+   "token": "0x8729438eb15e2c8b576fcc6aecda6a148776c0f5",
+   "short_address": "0x8729\u2026c0f5",
+   "symbol": "QI",
+   "symbol_source": "tokens table",
+   "books": 9,
+   "kept_pct": 23,
+   "kept_pct_exact": 22.72,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 34,
+   "control_kept_pct_max": 106,
+   "control_books_by_day": {
+    "2026-11-30": 9,
+    "2026-12-01": 9,
+    "2026-12-02": 9,
+    "2026-12-03": 9
+   },
+   "control_books_min": 9,
+   "control_books_max": 9,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 4
+  },
+  {
+   "token": "0x0a092e544da31150b439a1aaa1a3a2214a867f46",
+   "short_address": "0x0a09\u20267f46",
+   "symbol": "CT",
+   "symbol_source": "tokens table",
+   "books": 14,
+   "kept_pct": 23,
+   "kept_pct_exact": 23.48,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 100,
+   "control_kept_pct_max": 109,
+   "control_books_by_day": {
+    "2026-11-30": 7,
+    "2026-12-01": 7,
+    "2026-12-02": 7,
+    "2026-12-03": 14
+   },
+   "control_books_min": 7,
+   "control_books_max": 14,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 5
+  },
+  {
+   "token": "0xabe8e5cabe24cb36df9540088fd7ce1175b9bc52",
+   "short_address": "0xabe8\u2026bc52",
+   "symbol": "SOLV",
+   "symbol_source": "exchange symbol base",
+   "books": 14,
+   "kept_pct": 24,
+   "kept_pct_exact": 24.04,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 92,
+   "control_kept_pct_max": 123,
+   "control_books_by_day": {
+    "2026-11-30": 14,
+    "2026-12-01": 14,
+    "2026-12-02": 14,
+    "2026-12-03": 14
+   },
+   "control_books_min": 14,
+   "control_books_max": 14,
+   "first_sampled_date": "2026-11-09",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 6
+  },
+  {
+   "token": "0xc729777d0470f30612b1564fd96e8dd26f5814e3",
+   "short_address": "0xc729\u202614e3",
+   "symbol": "SAPIEN",
+   "symbol_source": "exchange symbol base",
+   "books": 14,
+   "kept_pct": 26,
+   "kept_pct_exact": 25.58,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 96,
+   "control_kept_pct_max": 101,
+   "control_books_by_day": {
+    "2026-11-30": 14,
+    "2026-12-01": 14,
+    "2026-12-02": 14,
+    "2026-12-03": 14
+   },
+   "control_books_min": 14,
+   "control_books_max": 14,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 7
+  },
+  {
+   "token": "0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3",
+   "short_address": "0xb3b3\u2026b3b3",
+   "symbol": "B3",
+   "symbol_source": "tokens table",
+   "books": 8,
+   "kept_pct": 33,
+   "kept_pct_exact": 33.07,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 118,
+   "control_kept_pct_max": 155,
+   "control_books_by_day": {
+    "2026-11-30": 9,
+    "2026-12-01": 6,
+    "2026-12-02": 9,
+    "2026-12-03": 8
+   },
+   "control_books_min": 6,
+   "control_books_max": 9,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 8
+  },
+  {
+   "token": "0x595deaad1eb5476ff1e649fdb7efc36f1e4679cc",
+   "short_address": "0x595d\u202679cc",
+   "symbol": "BSB",
+   "symbol_source": "tokens table",
+   "books": 9,
+   "kept_pct": 33,
+   "kept_pct_exact": 33.44,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 101,
+   "control_kept_pct_max": 119,
+   "control_books_by_day": {
+    "2026-11-30": 9,
+    "2026-12-01": 9,
+    "2026-12-02": 9,
+    "2026-12-03": 9
+   },
+   "control_books_min": 9,
+   "control_books_max": 9,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 9
+  },
+  {
+   "token": "0x46f2564e0fa8248d15125e7e54173cfbdef91be7",
+   "short_address": "0x46f2\u20261be7",
+   "symbol": "GRVT",
+   "symbol_source": "tokens table",
+   "books": 14,
+   "kept_pct": 36,
+   "kept_pct_exact": 36.42,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 95,
+   "control_kept_pct_max": 140,
+   "control_books_by_day": {
+    "2026-11-30": 14,
+    "2026-12-01": 14,
+    "2026-12-02": 14,
+    "2026-12-03": 14
+   },
+   "control_books_min": 14,
+   "control_books_max": 14,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 10
+  },
+  {
+   "token": "0x1111111111166b7fe7bd91427724b487980afc69",
+   "short_address": "0x1111\u2026fc69",
+   "symbol": "ZORA",
+   "symbol_source": "tokens table",
+   "books": 19,
+   "kept_pct": 36,
+   "kept_pct_exact": 36.44,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 97,
+   "control_kept_pct_max": 169,
+   "control_books_by_day": {
+    "2026-11-30": 19,
+    "2026-12-01": 19,
+    "2026-12-02": 19,
+    "2026-12-03": 19
+   },
+   "control_books_min": 19,
+   "control_books_max": 19,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 11
+  },
+  {
+   "token": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "short_address": "0x0e09\u2026ce82",
+   "symbol": "Cake",
+   "symbol_source": "tokens table",
+   "books": 23,
+   "kept_pct": 38,
+   "kept_pct_exact": 37.91,
+   "small_sample": true,
+   "control_days_count": 2,
+   "control_days_used": [
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 100,
+   "control_kept_pct_max": 115,
+   "control_books_by_day": {
+    "2026-12-02": 23,
+    "2026-12-03": 23
+   },
+   "control_books_min": 23,
+   "control_books_max": 23,
+   "first_sampled_date": "2026-12-02",
+   "control_days_limited_by_sampler_start": true,
+   "rank": 12
+  },
+  {
+   "token": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
+   "short_address": "0x7ec4\u2026593a",
+   "symbol": "LAB",
+   "symbol_source": "tokens table",
+   "books": 8,
+   "kept_pct": 46,
+   "kept_pct_exact": 46.06,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 76,
+   "control_kept_pct_max": 103,
+   "control_books_by_day": {
+    "2026-11-30": 6,
+    "2026-12-01": 8,
+    "2026-12-02": 8,
+    "2026-12-03": 8
+   },
+   "control_books_min": 6,
+   "control_books_max": 8,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 13
+  },
+  {
+   "token": "0x1b379a79c91a540b2bcd612b4d713f31de1b80cc",
+   "short_address": "0x1b37\u202680cc",
+   "symbol": "NAORIS",
+   "symbol_source": "tokens table",
+   "books": 8,
+   "kept_pct": 49,
+   "kept_pct_exact": 48.72,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 99,
+   "control_kept_pct_max": 221,
+   "control_books_by_day": {
+    "2026-11-30": 8,
+    "2026-12-01": 8,
+    "2026-12-02": 8,
+    "2026-12-03": 8
+   },
+   "control_books_min": 8,
+   "control_books_max": 8,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 14
+  },
+  {
+   "token": "0x8c907e0a72c3d55627e853f4ec6a96b0c8771145",
+   "short_address": "0x8c90\u20261145",
+   "symbol": "ZIG",
+   "symbol_source": "exchange symbol base",
+   "books": 8,
+   "kept_pct": 49,
+   "kept_pct_exact": 49.46,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 75,
+   "control_kept_pct_max": 216,
+   "control_books_by_day": {
+    "2026-11-30": 8,
+    "2026-12-01": 8,
+    "2026-12-02": 8,
+    "2026-12-03": 8
+   },
+   "control_books_min": 8,
+   "control_books_max": 8,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 15
+  },
+  {
+   "token": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+   "short_address": "0x7fc6\u2026dae9",
+   "symbol": "AAVE",
+   "symbol_source": "tokens table",
+   "books": 33,
+   "kept_pct": 56,
+   "kept_pct_exact": 55.93,
+   "small_sample": false,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 103,
+   "control_kept_pct_max": 111,
+   "control_books_by_day": {
+    "2026-11-30": 33,
+    "2026-12-01": 33,
+    "2026-12-02": 33,
+    "2026-12-03": 33
+   },
+   "control_books_min": 33,
+   "control_books_max": 33,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 16
+  },
+  {
+   "token": "0xf3d5b4c34ed623478cc5141861776e6cf7ae3a1e",
+   "short_address": "0xf3d5\u20263a1e",
+   "symbol": "KGEN",
+   "symbol_source": "exchange symbol base",
+   "books": 9,
+   "kept_pct": 57,
+   "kept_pct_exact": 57.15,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 96,
+   "control_kept_pct_max": 104,
+   "control_books_by_day": {
+    "2026-11-30": 9,
+    "2026-12-01": 9,
+    "2026-12-02": 9,
+    "2026-12-03": 9
+   },
+   "control_books_min": 9,
+   "control_books_max": 9,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 17
+  },
+  {
+   "token": "0x98d0baa52b2d063e780de12f615f963fe8537553",
+   "short_address": "0x98d0\u20267553",
+   "symbol": "KAITO",
+   "symbol_source": "exchange symbol base",
+   "books": 21,
+   "kept_pct": 59,
+   "kept_pct_exact": 59.31,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 97,
+   "control_kept_pct_max": 117,
+   "control_books_by_day": {
+    "2026-11-30": 20,
+    "2026-12-01": 21,
+    "2026-12-02": 21,
+    "2026-12-03": 21
+   },
+   "control_books_min": 20,
+   "control_books_max": 21,
+   "first_sampled_date": "2026-11-09",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 18
+  },
+  {
+   "token": "0xe50e3d1a46070444f44df911359033f2937fcc13",
+   "short_address": "0xe50e\u2026cc13",
+   "symbol": "SQD",
+   "symbol_source": "exchange symbol base",
+   "books": 9,
+   "kept_pct": 61,
+   "kept_pct_exact": 60.56,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 57,
+   "control_kept_pct_max": 125,
+   "control_books_by_day": {
+    "2026-11-30": 10,
+    "2026-12-01": 10,
+    "2026-12-02": 10,
+    "2026-12-03": 9
+   },
+   "control_books_min": 9,
+   "control_books_max": 10,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 19
+  },
+  {
+   "token": "0x514910771af9ca656af840dff83e8264ecf986ca",
+   "short_address": "0x5149\u202686ca",
+   "symbol": "LINK",
+   "symbol_source": "tokens table",
+   "books": 43,
+   "kept_pct": 61,
+   "kept_pct_exact": 61.02,
+   "small_sample": false,
+   "control_days_count": 2,
+   "control_days_used": [
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 98,
+   "control_kept_pct_max": 107,
+   "control_books_by_day": {
+    "2026-12-02": 43,
+    "2026-12-03": 43
+   },
+   "control_books_min": 43,
+   "control_books_max": 43,
+   "first_sampled_date": "2026-12-02",
+   "control_days_limited_by_sampler_start": true,
+   "rank": 20
+  },
+  {
+   "token": "0x783c3f003f172c6ac5ac700218a357d2d66ee2a2",
+   "short_address": "0x783c\u2026e2a2",
+   "symbol": "B2",
+   "symbol_source": "exchange symbol base",
+   "books": 10,
+   "kept_pct": 62,
+   "kept_pct_exact": 61.53,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 68,
+   "control_kept_pct_max": 114,
+   "control_books_by_day": {
+    "2026-11-30": 10,
+    "2026-12-01": 10,
+    "2026-12-02": 10,
+    "2026-12-03": 9
+   },
+   "control_books_min": 9,
+   "control_books_max": 10,
+   "first_sampled_date": "2026-11-09",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 21
+  },
+  {
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "short_address": "0x92aa\u2026fb10",
+   "symbol": "SKYAI",
+   "symbol_source": "exchange symbol base",
+   "books": 11,
+   "kept_pct": 62,
+   "kept_pct_exact": 61.55,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 65,
+   "control_kept_pct_max": 109,
+   "control_books_by_day": {
+    "2026-11-30": 11,
+    "2026-12-01": 11,
+    "2026-12-02": 11,
+    "2026-12-03": 11
+   },
+   "control_books_min": 11,
+   "control_books_max": 11,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 22
+  },
+  {
+   "token": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
+   "short_address": "0xcf6b\u20266c63",
+   "symbol": "XVS",
+   "symbol_source": "tokens table",
+   "books": 9,
+   "kept_pct": 63,
+   "kept_pct_exact": 63.26,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 83,
+   "control_kept_pct_max": 117,
+   "control_books_by_day": {
+    "2026-11-30": 10,
+    "2026-12-01": 10,
+    "2026-12-02": 10,
+    "2026-12-03": 10
+   },
+   "control_books_min": 10,
+   "control_books_max": 10,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 23
+  },
+  {
+   "token": "0x3b50805453023a91a8bf641e279401a0b23fa6f9",
+   "short_address": "0x3b50\u2026a6f9",
+   "symbol": "REZ",
+   "symbol_source": "tokens table",
+   "books": 15,
+   "kept_pct": 66,
+   "kept_pct_exact": 66.02,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 101,
+   "control_kept_pct_max": 115,
+   "control_books_by_day": {
+    "2026-11-30": 16,
+    "2026-12-01": 15,
+    "2026-12-02": 15,
+    "2026-12-03": 15
+   },
+   "control_books_min": 15,
+   "control_books_max": 16,
+   "first_sampled_date": "2026-11-05",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 24
+  },
+  {
+   "token": "0xd55c9fb62e176a8eb6968f32958fefdd0962727e",
+   "short_address": "0xd55c\u2026727e",
+   "symbol": "FHE",
+   "symbol_source": "exchange symbol base",
+   "books": 11,
+   "kept_pct": 72,
+   "kept_pct_exact": 72.16,
+   "small_sample": true,
+   "control_days_count": 3,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 45,
+   "control_kept_pct_max": 103,
+   "control_books_by_day": {
+    "2026-11-30": 12,
+    "2026-12-02": 12,
+    "2026-12-03": 12
+   },
+   "control_books_min": 12,
+   "control_books_max": 12,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 25
+  },
+  {
+   "token": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
+   "short_address": "0x29cc\u2026bdca",
+   "symbol": "ELSA",
+   "symbol_source": "exchange symbol base",
+   "books": 12,
+   "kept_pct": 73,
+   "kept_pct_exact": 73.09,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 103,
+   "control_kept_pct_max": 116,
+   "control_books_by_day": {
+    "2026-11-30": 10,
+    "2026-12-01": 11,
+    "2026-12-02": 11,
+    "2026-12-03": 11
+   },
+   "control_books_min": 10,
+   "control_books_max": 11,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 26
+  },
+  {
+   "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+   "short_address": "0xc02a\u20266cc2",
+   "symbol": "WETH",
+   "symbol_source": "tokens table",
+   "books": 62,
+   "kept_pct": 76,
+   "kept_pct_exact": 75.79,
+   "small_sample": false,
+   "control_days_count": 2,
+   "control_days_used": [
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 93,
+   "control_kept_pct_max": 112,
+   "control_books_by_day": {
+    "2026-12-02": 62,
+    "2026-12-03": 63
+   },
+   "control_books_min": 62,
+   "control_books_max": 63,
+   "first_sampled_date": "2026-12-02",
+   "control_days_limited_by_sampler_start": true,
+   "rank": 27
+  },
+  {
+   "token": "0xfe189e97832da1573e4e4ff034f4ffc3a15c7777",
+   "short_address": "0xfe18\u20267777",
+   "symbol": "MARSCOIN",
+   "symbol_source": "exchange symbol base",
+   "books": 9,
+   "kept_pct": 77,
+   "kept_pct_exact": 77.19,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 97,
+   "control_kept_pct_max": 131,
+   "control_books_by_day": {
+    "2026-11-30": 10,
+    "2026-12-01": 10,
+    "2026-12-02": 10,
+    "2026-12-03": 10
+   },
+   "control_books_min": 10,
+   "control_books_max": 10,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 28
+  },
+  {
+   "token": "0x11030f79109269d796fd0fb956d6244e502757f7",
+   "short_address": "0x1103\u202657f7",
+   "symbol": "CTR",
+   "symbol_source": "tokens table",
+   "books": 9,
+   "kept_pct": 78,
+   "kept_pct_exact": 78.01,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 83,
+   "control_kept_pct_max": 104,
+   "control_books_by_day": {
+    "2026-11-30": 9,
+    "2026-12-01": 9,
+    "2026-12-02": 8,
+    "2026-12-03": 9
+   },
+   "control_books_min": 8,
+   "control_books_max": 9,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 29
+  },
+  {
+   "token": "0x868fced65edbf0056c4163515dd840e9f287a4c3",
+   "short_address": "0x868f\u2026a4c3",
+   "symbol": "SIGN",
+   "symbol_source": "exchange symbol base",
+   "books": 18,
+   "kept_pct": 81,
+   "kept_pct_exact": 81.0,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 87,
+   "control_kept_pct_max": 111,
+   "control_books_by_day": {
+    "2026-11-30": 18,
+    "2026-12-01": 18,
+    "2026-12-02": 18,
+    "2026-12-03": 18
+   },
+   "control_books_min": 18,
+   "control_books_max": 18,
+   "first_sampled_date": "2026-11-08",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 30
+  },
+  {
+   "token": "0x61fac5f038515572d6f42d4bcb6b581642753d50",
+   "short_address": "0x61fa\u20263d50",
+   "symbol": "IN",
+   "symbol_source": "exchange symbol base",
+   "books": 9,
+   "kept_pct": 103,
+   "kept_pct_exact": 102.75,
+   "small_sample": true,
+   "control_days_count": 4,
+   "control_days_used": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
+   ],
+   "control_kept_pct_min": 102,
+   "control_kept_pct_max": 111,
+   "control_books_by_day": {
+    "2026-11-30": 9,
+    "2026-12-01": 7,
+    "2026-12-02": 9,
+    "2026-12-03": 9
+   },
+   "control_books_min": 7,
+   "control_books_max": 9,
+   "first_sampled_date": "2026-11-06",
+   "control_days_limited_by_sampler_start": false,
+   "rank": 31
+  }
+ ],
+ "cex_tokens_ge8_books": 31,
+ "cex_tokens_under_8_books_n": 36,
+ "cex_tokens_under_8_books_books": 159,
+ "cex_tokens_ge8_books_small_n": 28,
+ "cex_token_table_note": "per token (lowercase address), combined dollar-weighted kept share at the 22:55 UTC slot over the token's matched exchange books; tokens with >= 8 matched books only; control = same slot and rules on the previous days 30 Nov-3 Dec (each day's own 06:00-20:00 baseline), counting only days on which the token has at least one matched book",
+ "cex_token_two_path_check": "SQL (group by token) and the full-scan Python agree on books, baseline sum and event sum for every token",
  "dex_tokens": 97,
  "dex_kept_median_pct": 99,
  "dex_kept_mean_pct": 314,

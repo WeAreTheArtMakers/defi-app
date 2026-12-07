@@ -5,7 +5,8 @@
   "half_pct": 50,
   "min_books_per_exchange": 8,
   "min_n_small": 30,
-  "sample_interval_minutes": 5
+  "sample_interval_minutes": 5,
+  "min_books_per_token": 8
  },
  "constants.window_minutes": {
   "scope": "length of the fixed UTC bucket and of the rolling window, minutes",
@@ -34,6 +35,11 @@
  },
  "constants.sample_interval_minutes": {
   "scope": "spacing of exchange order-book samples, minutes",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant of the method, not a measurement"
+ },
+ "constants.min_books_per_token": {
+  "scope": "minimum matched books at the event slot for a token to appear in the per-token table",
   "unit": "number as stated",
   "label_note": "a reviewed constant of the method, not a measurement"
  },
@@ -457,6 +463,291 @@
   "denominator": "sum of the matched books' baseline medians",
   "label_any": [
    "UTC|slot|\\d\\d:\\d\\d"
+  ]
+ },
+ "cex_token_table[].books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; one token = one lowercase token address; a token's figure is the sum of its matched books' event depth over the sum of their baselines (dollar-weighted); exchange books only, on-chain pools not included",
+  "unit": "count of that token's matched books at the event slot (>= 8 for a row to appear)",
+  "label_any": [
+   "MYX",
+   "JOE",
+   "H",
+   "QI",
+   "CT",
+   "SOLV",
+   "SAPIEN",
+   "B3",
+   "BSB",
+   "GRVT",
+   "ZORA",
+   "Cake",
+   "LAB",
+   "NAORIS",
+   "ZIG",
+   "AAVE",
+   "KGEN",
+   "KAITO",
+   "SQD",
+   "LINK",
+   "B2",
+   "SKYAI",
+   "XVS",
+   "REZ",
+   "FHE",
+   "ELSA",
+   "WETH",
+   "MARSCOIN",
+   "CTR",
+   "SIGN",
+   "IN"
+  ]
+ },
+ "cex_token_table[].kept_pct": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; one token = one lowercase token address; a token's figure is the sum of its matched books' event depth over the sum of their baselines (dollar-weighted); exchange books only, on-chain pools not included",
+  "unit": "percent of the token's summed baselines kept at the 22:55 UTC slot, whole percent (can exceed 100); capped or floored books understate depth",
+  "denominator": "sum of that token's matched books' baseline medians",
+  "label_any": [
+   "MYX",
+   "JOE",
+   "H",
+   "QI",
+   "CT",
+   "SOLV",
+   "SAPIEN",
+   "B3",
+   "BSB",
+   "GRVT",
+   "ZORA",
+   "Cake",
+   "LAB",
+   "NAORIS",
+   "ZIG",
+   "AAVE",
+   "KGEN",
+   "KAITO",
+   "SQD",
+   "LINK",
+   "B2",
+   "SKYAI",
+   "XVS",
+   "REZ",
+   "FHE",
+   "ELSA",
+   "WETH",
+   "MARSCOIN",
+   "CTR",
+   "SIGN",
+   "IN"
+  ]
+ },
+ "cex_token_table[].control_kept_pct_min": {
+  "scope": "the same token, rules and slot (22:55 UTC) on the previous days 30 Nov-3 Dec 2026, each day with its own 06:00-20:00 UTC baseline; counted only on days on which the token has at least one matched book at that slot",
+  "unit": "percent, minimum over the days with data, whole percent",
+  "denominator": "each day's summed baselines of that token's matched books",
+  "label_any": [
+   "MYX",
+   "JOE",
+   "H",
+   "QI",
+   "CT",
+   "SOLV",
+   "SAPIEN",
+   "B3",
+   "BSB",
+   "GRVT",
+   "ZORA",
+   "Cake",
+   "LAB",
+   "NAORIS",
+   "ZIG",
+   "AAVE",
+   "KGEN",
+   "KAITO",
+   "SQD",
+   "LINK",
+   "B2",
+   "SKYAI",
+   "XVS",
+   "REZ",
+   "FHE",
+   "ELSA",
+   "WETH",
+   "MARSCOIN",
+   "CTR",
+   "SIGN",
+   "IN"
+  ]
+ },
+ "cex_token_table[].control_kept_pct_max": {
+  "scope": "the same token, rules and slot (22:55 UTC) on the previous days 30 Nov-3 Dec 2026, each day with its own 06:00-20:00 UTC baseline; counted only on days on which the token has at least one matched book at that slot",
+  "unit": "percent, maximum over the days with data, whole percent",
+  "denominator": "each day's summed baselines of that token's matched books",
+  "label_any": [
+   "MYX",
+   "JOE",
+   "H",
+   "QI",
+   "CT",
+   "SOLV",
+   "SAPIEN",
+   "B3",
+   "BSB",
+   "GRVT",
+   "ZORA",
+   "Cake",
+   "LAB",
+   "NAORIS",
+   "ZIG",
+   "AAVE",
+   "KGEN",
+   "KAITO",
+   "SQD",
+   "LINK",
+   "B2",
+   "SKYAI",
+   "XVS",
+   "REZ",
+   "FHE",
+   "ELSA",
+   "WETH",
+   "MARSCOIN",
+   "CTR",
+   "SIGN",
+   "IN"
+  ]
+ },
+ "cex_token_table[].control_days_count": {
+  "scope": "the same token, rules and slot (22:55 UTC) on the previous days 30 Nov-3 Dec 2026, each day with its own 06:00-20:00 UTC baseline; counted only on days on which the token has at least one matched book at that slot",
+  "unit": "number of previous days (of four) with data for the token",
+  "label_any": [
+   "days?"
+  ]
+ },
+ "cex_token_table[].control_books_min": {
+  "scope": "the same token, rules and slot (22:55 UTC) on the previous days 30 Nov-3 Dec 2026, each day with its own 06:00-20:00 UTC baseline; counted only on days on which the token has at least one matched book at that slot",
+  "unit": "smallest number of that token's matched books on any previous day with data",
+  "label_any": [
+   "MYX",
+   "JOE",
+   "H",
+   "QI",
+   "CT",
+   "SOLV",
+   "SAPIEN",
+   "B3",
+   "BSB",
+   "GRVT",
+   "ZORA",
+   "Cake",
+   "LAB",
+   "NAORIS",
+   "ZIG",
+   "AAVE",
+   "KGEN",
+   "KAITO",
+   "SQD",
+   "LINK",
+   "B2",
+   "SKYAI",
+   "XVS",
+   "REZ",
+   "FHE",
+   "ELSA",
+   "WETH",
+   "MARSCOIN",
+   "CTR",
+   "SIGN",
+   "IN",
+   "books?"
+  ]
+ },
+ "cex_token_table[].control_books_max": {
+  "scope": "the same token, rules and slot (22:55 UTC) on the previous days 30 Nov-3 Dec 2026, each day with its own 06:00-20:00 UTC baseline; counted only on days on which the token has at least one matched book at that slot",
+  "unit": "largest number of that token's matched books on any previous day with data",
+  "label_any": [
+   "MYX",
+   "JOE",
+   "H",
+   "QI",
+   "CT",
+   "SOLV",
+   "SAPIEN",
+   "B3",
+   "BSB",
+   "GRVT",
+   "ZORA",
+   "Cake",
+   "LAB",
+   "NAORIS",
+   "ZIG",
+   "AAVE",
+   "KGEN",
+   "KAITO",
+   "SQD",
+   "LINK",
+   "B2",
+   "SKYAI",
+   "XVS",
+   "REZ",
+   "FHE",
+   "ELSA",
+   "WETH",
+   "MARSCOIN",
+   "CTR",
+   "SIGN",
+   "IN",
+   "books?"
+  ]
+ },
+ "cex_control_composition[].books": {
+  "scope": "whole-market control (all matched books, same rules, 22:55 UTC slot, each day with its own 06:00-20:00 UTC baseline) on 30 Nov-3 Dec 2026; the number of matched books differs by day because ETH (the wrapped-ether token 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2) is in the sampler only from 2 Dec 2026",
+  "unit": "count of matched books on that control day",
+  "label_any": [
+   "books?"
+  ]
+ },
+ "cex_control_with_eth_kept_pct_min": {
+  "scope": "whole-market control (all matched books, same rules, 22:55 UTC slot, each day with its own 06:00-20:00 UTC baseline) on 30 Nov-3 Dec 2026; the number of matched books differs by day because ETH (the wrapped-ether token 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2) is in the sampler only from 2 Dec 2026; minimum over the control days that include ETH books (2 and 3 Dec)",
+  "unit": "percent of that day's summed baselines at 22:55",
+  "denominator": "each day's summed baselines",
+  "label_any": [
+   "between|ETH"
+  ]
+ },
+ "cex_control_with_eth_kept_pct_max": {
+  "scope": "whole-market control (all matched books, same rules, 22:55 UTC slot, each day with its own 06:00-20:00 UTC baseline) on 30 Nov-3 Dec 2026; the number of matched books differs by day because ETH (the wrapped-ether token 0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2) is in the sampler only from 2 Dec 2026; maximum over the control days that include ETH books (2 and 3 Dec)",
+  "unit": "percent of that day's summed baselines at 22:55",
+  "denominator": "each day's summed baselines",
+  "label_any": [
+   "between|ETH|and"
+  ]
+ },
+ "cex_tokens_ge8_books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; tokens with >= 8 matched books at the event slot",
+  "unit": "count of tokens listed in the per-token table",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "cex_tokens_under_8_books_n": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; tokens with fewer than 8 matched books at the event slot (not listed)",
+  "unit": "count of tokens",
+  "label_any": [
+   "tokens?"
+  ]
+ },
+ "cex_tokens_under_8_books_books": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; books of the tokens with fewer than 8 matched books (not listed)",
+  "unit": "count of matched books",
+  "label_any": [
+   "books?"
+  ]
+ },
+ "cex_tokens_ge8_books_small_n": {
+  "scope": "venue-matched exchange order books (key token, venue, symbol, quote), status ok, deduplicated by latest ver per book and slot, no token excluded; baseline = each book's median bid depth within 2% over 06:00-20:00 UTC on 2026-12-04 (median = the element at position n//2 of the sorted samples); event = the same book's sample at the 22:55 UTC slot (peak quarter start + 10 minutes, fixed before the depth results were seen); books without an ok sample at the slot are excluded, not counted as zero; among the tokens listed in the per-token table",
+  "unit": "count of listed tokens with fewer than 30 matched books (small groups)",
+  "label_any": [
+   "tokens?|fewer|small"
   ]
  },
  "dex_tokens": {
