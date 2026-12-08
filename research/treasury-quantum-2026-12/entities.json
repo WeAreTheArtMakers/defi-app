@@ -31,5 +31,55 @@
    "tolerance_btc": 5,
    "note": "The BusinessWire release returned HTTP 403 to automated fetches, so the wording is taken from the crypto.news report of the release, which carries this sentence; it is quoted as the report's text."
   }
+ },
+ {
+  "id": "el-salvador-onbtc",
+  "name": "El Salvador National Bitcoin Office (ONBTC)",
+  "type": "Government Bitcoin reserve office",
+  "source_url": "https://bitcoin.gob.sv/api/v1/wallet/ONBTC",
+  "source_kind": "wallet_json",
+  "source_note": "The data feed behind the 'ONBTC' wallet widget of the government's public dashboard https://bitcoin.gob.sv/ (a mempool.space enterprise instance); it lists the reserve addresses as a JSON object keyed by address. It is the dashboard's own list; it is not an audit or a statement of ownership.",
+  "addresses": [
+   "32N6ugHCwxQ7esqSY6dwmanDx2onLHCdyp",
+   "32ixEdVJWo3kmvJGMTZq5jAQVZZeuwnqzo",
+   "33heTZ5DNKVeCDrknBvZnk95f7rzVYC6X4",
+   "3544w8kqR1SFKwysmidDz4LHrLJv58rP4o",
+   "359jBt2XuTdgk6YEz1WwhwMwrzTd7Qb3Gw",
+   "37jS98twXbuDHMVDvZCEaAyqBngD2XmKTr",
+   "38BSq1sUaGFxDVdqhCraRMg1Kgh4wpTbfG",
+   "38PKBmzVrmuiGnSMzSsLGXUXP61LCf1t9T",
+   "38czTLv6ufGFjqLgiRdaQpDduErqszgfDX",
+   "39bEbJWGAYjpRvoJfDUEY4cQaFtJgDgdvH",
+   "3ARCzX8kjALXjfnAhEbyfqXLiRUpNJJfa3",
+   "3DrHiHzfAKnne3zn8pqJdxJQhRFtW1jnMG",
+   "3ExoWb4ZwU5F8rRHGfQdeqLtK2AgP4jjwt",
+   "3Fh6QjPzfu2LWYxVYqRZ45QPTja1PrFmNC",
+   "3KXKHH5hhiYkx9nfJdUxZL3ivrVSnQNfKz",
+   "3Ky5QojgyfdfaQ7hoPQfio4BCLtavsPqsB",
+   "3KzeoYiSFaRxPktmdoehuXRNmE1hZQM2Cp",
+   "3McfTktodPWHwigfg7e9pQti4wXYKP47LW",
+   "3QUddmvT36K4edS9AsKGHydygM8MavXSbc",
+   "3QhNpAuMJjN6WJNWmHuZQHyBcTxrrWpS5g"
+  ],
+  "policy": {
+   "limit_btc": 500,
+   "rule": "Reported pattern: each address holds up to 500 BTC. We read every output each address has ever received (confirmed chain) and check that none exceeds 500 BTC in a single output; for each address holding at least 500 BTC we read its unspent outputs from both operators (must be identical and sum to the balance) and report the largest output and any other outputs. No pass/fail verdict is assigned to small extra outputs: anyone can send a small output to any Bitcoin address."
+  },
+  "statement": {
+   "date": "2025-08-29",
+   "kind": "report_of_post",
+   "release_url": "https://x.com/bitcoinofficesv/status/1961564696856727947",
+   "url": "https://www.theblock.co/amp/post/368850/el-salvador-splits-bitcoin-holdings-between-14-addresses-to-enhance-security-against-quantum-threats",
+   "mirror_url": "https://api.fxtwitter.com/bitcoinofficesv/status/1961564696856727947",
+   "mirror_phrases": [
+    "each holding up to 500 BTC",
+    "Once funds are spent from an address, its public keys are revealed"
+   ],
+   "text": "The reserve is being redistributed into multiple addresses, each holding up to 500 BTC. Limiting funds in each address reduces exposure to quantum threats because an unused Bitcoin address with hashed public keys remains protected. Once funds are spent from an address, its public keys are revealed and vulnerable.",
+   "report_text": "announced on Friday it split the reserve between 14 different addresses, none containing more than 500 BTC",
+   "reported_addresses": 14,
+   "limit_btc": 500,
+   "note": "The post is on x.com, which is not fetchable by script; its text was read through a public mirror of X (api.fxtwitter.com) and is verified there by phrase in evidence.py. The Block report (HTTP 403 to scripts) was read in a browser-like fetch and quotes the same post; the report, not our reading of x.com, is the cited source."
+  }
  }
 ]
