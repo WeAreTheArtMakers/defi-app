@@ -1,0 +1,787 @@
+{
+ "constants": {
+  "block_weight_wu": 4000000,
+  "block_interval_seconds": 600,
+  "blocks_per_day": 144,
+  "tapscript_stack_element_limit_bytes": 520,
+  "standard_tx_weight_limit_wu": 400000,
+  "ledger_first_block": 0,
+  "ledger_last_block": 277999,
+  "p2mr_depth1_witness_bytes": 135,
+  "p2tr_keypath_witness_bytes": 66,
+  "blockstream_avg_inputs": 2.27,
+  "blockstream_avg_outputs": 2.64,
+  "share_full_pct": 100,
+  "share_quarter_pct": 25,
+  "share_tenth_pct": 10,
+  "feerate_low_sat_vb": 1,
+  "feerate_mid_sat_vb": 10,
+  "feerate_high_sat_vb": 50,
+  "small_sample_threshold": 30,
+  "weight_factor_nonwitness": 4,
+  "vsize_divisor": 4,
+  "assumed_commitment_bytes": 32,
+  "printed_slh_dsa_bytes_opcode_post": 7872
+ },
+ "constants.block_weight_wu": {
+  "scope": "consensus block weight limit, weight units (BIP-141)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.blocks_per_day": {
+  "scope": "blocks per day at the 600-second average interval",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.tapscript_stack_element_limit_bytes": {
+  "scope": "BIP-342: maximum bytes per stack element in tapscript (initial stack and pushes)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.ledger_first_block": {
+  "scope": "first block of the WATAM P2PK ledger coverage",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.ledger_last_block": {
+  "scope": "last block of the WATAM P2PK ledger coverage",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.p2mr_depth1_witness_bytes": {
+  "scope": "BIP-360 draft: witness bytes of a depth-1 P2MR spend with a Schnorr signature",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.p2tr_keypath_witness_bytes": {
+  "scope": "BIP-341/360 text: witness bytes of a P2TR key-path spend",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.blockstream_avg_inputs": {
+  "scope": "Blockstream's stated average inputs per transaction (opcode post)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.blockstream_avg_outputs": {
+  "scope": "Blockstream's stated average outputs per transaction (opcode post)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.standard_tx_weight_limit_wu": {
+  "scope": "Bitcoin Core standardness limit for one transaction, weight units (policy)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.block_interval_seconds": {
+  "scope": "average block interval",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.share_full_pct": {
+  "scope": "share of block space used for the migration, percent (scenario parameter)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.share_quarter_pct": {
+  "scope": "share of block space used for the migration, percent (scenario parameter)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.share_tenth_pct": {
+  "scope": "share of block space used for the migration, percent (scenario parameter)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.feerate_low_sat_vb": {
+  "scope": "fee rate, satoshis per virtual byte (scenario parameter)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.feerate_mid_sat_vb": {
+  "scope": "fee rate, satoshis per virtual byte (scenario parameter)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.feerate_high_sat_vb": {
+  "scope": "fee rate, satoshis per virtual byte (scenario parameter)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.small_sample_threshold": {
+  "scope": "groups with fewer members than this are small and are described, never generalised from (protocol rule)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.weight_factor_nonwitness": {
+  "scope": "BIP-141: each non-witness byte weighs this many weight units",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.vsize_divisor": {
+  "scope": "BIP-141: virtual size is weight divided by this",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.assumed_commitment_bytes": {
+  "scope": "ASSUMPTION: key or commitment size used for SHRINCS rows where the sources do not give one",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.printed_slh_dsa_bytes_opcode_post": {
+  "scope": "SLH-DSA signature size as printed in the Blockstream opcode post",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "validation.txs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "count of transactions",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "validation.inputs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "count of inputs",
+  "label_any": [
+   "input"
+  ]
+ },
+ "validation.exact_matches": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "count of transactions",
+  "label_any": [
+   "match|equal"
+  ]
+ },
+ "validation.mismatches": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "count of transactions",
+  "label_any": [
+   "mismatch|differ|did not|no "
+  ]
+ },
+ "validation.wave_txs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "count of transactions from the December 2026 P2PK wave",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "validation.input_types": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "count of input types in the model that met real transactions",
+  "label_any": [
+   "type"
+  ]
+ },
+ "validation.input_types_under_30_txs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "input types met by fewer than 30 transactions",
+  "label_any": [
+   "type"
+  ]
+ },
+ "validation.outside_min_max_txs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "transactions whose actual weight lies outside the model's min/max signature bracket",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "validation.es_split.inputs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "inputs of the El Salvador ONBTC split transaction",
+  "label_any": [
+   "input"
+  ]
+ },
+ "validation.es_split.outputs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "outputs of that transaction",
+  "label_any": [
+   "output"
+  ]
+ },
+ "validation.es_split.actual_weight_wu": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "actual weight of that transaction (both operators)",
+  "label_any": [
+   "WU|weight"
+  ]
+ },
+ "validation.es_split.predicted_weight_wu": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "weight predicted by the model",
+  "label_any": [
+   "WU|weight"
+  ]
+ },
+ "validation.es_split.block": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "block height of that transaction",
+  "label_any": [
+   "block"
+  ]
+ },
+ "validation.by_input_type[].inputs": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "inputs of this type in the sample",
+  "label_any": [
+   "input"
+  ]
+ },
+ "validation.by_input_type[].txs_containing": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic",
+  "unit": "transactions in the sample containing this input type",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "validation.wave_share_pct": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic; with typical signature lengths (ECDSA 72 B incl. sighash, Schnorr 64 B); an observed sample range, not a bound",
+  "unit": "percent of the validated transactions that come from one event",
+  "label_any": [
+   "%|percent|error|under|over|within"
+  ]
+ },
+ "validation.typical_error_mean_pct": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic; with typical signature lengths (ECDSA 72 B incl. sighash, Schnorr 64 B); an observed sample range, not a bound",
+  "unit": "mean signed error, percent of actual weight",
+  "label_any": [
+   "%|percent|error|under|over|within"
+  ]
+ },
+ "validation.typical_error_under_pct": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic; with typical signature lengths (ECDSA 72 B incl. sighash, Schnorr 64 B); an observed sample range, not a bound",
+  "unit": "largest under-prediction, percent of actual weight (observed in this sample)",
+  "label_any": [
+   "%|percent|error|under|over|within"
+  ]
+ },
+ "validation.typical_error_over_pct": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic; with typical signature lengths (ECDSA 72 B incl. sighash, Schnorr 64 B); an observed sample range, not a bound",
+  "unit": "largest over-prediction, percent of actual weight (observed in this sample)",
+  "label_any": [
+   "%|percent|error|under|over|within"
+  ]
+ },
+ "validation.within_1pct_share_pct": {
+  "scope": "the 220-transaction validation sample (sample composition and limits are stated on the page); a structural check of the size model, not a statistic of Bitcoin traffic; with typical signature lengths (ECDSA 72 B incl. sighash, Schnorr 64 B); an observed sample range, not a bound",
+  "unit": "share of the sample within one percent",
+  "label_any": [
+   "%|percent|error|under|over|within"
+  ]
+ },
+ "a.population.spendable_unspent_outputs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "count of unspent P2PK outputs with a valid-form key",
+  "label_any": [
+   "output"
+  ]
+ },
+ "derived.p2pk_btc": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "BTC held by those outputs",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.population.distinct_pubkey_strings": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "distinct public-key strings among them",
+  "label_any": [
+   "key"
+  ]
+ },
+ "derived.keys_with_one_output": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "public keys that hold exactly one such output",
+  "label_any": [
+   "key|output"
+  ]
+ },
+ "derived.nonstandard_outputs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "unspent ledger outputs with key_fmt nonstandard, excluded",
+  "label_any": [
+   "output"
+  ]
+ },
+ "a.population.excluded_unverified.outputs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "unspent outputs excluded because two Electrum servers disagreed",
+  "label_any": [
+   "output"
+  ]
+ },
+ "derived.unverified_btc": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "BTC in those outputs",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.population.excluded_unspendable.outputs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "outputs excluded as unspendable (genesis output, BIP30 duplicate coinbases)",
+  "label_any": [
+   "output"
+  ]
+ },
+ "derived.unspendable_btc": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "BTC in those outputs",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.ledger_basis.watch_spends_applied.outputs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "outputs spent in the December 2026 wave and applied to the ledger",
+  "label_any": [
+   "output"
+  ]
+ },
+ "derived.watch_spends_btc": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "BTC in those outputs",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.ledger_basis.watch_spends_applied.first_spent_height": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "first block of those spends",
+  "label_any": [
+   "block"
+  ]
+ },
+ "a.ledger_basis.watch_spends_applied.last_spent_height": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "last block of those spends",
+  "label_any": [
+   "block"
+  ]
+ },
+ "derived.economic_outputs_le_cost_at_50": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "outputs whose value does not exceed the typical cost of their own input at 50 sat/vB",
+  "label_any": [
+   "output"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.txs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "count of migration transactions",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.vbytes": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "virtual bytes of the migration transactions (typical 72 B ECDSA signature)",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.full_blocks_4MWU": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "full blocks of 4,000,000 WU",
+  "label_any": [
+   "block"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.days_by_block_space_share.100%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 100% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.days_by_block_space_share.25%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 25% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.days_by_block_space_share.10%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 10% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.fees_btc_by_feerate_sat_per_vb.1": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 1 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.fees_btc_by_feerate_sat_per_vb.10": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 10 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_output.fees_btc_by_feerate_sat_per_vb.50": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 50 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.txs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "count of migration transactions",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.vbytes": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "virtual bytes of the migration transactions (typical 72 B ECDSA signature)",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.full_blocks_4MWU": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "full blocks of 4,000,000 WU",
+  "label_any": [
+   "block"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.days_by_block_space_share.100%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 100% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.days_by_block_space_share.25%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 25% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.days_by_block_space_share.10%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 10% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.fees_btc_by_feerate_sat_per_vb.1": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 1 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.fees_btc_by_feerate_sat_per_vb.10": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 10 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.one_tx_per_key.fees_btc_by_feerate_sat_per_vb.50": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 50 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.txs": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "count of migration transactions",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.vbytes": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "virtual bytes of the migration transactions (typical 72 B ECDSA signature)",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.full_blocks_4MWU": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "full blocks of 4,000,000 WU",
+  "label_any": [
+   "block"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.days_by_block_space_share.100%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 100% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.days_by_block_space_share.25%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 25% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.days_by_block_space_share.10%": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "days at 10% of block space, 144 blocks per day",
+  "label_any": [
+   "day"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.fees_btc_by_feerate_sat_per_vb.1": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 1 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.fees_btc_by_feerate_sat_per_vb.10": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 10 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.packed_to_standard_limit_lower_bound.fees_btc_by_feerate_sat_per_vb.50": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "fees in BTC at 50 sat/vB",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "a.variants_by_signature_length.typical.ecdsa_sig_bytes_incl_sighash": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "typical ECDSA signature length incl. sighash, bytes",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "a.variants_by_signature_length.min.one_tx_per_output.full_blocks_4MWU": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "full blocks with the shortest signature (71 B)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "a.variants_by_signature_length.max.one_tx_per_output.full_blocks_4MWU": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "full blocks with the longest signature (73 B)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "sizes.slh_dsa_128s_sig": {
+  "scope": "SLH-DSA-SHA2-128s signature size, FIPS 205 Table 2 (also the Blockstream searching post)",
+  "unit": "bytes",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "a.variants_by_signature_length.min.ecdsa_sig_bytes_incl_sighash": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "shortest ECDSA signature assumed, bytes",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "a.variants_by_signature_length.max.ecdsa_sig_bytes_incl_sighash": {
+  "scope": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger (status read 2026-12-04, Movement Watch spends applied through block 979,200); not P2TR, not reused or spent-from addresses, not later P2PK; MODEL output at full 4,000,000 WU blocks with no other traffic",
+  "unit": "longest ECDSA signature assumed, bytes",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "b.rows[].sig_bytes": {
+  "scope": "MODEL: 1-input-2-output payment spending a P2MR output (BIP-360 draft) through a depth-1 script path, both outputs P2MR; TPS = 4,000,000 / weight / 600 with full blocks and no other traffic; signature and key sizes only from the primary sources in sources.json; 32 B key/commitment is an ASSUMPTION where marked; post-quantum rows need a consensus change (520 B stack-element limit)",
+  "unit": "signature bytes",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "b.rows[].pk_or_commitment_bytes": {
+  "scope": "MODEL: 1-input-2-output payment spending a P2MR output (BIP-360 draft) through a depth-1 script path, both outputs P2MR; TPS = 4,000,000 / weight / 600 with full blocks and no other traffic; signature and key sizes only from the primary sources in sources.json; 32 B key/commitment is an ASSUMPTION where marked; post-quantum rows need a consensus change (520 B stack-element limit)",
+  "unit": "public key or commitment bytes in the leaf script",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "b.rows[].weight_wu": {
+  "scope": "MODEL: 1-input-2-output payment spending a P2MR output (BIP-360 draft) through a depth-1 script path, both outputs P2MR; TPS = 4,000,000 / weight / 600 with full blocks and no other traffic; signature and key sizes only from the primary sources in sources.json; 32 B key/commitment is an ASSUMPTION where marked; post-quantum rows need a consensus change (520 B stack-element limit)",
+  "unit": "weight units of the reference transaction",
+  "label_any": [
+   "WU|weight"
+  ]
+ },
+ "b.rows[].vbytes": {
+  "scope": "MODEL: 1-input-2-output payment spending a P2MR output (BIP-360 draft) through a depth-1 script path, both outputs P2MR; TPS = 4,000,000 / weight / 600 with full blocks and no other traffic; signature and key sizes only from the primary sources in sources.json; 32 B key/commitment is an ASSUMPTION where marked; post-quantum rows need a consensus change (520 B stack-element limit)",
+  "unit": "virtual bytes of the reference transaction",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ },
+ "b.rows[].tps": {
+  "scope": "MODEL: 1-input-2-output payment spending a P2MR output (BIP-360 draft) through a depth-1 script path, both outputs P2MR; TPS = 4,000,000 / weight / 600 with full blocks and no other traffic; signature and key sizes only from the primary sources in sources.json; 32 B key/commitment is an ASSUMPTION where marked; post-quantum rows need a consensus change (520 B stack-element limit)",
+  "unit": "transactions per second",
+  "label_any": [
+   "TPS"
+  ]
+ },
+ "b.rows[].tps_avg_shape_p2mr_layout": {
+  "scope": "MODEL: 1-input-2-output payment spending a P2MR output (BIP-360 draft) through a depth-1 script path, both outputs P2MR; TPS = 4,000,000 / weight / 600 with full blocks and no other traffic; signature and key sizes only from the primary sources in sources.json; 32 B key/commitment is an ASSUMPTION where marked; post-quantum rows need a consensus change (520 B stack-element limit)",
+  "unit": "TPS for Blockstream's average shape (2.27 inputs, 2.64 outputs) with the P2MR layout",
+  "label_any": [
+   "TPS"
+  ]
+ },
+ "c.rows[].published_tps": {
+  "scope": "Cross-check: fractional average transaction of 2.27 inputs and 2.64 outputs as stated by Blockstream; 'signature only' = the witness holds the signature (plus public key for ML-DSA) and nothing else; 'P2MR layout' adds the leaf script and control block; reproduction is an inference because the posts do not state their witness layout",
+  "unit": "TPS as published by Blockstream (rounded as published)",
+  "label_any": [
+   "TPS"
+  ]
+ },
+ "c.rows[].tps_blockstream_assumptions_sig_in_witness": {
+  "scope": "Cross-check: fractional average transaction of 2.27 inputs and 2.64 outputs as stated by Blockstream; 'signature only' = the witness holds the signature (plus public key for ML-DSA) and nothing else; 'P2MR layout' adds the leaf script and control block; reproduction is an inference because the posts do not state their witness layout",
+  "unit": "our TPS with a signature-only witness",
+  "label_any": [
+   "TPS"
+  ]
+ },
+ "c.rows[].tps_our_p2mr_layout": {
+  "scope": "Cross-check: fractional average transaction of 2.27 inputs and 2.64 outputs as stated by Blockstream; 'signature only' = the witness holds the signature (plus public key for ML-DSA) and nothing else; 'P2MR layout' adds the leaf script and control block; reproduction is an inference because the posts do not state their witness layout",
+  "unit": "our TPS with the P2MR layout",
+  "label_any": [
+   "TPS"
+  ]
+ },
+ "c.rows[].sig_bytes": {
+  "scope": "Cross-check: fractional average transaction of 2.27 inputs and 2.64 outputs as stated by Blockstream; 'signature only' = the witness holds the signature (plus public key for ML-DSA) and nothing else; 'P2MR layout' adds the leaf script and control block; reproduction is an inference because the posts do not state their witness layout",
+  "unit": "signature bytes used",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "prior.pont.utxos": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "UTXOs assumed by Pont et al.",
+  "label_any": [
+   "UTXO"
+  ]
+ },
+ "prior.pont.upgrades_per_block": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "UTXO upgrades per block assumed by Pont et al.",
+  "label_any": [
+   "per block|block"
+  ]
+ },
+ "prior.pont.days_lower_bound": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "days, lower bound with the whole block used",
+  "label_any": [
+   "day"
+  ]
+ },
+ "prior.pont.days_at_25pct_bandwidth": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "days at 25% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "prior.pont.input_wu": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "weight units per input assumed by Pont et al. (as read by the independent auditor)",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "prior.pont.nonwitness_bytes": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "non-witness bytes per input assumed",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "prior.pont.witness_bytes": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "witness bytes per input assumed",
+  "label_any": [
+   "\\bB\\b|byte"
+  ]
+ },
+ "prior.sattath.utxos_million": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "million UTXOs assumed by Sattath and Wyborski",
+  "label_any": [
+   "million"
+  ]
+ },
+ "prior.chaincode.days_low": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "days, low end of the range reported secondhand",
+  "label_any": [
+   "day"
+  ]
+ },
+ "prior.chaincode.days_high": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "days, high end of the range reported secondhand",
+  "label_any": [
+   "day"
+  ]
+ },
+ "derived.layout_gap_max_pct": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "largest relative gap between our P2MR-layout TPS and the signature-only-witness TPS across the eight published figures (Schnorr key path)",
+  "label_any": [
+   "%|percent|lower"
+  ]
+ },
+ "derived.layout_gap_slh_2_64_pct": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "relative gap for the SLH-DSA 2^64 figure",
+  "label_any": [
+   "%|percent|differ"
+  ]
+ },
+ "derived.layout_gap_ml_dsa_pct": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "relative gap for the ML-DSA level-3 figure",
+  "label_any": [
+   "%|percent|differ"
+  ]
+ },
+ "derived.pont_vb_per_utxo": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "virtual bytes per UTXO implied by 17,020 upgrades per 4,000,000 WU block",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ },
+ "derived.ours_vb_per_output_one_tx": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "virtual bytes per P2PK output in our one-transaction-per-output variant",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ },
+ "a.economics.marginal_input_vbytes_typical": {
+  "scope": "figures as printed in the cited prior work (see sources.json prior_work); scope and assumptions of those works differ from ours, so the figures are not comparable like-for-like",
+  "unit": "virtual bytes of one legacy P2PK input with a typical signature",
+  "label_any": [
+   "vB|vbyte"
+  ]
+ }
+}

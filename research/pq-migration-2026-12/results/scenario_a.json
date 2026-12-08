@@ -1,0 +1,284 @@
+{
+ "assumptions": [
+  "migrating spend uses a CLASSICAL ECDSA signature (it must confirm before a quantum adversary exists); the PQ signature size does not enter this step",
+  "target output P2MR (BIP-360 draft) 34 B scriptPubKey, one output per migration tx; P2TR/P2WPKH differ by <=12 B per tx",
+  "blocks counted at the full 4,000,000 WU with no coinbase/other-traffic reservation; 144 blocks/day",
+  "tx limited to 400000 WU (Bitcoin Core standardness)"
+ ],
+ "economics": {
+  "by_feerate_sat_per_vb": {
+   "1": {
+    "input_cost_sats": 114.0,
+    "outputs_with_value_le_cost": 10,
+    "sats_in_those_outputs": 95
+   },
+   "10": {
+    "input_cost_sats": 1140.0,
+    "outputs_with_value_le_cost": 10,
+    "sats_in_those_outputs": 95
+   },
+   "50": {
+    "input_cost_sats": 5700.0,
+    "outputs_with_value_le_cost": 10,
+    "sats_in_those_outputs": 95
+   }
+  },
+  "marginal_input_vbytes_typical": 114.0
+ },
+ "exposure_class": "P2PK outputs show their public key in the output script itself: LONG exposure. Spending them reveals nothing new, so there is no mempool front-running (short-exposure) window specific to them. Once a cryptographically relevant quantum computer exists, an attacker could derive these keys at any time; the migration must be confirmed before that. Short-exposure risk applies to hash-protected outputs (P2PKH, P2WPKH, P2SH, ...) at the moment they are spent and reveal the key in the mempool.",
+ "label": "MODEL (not observation)",
+ "ledger": "p2pk-ledger-2026-12/ledger.sqlite (status='unspent', created blocks 0-277,999)",
+ "ledger_basis": {
+  "source": "two Electrum servers in agreement (2026-12-04), then Movement Watch spends applied",
+  "unspent_status_checked_utc_max": "2026-12-04T21:47:37Z",
+  "unspent_status_checked_utc_min": "2026-12-04T20:58:15Z",
+  "watch_spends_applied": {
+   "first_spent_height": 978573,
+   "last_applied_utc": "2026-12-07T23:32:48+00:00",
+   "last_spent_height": 979200,
+   "outputs": 373,
+   "sats": 1865000000000
+  }
+ },
+ "population": {
+  "by_key_fmt": {
+   "compressed": 2941,
+   "hybrid": 4,
+   "uncompressed": 33709
+  },
+  "distinct_pubkey_strings": 36478,
+  "excluded_nonstandard_unspent": [
+   434,
+   20427
+  ],
+  "excluded_rows": [
+   {
+    "reason": "genesis output is not in the UTXO set",
+    "sats": 5000000000,
+    "status": "unspendable",
+    "txid": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+    "vout": 0
+   },
+   {
+    "reason": "BIP30: duplicate coinbase txid overwritten at block 91842",
+    "sats": 5000000000,
+    "status": "unspendable",
+    "txid": "d5d27987d2a3dfc724e359870c6644b40e497bdc0589a033220fe15429d88599",
+    "vout": 0
+   },
+   {
+    "reason": "BIP30: duplicate coinbase txid overwritten at block 91880",
+    "sats": 5000000000,
+    "status": "unspendable",
+    "txid": "e3bf3d07d4b0375638d5f1db5255fe07ba2c4cb067cd81b84ee974b6585fb468",
+    "vout": 0
+   },
+   {
+    "reason": "Electrum servers disagree (electrum.bitaroo.net vs fulcrum.sethforprivacy.com)",
+    "sats": 5000000000,
+    "status": "unverified",
+    "txid": "4935a63c6e5e1c35509dfd28f12965250e726443bfc58152f477e23d59d2ee02",
+    "vout": 0
+   },
+   {
+    "reason": "Electrum servers disagree (fulcrum.sethforprivacy.com vs electrum.bitaroo.net)",
+    "sats": 5000000000,
+    "status": "unverified",
+    "txid": "bc9edf318244f7f32443d63c44253e3de60b6cef7b56392ff7afbf49eabb2c2e",
+    "vout": 0
+   }
+  ],
+  "excluded_unspendable": {
+   "outputs": 3,
+   "sats": 15000000000
+  },
+  "excluded_unverified": {
+   "outputs": 2,
+   "sats": 10000000000
+  },
+  "max_outputs_per_key": 61,
+  "note": "key format does not change the SPENDING size of a P2PK input (scriptSig = one signature push); distinct keys are counted on the pubkey string (a compressed and an uncompressed form of one key count as two).",
+  "outputs_per_key_histogram": {
+   "1": 36399,
+   "2": 58,
+   "3": 9,
+   "4": 5,
+   "5": 5,
+   "6": 1,
+   "61": 1
+  },
+  "sats": 169565658365752,
+  "spendable_unspent_outputs": 36654
+ },
+ "scope_statement": "ONLY the unspent P2PK outputs created in blocks 0-277,999 (2009-2013) per the WATAM P2PK ledger. NOT covered: P2TR outputs (key always public), reused or already-spent-from P2PKH/P2WPKH/P2SH addresses, P2PK outputs created after block 277,999, and any other output class. A whole exposed-UTXO migration is larger.",
+ "variants_by_signature_length": {
+  "max": {
+   "ecdsa_sig_bytes_incl_sighash": 73,
+   "input_vbytes": 115.0,
+   "max_inputs_per_tx": 869,
+   "one_tx_per_key": {
+    "blocks_ceil": 7,
+    "days_by_block_space_share": {
+     "10%": 0.43,
+     "100%": 0.04,
+     "25%": 0.17
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0615,
+     "10": 0.6149,
+     "50": 3.0743
+    },
+    "full_blocks_4MWU": 6.149,
+    "txs": 36478,
+    "vbytes": 6148544,
+    "weight_wu": 24594176
+   },
+   "one_tx_per_output": {
+    "blocks_ceil": 7,
+    "days_by_block_space_share": {
+     "10%": 0.43,
+     "100%": 0.04,
+     "25%": 0.17
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0616,
+     "10": 0.6158,
+     "50": 3.0789
+    },
+    "full_blocks_4MWU": 6.158,
+    "txs": 36654,
+    "vbytes": 6157872,
+    "weight_wu": 24631488
+   },
+   "packed_to_standard_limit_lower_bound": {
+    "blocks_ceil": 5,
+    "days_by_block_space_share": {
+     "10%": 0.29,
+     "100%": 0.03,
+     "25%": 0.12
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0422,
+     "10": 0.4218,
+     "50": 2.1088
+    },
+    "full_blocks_4MWU": 4.218,
+    "txs": 43,
+    "vbytes": 4217573,
+    "weight_wu": 16870292
+   }
+  },
+  "min": {
+   "ecdsa_sig_bytes_incl_sighash": 71,
+   "input_vbytes": 113.0,
+   "max_inputs_per_tx": 884,
+   "one_tx_per_key": {
+    "blocks_ceil": 7,
+    "days_by_block_space_share": {
+     "10%": 0.42,
+     "100%": 0.04,
+     "25%": 0.17
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0608,
+     "10": 0.6075,
+     "50": 3.0376
+    },
+    "full_blocks_4MWU": 6.075,
+    "txs": 36478,
+    "vbytes": 6075236,
+    "weight_wu": 24300944
+   },
+   "one_tx_per_output": {
+    "blocks_ceil": 7,
+    "days_by_block_space_share": {
+     "10%": 0.42,
+     "100%": 0.04,
+     "25%": 0.17
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0608,
+     "10": 0.6085,
+     "50": 3.0423
+    },
+    "full_blocks_4MWU": 6.085,
+    "txs": 36654,
+    "vbytes": 6084564,
+    "weight_wu": 24338256
+   },
+   "packed_to_standard_limit_lower_bound": {
+    "blocks_ceil": 5,
+    "days_by_block_space_share": {
+     "10%": 0.29,
+     "100%": 0.03,
+     "25%": 0.12
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0414,
+     "10": 0.4144,
+     "50": 2.0721
+    },
+    "full_blocks_4MWU": 4.144,
+    "txs": 42,
+    "vbytes": 4144212,
+    "weight_wu": 16576848
+   }
+  },
+  "typical": {
+   "ecdsa_sig_bytes_incl_sighash": 72,
+   "input_vbytes": 114.0,
+   "max_inputs_per_tx": 876,
+   "one_tx_per_key": {
+    "blocks_ceil": 7,
+    "days_by_block_space_share": {
+     "10%": 0.42,
+     "100%": 0.04,
+     "25%": 0.17
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0611,
+     "10": 0.6112,
+     "50": 3.0559
+    },
+    "full_blocks_4MWU": 6.112,
+    "txs": 36478,
+    "vbytes": 6111890,
+    "weight_wu": 24447560
+   },
+   "one_tx_per_output": {
+    "blocks_ceil": 7,
+    "days_by_block_space_share": {
+     "10%": 0.43,
+     "100%": 0.04,
+     "25%": 0.17
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0612,
+     "10": 0.6121,
+     "50": 3.0606
+    },
+    "full_blocks_4MWU": 6.121,
+    "txs": 36654,
+    "vbytes": 6121218,
+    "weight_wu": 24484872
+   },
+   "packed_to_standard_limit_lower_bound": {
+    "blocks_ceil": 5,
+    "days_by_block_space_share": {
+     "10%": 0.29,
+     "100%": 0.03,
+     "25%": 0.12
+    },
+    "fees_btc_by_feerate_sat_per_vb": {
+     "1": 0.0418,
+     "10": 0.4181,
+     "50": 2.0904
+    },
+    "full_blocks_4MWU": 4.181,
+    "txs": 42,
+    "vbytes": 4180866,
+    "weight_wu": 16723464
+   }
+  }
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "by_dormancy_and_size": {
+  "12 full years | a_<0.01 BTC": {
+   "outputs": 102,
+   "sats": 30744255
+  },
+  "12 full years | b_0.01-<1 BTC": {
+   "outputs": 52,
+   "sats": 463559036
+  },
+  "12 full years | c_1-<10 BTC": {
+   "outputs": 4,
+   "sats": 1401490690
+  },
+  "13 full years | a_<0.01 BTC": {
+   "outputs": 1718,
+   "sats": 510417362
+  },
+  "13 full years | b_0.01-<1 BTC": {
+   "outputs": 834,
+   "sats": 12028397571
+  },
+  "13 full years | c_1-<10 BTC": {
+   "outputs": 59,
+   "sats": 14493395075
+  },
+  "13 full years | d_10-<50 BTC": {
+   "outputs": 116,
+   "sats": 290138709823
+  },
+  "14 full years | a_<0.01 BTC": {
+   "outputs": 1,
+   "sats": 0
+  },
+  "14 full years | b_0.01-<1 BTC": {
+   "outputs": 1,
+   "sats": 1000000
+  },
+  "14 full years | d_10-<50 BTC": {
+   "outputs": 8,
+   "sats": 20194191504
+  },
+  "14 full years | e_exactly 50 BTC": {
+   "outputs": 80,
+   "sats": 400000000000
+  },
+  "14 full years | f_>50 BTC": {
+   "outputs": 104,
+   "sats": 521481474303
+  },
+  "15 full years | a_<0.01 BTC": {
+   "outputs": 5,
+   "sats": 91
+  },
+  "15 full years | b_0.01-<1 BTC": {
+   "outputs": 22,
+   "sats": 414059648
+  },
+  "15 full years | c_1-<10 BTC": {
+   "outputs": 1,
+   "sats": 100000000
+  },
+  "15 full years | e_exactly 50 BTC": {
+   "outputs": 980,
+   "sats": 4900000000000
+  },
+  "15 full years | f_>50 BTC": {
+   "outputs": 181,
+   "sats": 906083794599
+  },
+  "16 full years | b_0.01-<1 BTC": {
+   "outputs": 32,
+   "sats": 297000000
+  },
+  "16 full years | c_1-<10 BTC": {
+   "outputs": 17,
+   "sats": 6813000000
+  },
+  "16 full years | d_10-<50 BTC": {
+   "outputs": 21,
+   "sats": 79546000000
+  },
+  "16 full years | e_exactly 50 BTC": {
+   "outputs": 11904,
+   "sats": 59520000000000
+  },
+  "16 full years | f_>50 BTC": {
+   "outputs": 80,
+   "sats": 995051776665
+  },
+  "17 full years | b_0.01-<1 BTC": {
+   "outputs": 1,
+   "sats": 1000000
+  },
+  "17 full years | c_1-<10 BTC": {
+   "outputs": 2,
+   "sats": 300000000
+  },
+  "17 full years | d_10-<50 BTC": {
+   "outputs": 5,
+   "sats": 10148000000
+  },
+  "17 full years | e_exactly 50 BTC": {
+   "outputs": 20299,
+   "sats": 101495000000000
+  },
+  "17 full years | f_>50 BTC": {
+   "outputs": 18,
+   "sats": 391153000000
+  },
+  "2 full years | a_<0.01 BTC": {
+   "outputs": 1,
+   "sats": 993729
+  },
+  "2 full years | b_0.01-<1 BTC": {
+   "outputs": 1,
+   "sats": 1998047
+  },
+  "8 full years | a_<0.01 BTC": {
+   "outputs": 3,
+   "sats": 1095391
+  },
+  "8 full years | b_0.01-<1 BTC": {
+   "outputs": 1,
+   "sats": 3253963
+  },
+  "9 full years | a_<0.01 BTC": {
+   "outputs": 1,
+   "sats": 14000
+  }
+ },
+ "by_dormancy_years": {
+  "12 full years": {
+   "outputs": 158,
+   "sats": 1895793981
+  },
+  "13 full years": {
+   "outputs": 2727,
+   "sats": 317170919831
+  },
+  "14 full years": {
+   "outputs": 194,
+   "sats": 941676665807
+  },
+  "15 full years": {
+   "outputs": 1189,
+   "sats": 5806597854338
+  },
+  "16 full years": {
+   "outputs": 12054,
+   "sats": 60601707776665
+  },
+  "17 full years": {
+   "outputs": 20325,
+   "sats": 101896602000000
+  },
+  "2 full years": {
+   "outputs": 2,
+   "sats": 2991776
+  },
+  "8 full years": {
+   "outputs": 4,
+   "sats": 4349354
+  },
+  "9 full years": {
+   "outputs": 1,
+   "sats": 14000
+  }
+ },
+ "by_size": {
+  "a_<0.01 BTC": {
+   "outputs": 1831,
+   "sats": 543264828
+  },
+  "b_0.01-<1 BTC": {
+   "outputs": 944,
+   "sats": 13210268265
+  },
+  "c_1-<10 BTC": {
+   "outputs": 83,
+   "sats": 23107885765
+  },
+  "d_10-<50 BTC": {
+   "outputs": 150,
+   "sats": 400026901327
+  },
+  "e_exactly 50 BTC": {
+   "outputs": 33263,
+   "sats": 166315000000000
+  },
+  "f_>50 BTC": {
+   "outputs": 383,
+   "sats": 2813770045567
+  }
+ },
+ "dormancy_definition": "years from max(output creation time, last spend of any ledger output with the same public key string) to dormancy_reference_date; same-key spend history only covers P2PK outputs in this ledger",
+ "dormancy_reference_date": "2026-12-08",
+ "key_concentration": {
+  "distinct_keys": 36478,
+  "top100_keys_sats": 1398110319783,
+  "top100_share_pct": 0.825,
+  "top10_keys_sats": 804821000000,
+  "top10_share_pct": 0.475
+ },
+ "label": "Descriptive statistics of the ledger (observation) - dormant, not 'lost': ownership and key availability are unknown; no attribution",
+ "outputs": 36654,
+ "outputs_whose_key_has_a_ledger_spend": 70,
+ "population": "unspent P2PK outputs, ledger blocks 0-277,999 only (2009-2013), key_fmt compressed/uncompressed/hybrid",
+ "sats": 169565658365752
+}
