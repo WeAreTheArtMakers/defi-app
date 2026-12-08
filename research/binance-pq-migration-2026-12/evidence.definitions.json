@@ -1,0 +1,510 @@
+{
+ "_about": "Scope, unit and label rules for every field of evidence.json that may appear in external text (claimgate.py). Written 2026-12-08 for BNB-PQ-1208. Never write 'Binance's addresses' or 'Binance wallets' for the attributed set: it is 'addresses DefiLlama attributes to Binance'. Never write 'Binance moved X' for chain facts: write 'X BTC moved from addresses DefiLlama attributes to Binance to N new addresses' and, where the statement is Binance's, 'Binance says'.",
+ "constants": {
+  "threshold_sats": 10000000000,
+  "threshold_btc": 100,
+  "sats_per_btc": 100000000,
+  "window_start_utc": "2026-12-04T00:00:00Z",
+  "price_usd": 490,
+  "max_addresses": 25,
+  "min_n_small": 30
+ },
+ "link_basis": "Link to Binance: funded by confirmed transactions that spend from addresses DefiLlama attributes to Binance, during the announced migration window (from block 978677, 2026-12-04 00:00 UTC, to the pinned block). Ownership is NOT proven; for the 10 addresses in Binance's own post 'Verified destination addresses' the stated owner is Binance's post, not the chain.",
+ "pin": {
+  "scope": "all numbers are confirmed-chain values as of the pinned block (height + hash recorded); unconfirmed transactions ignored; two Esplora operators (mempool.emzy.de, blockstream.info) must agree on every transaction list or the run aborts",
+  "unit": "block height"
+ },
+ "window.first_block_height": {
+  "scope": "first block of the window",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "sources.attributed_set.count": {
+  "scope": "Bitcoin addresses DefiLlama attributes to Binance in the exchange-reserve research: 39 under key 'binance' (exchange wallets) + 1 under key 'binance2' (DefiLlama project 'binance-btc', a wrapped-BTC reserve; reported separately in totals_attributed)",
+  "unit": "addresses",
+  "label_any": [
+   "DefiLlama attributes",
+   "attributed to Binance",
+   "DefiLlama"
+  ],
+  "label_forbidden": [
+   "Binance's addresses",
+   "Binance wallets",
+   "Binance-owned",
+   "verified"
+  ]
+ },
+ "totals_attributed.*.balance_pre_window_sats": {
+  "scope": "confirmed balance of the attributed addresses at the block before the window start (block 978676), derived from the address transaction histories",
+  "unit": "sats (integer); divide by 1e8 for BTC",
+  "label_any": [
+   "DefiLlama attributes",
+   "attributed"
+  ],
+  "label_forbidden": [
+   "Binance's addresses",
+   "Binance wallets",
+   "Binance holds"
+  ]
+ },
+ "totals_attributed.*.scan_balance_sats": {
+  "scope": "balance recorded by the exchange-reserve research scan (scan_started_at 2026-12-07T00:58Z, tip 979092) for the same addresses; read from its evidence.json, not re-measured",
+  "unit": "sats",
+  "label_any": [
+   "DefiLlama attributes",
+   "attributed"
+  ],
+  "label_forbidden": [
+   "Binance's addresses",
+   "Binance wallets"
+  ]
+ },
+ "totals_attributed.*.balance_pin_sats": {
+  "scope": "confirmed balance of the attributed addresses at the pinned block",
+  "unit": "sats",
+  "label_any": [
+   "DefiLlama attributes",
+   "attributed"
+  ],
+  "label_forbidden": [
+   "Binance's addresses",
+   "Binance wallets",
+   "Binance holds"
+  ]
+ },
+ "totals_attributed.*.window_received_incl_internal_sats": {
+  "scope": "sum of outputs paid to the attributed addresses by confirmed window transactions; INCLUDES transfers between attributed addresses (consolidation hops), so it is not external inflow and must not be quoted as deposits",
+  "unit": "sats",
+  "label_any": [
+   "including",
+   "internal",
+   "hops"
+  ]
+ },
+ "totals_attributed.*.window_spent_from_address_sats": {
+  "scope": "sum of attributed-address inputs spent in window transactions; counts every internal hop again, so it is not 'BTC moved out'",
+  "unit": "sats",
+  "label_any": [
+   "including",
+   "internal",
+   "hops",
+   "gross"
+  ]
+ },
+ "window_outgoing_transactions": {
+  "scope": "confirmed transactions in the window with at least one input from an attributed address (57 at the pin); each row lists inputs from attributed and other addresses, outputs back to attributed addresses, and outputs >= threshold to other addresses",
+  "unit": "transactions",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "non_attributed_outputs_below_threshold": {
+  "scope": "outputs below 100 BTC, to addresses outside the attributed set, in those window transactions; aggregated only (typical customer withdrawals, not examined)",
+  "unit": "count and sats",
+  "label_any": [
+   "below",
+   "under",
+   "smaller"
+  ]
+ },
+ "large_outputs_to_other_total_sats": {
+  "scope": "outputs >= 100 BTC to addresses outside the attributed set, in the window transactions. Includes 2 destinations that are not new addresses (see press_claim_test.large_destinations_not_new)",
+  "unit": "sats",
+  "label_any": [
+   "100 BTC",
+   "large"
+  ]
+ },
+ "destinations.*.received_from_attributed_spends_sats": {
+  "scope": "sum of outputs >= 100 BTC paid to this address by window transactions that spend from attributed addresses",
+  "unit": "sats",
+  "label_any": [
+   "funded",
+   "received",
+   "spending from"
+  ],
+  "label_forbidden": [
+   "Binance's address",
+   "Binance wallet",
+   "Binance-owned"
+  ],
+  "link_basis": "Link to Binance: funded by confirmed transactions that spend from addresses DefiLlama attributes to Binance, during the announced migration window (from block 978677, 2026-12-04 00:00 UTC, to the pinned block). Ownership is NOT proven; for the 10 addresses in Binance's own post 'Verified destination addresses' the stated owner is Binance's post, not the chain."
+ },
+ "destinations.*.balance_pin_sats": {
+  "scope": "all confirmed funding minus all confirmed spending of this address at the pinned block (not only the part from attributed addresses)",
+  "unit": "sats"
+ },
+ "destinations.*.ever_spent": {
+  "scope": "true if the address has spent any output at or before the pin; for P2WPKH/P2WSH this means the public key / witness script has been revealed",
+  "unit": "boolean",
+  "label_any": [
+   "spent",
+   "revealed"
+  ]
+ },
+ "destinations.*.script_type": {
+  "scope": "Esplora scriptpubkey_type of the output (v0_p2wpkh, v0_p2wsh, v1_p2tr); Taproot shows its output key even unspent, so it is never counted as hidden",
+  "unit": "label"
+ },
+ "destinations.*.first_seen_block": {
+  "scope": "lowest block height of any confirmed transaction touching the address; null when the history exceeds 3000 transactions (not computed)",
+  "unit": "block height"
+ },
+ "press_claim_test.new_unspent_destinations.count": {
+  "scope": "large destinations (>=100 BTC received from attributed spends) whose first transaction is inside the window, never spent, history <= 3000 txs; 'new' means first seen on chain in the window, not 'proven Binance'",
+  "unit": "addresses",
+  "label_any": [
+   "new",
+   "fresh",
+   "never",
+   "published"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned"
+  ],
+  "sample_size_field": "press_claim_test.new_unspent_destinations.count",
+  "min_n": 30
+ },
+ "press_claim_test.new_unspent_destinations.received_from_attributed_spends_sats": {
+  "scope": "sum received by those new addresses from window transactions that spend from attributed addresses",
+  "unit": "sats",
+  "label_any": [
+   "BTC",
+   "bitcoin",
+   "sats"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned"
+  ],
+  "denominator": "n/a (absolute value)"
+ },
+ "press_claim_test.new_sum_hundredths_btc_rounded_half_up": {
+  "scope": "the same sum in hundredths of a BTC, rounded half up, compared with the press figure 340,525.76 BTC",
+  "unit": "BTC x 100",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "press_claim_test.large_destinations_not_new": {
+  "scope": "large destinations that are not new addresses: bc1qhp7n555... (history > 3000 txs, has spent) and bc1qsyq87ut... (first seen block 974813, has spent). Not part of the press count and not shown to be linked to the migration; they may be ordinary withdrawals",
+  "unit": "addresses",
+  "label_any": [
+   "not new",
+   "other",
+   "older"
+  ]
+ },
+ "press_claim_test.official_list": {
+  "scope": "Binance's own list of 10 destination addresses (X post 2129417642910142687, 2026-12-06): how many received a large amount from attributed spends (8), plus the two that did not (one test transfer of 0.1 BTC returned, one never funded)",
+  "unit": "addresses",
+  "label_any": [
+   "Binance's post",
+   "Binance lists",
+   "Binance published"
+  ]
+ },
+ "exposure.*.hidden_never_spent_non_taproot_sats": {
+  "scope": "balance in addresses that have never spent and are not Taproot at the pin, so no public key or script is on chain for that address; the same key may have appeared elsewhere (not checked)",
+  "unit": "sats",
+  "label_any": [
+   "not yet on chain",
+   "never spent",
+   "hidden",
+   "not revealed"
+  ],
+  "denominator": "exposure.*.balance_sats"
+ },
+ "exposure.*.exposed_spent_before_sats": {
+  "scope": "balance in non-Taproot addresses that have spent before (key or script revealed)",
+  "unit": "sats",
+  "denominator": "exposure.*.balance_sats"
+ },
+ "exposure.*.exposed_taproot_sats": {
+  "scope": "balance in Taproot outputs (output key on chain by design)",
+  "unit": "sats",
+  "denominator": "exposure.*.balance_sats"
+ },
+ "exposure.remaining_attributed_at_pin": {
+  "scope": "balance still on the 40 attributed addresses at the pin; every funded one has spent by the pin (keys/scripts revealed; for some the first spend is inside the window)",
+  "unit": "sats",
+  "label_any": [
+   "attributed"
+  ],
+  "label_forbidden": [
+   "Binance's addresses",
+   "Binance holds"
+  ]
+ },
+ "exposure.*": {
+  "scope": "A visible public key matters only if a cryptographically relevant quantum computer exists; nothing here says a key was attacked or any wallet is unsafe today. Not investment advice."
+ },
+ "agreement": {
+  "scope": "two independent Esplora operators; any difference aborts the run",
+  "unit": "n/a"
+ },
+ "constants.price_usd": {
+  "scope": "list price of the Quantum Readiness Assessment, USD, as shown at /quantum-readiness/",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant, not a measurement"
+ },
+ "constants.max_addresses": {
+  "scope": "maximum number of addresses covered by that assessment",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant, not a measurement"
+ },
+ "constants.min_n_small": {
+  "scope": "groups with fewer members than this are small and are described, never generalised from",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant, not a measurement"
+ },
+ "pin.height": {
+  "scope": "height of the Bitcoin block the whole read is pinned to; its hash was re-checked on both Esplora operators at the end",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "window.previous_block_height": {
+  "scope": "the last block before the window start (2026-12-04 00:00 UTC)",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "len(sources.binance_destination_list.addresses)": {
+  "scope": "addresses in Binance's own X post of 2026-12-06 headed 'Verified destination addresses' (read via a public mirror)",
+  "unit": "addresses",
+  "label_any": [
+   "address"
+  ],
+  "label_forbidden": [
+   "Binance's addresses"
+  ]
+ },
+ "derived.new_received_btc": {
+  "scope": "BTC paid by window transactions that spend from addresses DefiLlama attributes to Binance, in outputs of at least the threshold, to the new never-spent addresses (all on Binance's published list)",
+  "unit": "BTC (sats / 1e8)",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ],
+  "sample_size_field": "press_claim_test.new_unspent_destinations.count",
+  "min_n": 30
+ },
+ "derived.new_balance_btc": {
+  "scope": "confirmed balance of those new addresses at the pinned block (includes a few small other deposits)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ],
+  "sample_size_field": "press_claim_test.new_unspent_destinations.count",
+  "min_n": 30
+ },
+ "derived.funding_tx_count": {
+  "scope": "distinct confirmed window transactions that pay the large amounts to the new addresses",
+  "unit": "transactions",
+  "label_any": [
+   "transaction"
+  ]
+ },
+ "derived.new_never_spent_count": {
+  "scope": "how many of the new addresses have never spent at the pinned block",
+  "unit": "addresses",
+  "label_any": [
+   "never spent|has spent|have spent|spent"
+  ],
+  "sample_size_field": "press_claim_test.new_unspent_destinations.count",
+  "min_n": 30
+ },
+ "derived.press_btc": {
+  "scope": "the figure reported by CNBC (citing Galaxy Research), 340,525.76 BTC; not measured by us",
+  "unit": "BTC as reported (2 decimals)",
+  "label_any": [
+   "BTC|bitcoin"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ]
+ },
+ "derived.press_addresses": {
+  "scope": "the number of addresses the CNBC report gives, as reported; not measured by us",
+  "unit": "addresses as reported",
+  "label_any": [
+   "address"
+  ]
+ },
+ "derived.attributed_pre_btc": {
+  "scope": "confirmed balance of the addresses DefiLlama attributes to Binance at the block before the window start",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance holds",
+   "Binance's",
+   "Binance wallets?"
+  ]
+ },
+ "derived.attributed_scan_btc": {
+  "scope": "balance of those addresses as recorded by WATAM's exchange-reserve scan of 2026-12-07 (value copied from that research, not re-measured)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance holds",
+   "Binance's",
+   "Binance wallets?"
+  ]
+ },
+ "derived.attributed_pin_btc": {
+  "scope": "confirmed balance of those addresses at the pinned block",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance holds",
+   "Binance's",
+   "Binance wallets?"
+  ]
+ },
+ "derived.wrapped_reserve_btc": {
+  "scope": "balance at the pin of the one address DefiLlama lists as Binance's wrapped-BTC reserve ('binance-btc'); unchanged since before the window",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "derived.remaining_addresses_with_balance": {
+  "scope": "addresses DefiLlama attributes to Binance that hold a balance at the pin; all have spent by the pin",
+  "unit": "addresses",
+  "label_any": [
+   "address"
+  ]
+ },
+ "derived.funding[].btc": {
+  "scope": "the large output of that transaction to that address",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ]
+ },
+ "derived.funding[].height": {
+  "scope": "block height of that funding transaction",
+  "unit": "block height",
+  "label_any": [
+   "block|\\d"
+  ]
+ },
+ "derived.official[].total_received_btc": {
+  "scope": "all BTC the address has ever received at the pin (large amounts from the window transactions plus any small other deposits)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ]
+ },
+ "derived.official[].balance_btc": {
+  "scope": "confirmed balance of the address at the pin",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ]
+ },
+ "derived.test_address.received_btc": {
+  "scope": "all BTC the address ever received (one transaction)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ]
+ },
+ "derived.test_address.first_seen_block": {
+  "scope": "block of the one transaction that funded it",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "derived.test_address.spend_block": {
+  "scope": "block in which it spent that amount",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "constants.threshold_btc": {
+  "scope": "size at or above which an output to an address outside the attributed set is kept and grouped by destination (100 BTC); a reviewed constant",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "derived.funding_first_block": {
+  "scope": "block of the earliest of the funding transactions",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "derived.funding_last_block": {
+  "scope": "block of the latest of the funding transactions",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "derived.remaining_first_spend_in_window_count": {
+  "scope": "of the addresses DefiLlama attributes to Binance that hold a balance at the pin, how many had no spend before the window start: their first spend is in the window's transactions (computed from the address histories)",
+  "unit": "addresses",
+  "label_any": [
+   "address|them"
+  ]
+ },
+ "derived.new_extra_btc": {
+  "scope": "confirmed balance of the new addresses at the pin minus the large amounts paid to them by the window transactions: small other deposits received by those addresses",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ],
+  "label_forbidden": [
+   "Binance's",
+   "Binance-owned",
+   "Binance wallets?"
+  ]
+ }
+}
