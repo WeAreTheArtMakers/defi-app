@@ -1,0 +1,63 @@
+{
+ "retrieved": "2026-12-08",
+ "note": "Part B sources (UTXO set by script type). Pages/CSVs are dynamic: hashes are at fetch time and not claimed reproducible except the cached sums in results/utxo_by_type_cache.json.",
+ "documents": {
+  "mainnet_observer_counts": {
+   "name": "mainnet-observer (open source refresh of transactionfee.info, hosted by b10c)",
+   "url": "https://mainnet.observer/",
+   "chart_page": "https://mainnet.observer/charts/utxo-set-delta-by-type/",
+   "chart_page_build_date_stated": "2026-11-25",
+   "chart_script_url": "https://mainnet.observer/js/charts/utxo-set-delta-by-type.js",
+   "chart_script_sha256_at_fetch": "0e24dca29165a909401a6ab4fb3fa3fd8776fa72e40df530850476bb3cbe1033",
+   "data": "daily CSVs https://mainnet.observer/csv/{outputs,inputs}_<type>_sum.csv, one row per UTC day from 2009-01-03; last row at fetch: 2026-12-08 (partial day, not used); 6544 rows",
+   "method": "UTXO count by script type = cumulative outputs created minus cumulative inputs spent, with the site's own chart formula: P2SH inputs include nested P2SH-P2WPKH and P2SH-P2WSH inputs; P2TR inputs are key path plus script path. Counts only, no values.",
+   "csv_sha256_at_fetch": {
+    "date": "ddaf890e900ae43ae56b78912a514aea18057df383bc96e910007b07918d3379",
+    "inputs_nested_p2wpkh_sum": "dc2f7c24e98e96b95fce080e1bd18a5dc036bc95a59592523c610fad054e6f40",
+    "inputs_nested_p2wsh_sum": "cec842b2817f464b4b6a0c2086bcddaac54835f233541c1fb2df99dab0b67a99",
+    "inputs_p2a_sum": "679cb4fc41d21448fcff07dc4ffbde03cc87cb14b8b7f453e8ce857733643259",
+    "inputs_p2ms_sum": "09173b205a30fa63218400d7ece71ee47a838e3adf843465b795fd594a95ade7",
+    "inputs_p2pk_sum": "fba8a8153ccf3d7aa90e02aa02b0ec3aa89b8129ca9162b1770223f59f41181b",
+    "inputs_p2pkh_sum": "54b4a26f60b1926f025d9ac8cedf9989075e48d129af24d9a67b72f2cfd18713",
+    "inputs_p2sh_sum": "e4cefe46d55165dbc87800fd87417121d4a6d99a71b585c8d804237d87912996",
+    "inputs_p2tr_keypath_sum": "a9774e706723a675db4ebda7e13b4b4e05d0ba6e610cde4959338cd57d665142",
+    "inputs_p2tr_scriptpath_sum": "4c0091d3edce660d77c60b13b31e7757a4ddf6b1576a39f110de376d10622b84",
+    "inputs_p2wpkh_sum": "2a73808b4031d6a6be524b2200f9b4684d29e37015beb5f5e87d615a30669b77",
+    "inputs_p2wsh_sum": "6a541984b74790b907109d91712b2f84f69b1ae4bdac7a01773f79c0e7799eac",
+    "inputs_unknown_sum": "3608a6da91ed3f4ce01bc522354b0c42d270982bf6955043123ecb0ef8ef7653",
+    "outputs_p2a_sum": "5002e1e0d35b05338effaa064b8064b4a4fde65d276c0b15e77dbdf39ec6fe4c",
+    "outputs_p2ms_sum": "fe0bd8dc7e5d35111095e68aa7ef3b106116ff8bddc00c8d7fa9fbbf411afd38",
+    "outputs_p2pk_sum": "a2d8173b5cd75d21b95906cb9b896c044eaae0c1a6f4a18ba01900cb21dd4657",
+    "outputs_p2pkh_sum": "762c7fa344c91fd703116c15173679fb088d0c3eda55e9c4e016d0a2da22aadf",
+    "outputs_p2sh_sum": "9093678066044929eba4fc31fb19a5e616cc7d0d1aae6d3be68d658f2a00ccaa",
+    "outputs_p2tr_sum": "a762a0a4459f2e835a8fbc7a5a9344b761f23c8d5b2816427e27b668b233536d",
+    "outputs_p2wpkh_sum": "fab67f54525e3e38d96f80fa7c2692adcd07721a3004025f2fcb2ffa91e08538",
+    "outputs_p2wsh_sum": "3a9c69fe1d3ec02bf851839edb887e68614f1dd0d640178c4306aae2fd8d1fd5",
+    "outputs_unknown_sum": "284afb5f578c7c1fda060d016469367b9b72d08f4e764ab994098d6f60766286"
+   },
+   "cache": "results/utxo_by_type_cache.json (cumulative sums at 2025-04-14 and 2026-12-07)",
+   "chart_page_sha256_at_fetch": "0820069dc1c0a9ba3264406bbc71f2c7fe649a3f9fe0f0f15e9a36da74055fb9",
+   "attribution": "Data: mainnet-observer by b10c (https://mainnet.observer), an open-source refresh of transactionfee.info. Its CSVs are not redistributed here; only cumulative sums and file hashes are cached (results/utxo_by_type_cache.json)."
+  },
+  "mempool_space_utxo_set_report": {
+   "title": "UTXO Set Report",
+   "author": "orangesurf",
+   "published": "2025-05-18",
+   "url": "https://research.mempool.space/utxo-set-report/",
+   "read_via": "web.archive.org copy https://web.archive.org/web/2025/https://research.mempool.space/utxo-set-report/ because research.mempool.space did not answer from this machine on 2026-12-08",
+   "html_sha256_at_fetch": "701c5c9a1b9a3fb7fa1d89d009343aad5f2679bb5451009d069a67631b6c4492",
+   "snapshot": "UTXO set at block 892385 (2025-04-14); script types identified with in3rsha's bitcoin-utxo-dump; count and value aggregated per script type",
+   "quotes": {
+    "total_utxos": "173M UTXOs (173,190,861 stated in the inscription section)",
+    "shares": "taproot (p2tr) is the most common UTXO type (at 34.2%), followed shortly by p2pkh (28.8%) & p2wpkh (26.5%). However in terms of the value stored in the UTXO's p2tr is hardly visible (0.75%).",
+    "p2pk": "p2pk has a very low UTXO count (0.03%) relative to the amount of value (8.7%)",
+    "p2ms": "p2ms has a high UTXO count (1.46%) relative to the amount of value (0.17%)",
+    "dust": "almost half of all UTXOs are < 1000 sats (49.1% of the total UTXO count); the vast majority (86%) of p2tr UTXOs are sub-1000 sats in value",
+    "caveat": "This report will be updated once the analysis is re-run to fix false identification of <37 byte scripts as P2MS outputs.",
+    "inscriptions": "We find that \"Inscription related UTXOs\" account for 29.6% of the entire UTXO set count (51,188,145 of 173,190,861). ... The majority of these (72.86%, 37.3M) are p2tr outputs"
+   },
+   "limits": "the per-type count and value table is a chart image in the report; only the percentages quoted above are in the text. P2SH and P2WSH shares and value by type are not stated in text."
+  },
+  "value_by_type_not_found": "no open, citable, per-type UTXO value series was opened (Glassnode and Coinglass pages are interactive/paywalled and were not read); value by type is therefore not modelled."
+ }
+}
