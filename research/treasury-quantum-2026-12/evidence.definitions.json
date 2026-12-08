@@ -1,0 +1,179 @@
+{
+ "constants": {
+  "price_usd": 490,
+  "max_addresses": 25,
+  "min_n_small": 30
+ },
+ "constants.price_usd": {
+  "scope": "list price of the Quantum Readiness Assessment, USD, as shown at /quantum-readiness/",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant, not a measurement"
+ },
+ "constants.max_addresses": {
+  "scope": "maximum number of addresses covered by that assessment",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant, not a measurement"
+ },
+ "constants.min_n_small": {
+  "scope": "groups with fewer members than this are small and are described, never generalised from",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant, not a measurement"
+ },
+ "blocks.bitcoin.height": {
+  "scope": "height of the Bitcoin block at which both Esplora operators (mempool.emzy.de, blockstream.info) reported the same tip hash before and after the reads",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "entities[].totals.addresses": {
+  "scope": "count of addresses the organisation publishes on its page, validated by checksum; the set must equal the recorded list in entities.json",
+  "unit": "count of addresses",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].totals.holding_addresses": {
+  "scope": "published addresses with a balance above zero at the pinned block",
+  "unit": "count of addresses",
+  "label_any": [
+   "address|hold"
+  ]
+ },
+ "entities[].totals.hidden_addresses": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "count of addresses in state hidden",
+  "label_any": [
+   "never spent|hidden|address"
+  ]
+ },
+ "entities[].totals.exposed_addresses": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "count of addresses in state exposed that hold a balance",
+  "label_any": [
+   "spent|exposed|address"
+  ]
+ },
+ "entities[].totals.exposed_empty_addresses": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "count of addresses that have spent and hold no balance",
+  "label_any": [
+   "spent|empty|address"
+  ]
+ },
+ "entities[].totals.total_btc": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "BTC (sats / 1e8)",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "BTC"
+  ],
+  "sample_size_field": "summary.smallest_entity_addresses",
+  "min_n": 30
+ },
+ "entities[].totals.hidden_btc": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "BTC (sats / 1e8), confirmed balances of addresses that have never spent",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "BTC"
+  ],
+  "sample_size_field": "summary.smallest_entity_addresses",
+  "min_n": 30
+ },
+ "entities[].totals.exposed_btc": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "BTC (sats / 1e8), confirmed balances of addresses that have spent",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "BTC"
+  ],
+  "sample_size_field": "summary.smallest_entity_addresses",
+  "min_n": 30
+ },
+ "entities[].exposed_share_pct": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "percent, exposed sats * 100 / total sats",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "spent|exposed|share|%"
+  ],
+  "label_forbidden": [
+   "the company'?s? (?:total|holdings)",
+   "all (?:of )?its Bitcoin"
+  ],
+  "sample_size_field": "summary.smallest_entity_addresses",
+  "min_n": 30
+ },
+ "entities[].hidden_share_pct": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "percent, hidden sats * 100 / total sats",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "never spent|hidden|share|%"
+  ],
+  "label_forbidden": [
+   "safe",
+   "the company'?s? (?:total|holdings)",
+   "all (?:of )?its Bitcoin"
+  ],
+  "sample_size_field": "summary.smallest_entity_addresses",
+  "min_n": 30
+ },
+ "entities[].statement.stated_btc": {
+  "scope": "the approximate amount in the 3 December 2026 statement as reported by crypto.news: BTC 'currently undergoing transfers'; the company's statement, not our measurement",
+  "unit": "BTC, as stated (approximately)",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].statement.tolerance_btc": {
+  "scope": "our consistency rule: on-chain exposed balance within this many BTC of the stated figure, in either direction",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].statement_check.difference_btc": {
+  "scope": "our on-chain exposed balance minus the stated approximate figure, BTC (positive = on-chain is higher)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].source.company_page.observed_block": {
+  "scope": "block height the company's own reserves page states it observed the addresses at (company statement)",
+  "unit": "block height",
+  "label_any": [
+   "block"
+  ]
+ },
+ "entities[].source.company_page.stated_onchain_total_btc": {
+  "scope": "on-chain total of its disclosed addresses as stated on the company's own reserves page at fetch time (company statement; not an audit, not reconciled by us)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].source.company_page.reported_10q_btc": {
+  "scope": "Bitcoin held at 30 September 2026 as the company's own reserves page says it reported in its Q3 2026 Form 10-Q (company statement; different date and scope, not reconciled by us)",
+  "unit": "BTC",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].addresses[].balance_btc": {
+  "scope": "confirmed balance of one published address at the pinned block (cross-checked against a second operator, equal in satoshis)",
+  "unit": "BTC (sats / 1e8)",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].addresses[].spent_outputs": {
+  "scope": "number of transaction outputs of this address that have been spent (a spend publishes the public key or keys behind the address)",
+  "unit": "count of outputs",
+  "label_any": [
+   "spent"
+  ]
+ }
+}
