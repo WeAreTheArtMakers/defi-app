@@ -294,6 +294,7 @@
         h+='</ul>';
       }
       if(c.immutable) h+='<p class="lk" style="margin:0 0 8px"><b>The '+esc(q)+' token contract is immutable:</b> no owner, no admin, no proxy.'+(c.powers?' The paths above are the price feed and lending controls around it.':'')+'</p>';
+      if(!c.powers) h+='<p class="lk" style="margin:0 0 8px">Scope: this check covers the token contract and, when the token is an Aave v3 reserve, the Aave controls around it. '+esc(q)+' is not an Aave v3 reserve here, so the result covers the token contract only; the governance of the protocol that issued it is not part of this check.</p>';
       h+='<p class="lk">The full report adds <b>who holds each path</b>, the exact keys and warning windows, the top-100 holders\' public-key exposure and the exit depth within 2%, with the evidence file.</p>'+(k?'<a class="btn primary cw-live" style="margin-top:12px" data-sym="'+esc(q)+'" href="'+link("key_risk_cyber_week_2026",k)+'">Get the full '+esc(q)+' report: $149</a>':'')+'</div>';
       H("preview",q);
     }
