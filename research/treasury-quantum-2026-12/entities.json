@@ -1,0 +1,35 @@
+[
+ {
+  "id": "twenty-one-capital",
+  "name": "Twenty One Capital",
+  "type": "Bitcoin treasury company (NYSE: XXI)",
+  "source_url": "https://twentyonecapital.com/reserves",
+  "source_note": "The company's own reserves page lists its 14 Bitcoin addresses as plain text; it states it is an observation of public addresses, not an audit, an attestation of ownership or a reconciliation to the reported total.",
+  "addresses": [
+   "32ztoGoYiPCU8UnQ3ybqUqcWpSc7YoKGeu",
+   "33muLjkXciJSLbpKLdiwAYasSdJvo7Rro3",
+   "37GgrfZcywSLuBpQDf1t6aJicWzHRf2GFB",
+   "38rFtDdFpXc4y6XPbSnNd2UvveEt5Xms2E",
+   "3FsDiWdG76meMpdCLbVV4dUXhrFyaLrtxL",
+   "3HNFTegz1nSDjoq8iepW5wMxDZCcVq1VuC",
+   "3MEa4sPyGLCf2xQR5k68gUsxYSosJ6UhJh",
+   "3R2b6zwkFzQrpuccYF2nymhyrgBnjBEhZH",
+   "bc1q4uccuzje5y77tajhgguzj3dut0rjkkq6thym8u2xvqhqn4zykrlsfsyhvl",
+   "bc1q8qpfmpf6hcu3tgfvp8dgtf534rws8uhsl9vtk6p2f3r2gnqdz5sqxmty6q",
+   "bc1qp7ngy8fdevakrqd98z0j27cl6vmeemtn9tc7mrsulcg8g3g52lkq92ulqr",
+   "bc1qpzt4m58zzqgp84ktyuj5tz8g8k8ssg2g2d5eeerwhx4gxulqq5mqjzm5gc",
+   "bc1qu02a3xq593j3t8ulrjsrtswgje236qn4up57h0245c8ngp03fl8qdnaaz9",
+   "bc1qzup4k7zn9jur7a8kz0dnaernzyf60h8ez6s9cpmp23wfw5djhvusd4p0v3"
+  ],
+  "statement": {
+   "date": "2026-12-03",
+   "kind": "report_of_release",
+   "release_url": "https://www.businesswire.com/news/home/20261203678437/en/Twenty-One-Capital-Buys-%245-Million-of-Bitcoin-into-Market-Selloff-Reaffirms-Long-Term-Conviction",
+   "url": "https://crypto.news/twenty-one-capital-bitcoin-purchase-quantum-fears/",
+   "text": "Except for approximately 88 BTC currently undergoing transfers, the company holds its Bitcoin in addresses where the underlying public keys have not been revealed.",
+   "stated_btc": 88,
+   "tolerance_btc": 5,
+   "note": "The BusinessWire release returned HTTP 403 to automated fetches, so the wording is taken from the crypto.news report of the release, which carries this sentence; it is quoted as the report's text."
+  }
+ }
+]
