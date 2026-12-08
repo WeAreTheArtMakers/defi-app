@@ -27,7 +27,7 @@
   ]
  },
  "entities[].totals.addresses": {
-  "scope": "count of addresses the organisation publishes on its page, validated by checksum; the set must equal the recorded list in entities.json",
+  "scope": "count of addresses the organisation publishes on its own page or data feed, validated by checksum; the set must equal the recorded list in entities.json",
   "unit": "count of addresses",
   "label_any": [
    "address"
@@ -41,28 +41,28 @@
   ]
  },
  "entities[].totals.hidden_addresses": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "count of addresses in state hidden",
   "label_any": [
    "never spent|hidden|address"
   ]
  },
  "entities[].totals.exposed_addresses": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "count of addresses in state exposed that hold a balance",
   "label_any": [
    "spent|exposed|address"
   ]
  },
  "entities[].totals.exposed_empty_addresses": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "count of addresses that have spent and hold no balance",
   "label_any": [
    "spent|empty|address"
   ]
  },
  "entities[].totals.total_btc": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "BTC (sats / 1e8)",
   "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
   "label_any": [
@@ -72,7 +72,7 @@
   "min_n": 30
  },
  "entities[].totals.hidden_btc": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "BTC (sats / 1e8), confirmed balances of addresses that have never spent",
   "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
   "label_any": [
@@ -82,7 +82,7 @@
   "min_n": 30
  },
  "entities[].totals.exposed_btc": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "BTC (sats / 1e8), confirmed balances of addresses that have spent",
   "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
   "label_any": [
@@ -92,7 +92,7 @@
   "min_n": 30
  },
  "entities[].exposed_share_pct": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "percent, exposed sats * 100 / total sats",
   "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
   "label_any": [
@@ -106,7 +106,7 @@
   "min_n": 30
  },
  "entities[].hidden_share_pct": {
-  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
   "unit": "percent, hidden sats * 100 / total sats",
   "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
   "label_any": [
@@ -174,6 +174,176 @@
   "unit": "count of outputs",
   "label_any": [
    "spent"
+  ]
+ },
+ "entities[].totals.hidden_sats": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "satoshis, confirmed balances of addresses that have never spent",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "sat"
+  ]
+ },
+ "entities[].totals.exposed_sats": {
+  "scope": "only the Bitcoin addresses the organisation itself publishes on its own page or data feed; holdings elsewhere (other addresses, custodians, exchanges) are unknown and not covered. States are read from the chain at the pinned block: 'exposed' = the address has spent (so its public key or keys are on chain: one key for a single-key address, every signer key for a multisig; a Taproot address holding funds also counts, as does a same-key pay-to-public-key output), 'hidden' = received but never spent (key or script still behind a hash)",
+  "unit": "satoshis, confirmed balances of addresses that have spent",
+  "denominator": "the sum of the confirmed balances of the organisation's published addresses at the pinned block, in satoshis",
+  "label_any": [
+   "sat"
+  ]
+ },
+ "entities[].statement.reported_addresses": {
+  "scope": "number of addresses the reserve was reported to be split between in August 2025, as reported by The Block (a report's figure, not our measurement; the dashboard now lists a different number, both are facts and we do not explain the difference)",
+  "unit": "count of addresses, as reported",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].statement.limit_btc": {
+  "scope": "per-address limit in the office's August 2025 post ('each holding up to 500 BTC') and in The Block's report ('none containing more than 500 BTC'); stated policy, not our measurement",
+  "unit": "BTC, as stated",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].policy.limit_btc": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "BTC, as stated by the office",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].policy.addresses_read": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of addresses whose received outputs were all read",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].policy.received_outputs_read": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of outputs received in total by those addresses",
+  "label_any": [
+   "output"
+  ]
+ },
+ "entities[].policy.max_received_output_sats": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "satoshis; the largest single output received by any of the addresses",
+  "label_any": [
+   "sat"
+  ]
+ },
+ "entities[].policy.outputs_above_limit": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of single outputs above the limit received by any of the addresses (each listed with txid, height and time in evidence.json)",
+  "label_any": [
+   "output"
+  ]
+ },
+ "entities[].addresses[].received_above_limit[].btc": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "BTC (sats / 1e8), one single output above the limit received by the address",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].addresses[].received_above_limit[].height": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "Bitcoin block height of that output",
+  "label_any": [
+   "block"
+  ]
+ },
+ "entities[].addresses[].received_largest_output_height": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "Bitcoin block height of the largest single output the address ever received",
+  "label_any": [
+   "block"
+  ]
+ },
+ "entities[].policy.other_addresses_earliest_first_received_height": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "Bitcoin block height of the earliest output received by any address that never received a single output above the limit",
+  "label_any": [
+   "block"
+  ]
+ },
+ "entities[].policy.other_addresses_first_received_before_post": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of addresses, other than any that received a single output above the limit, whose first received output is dated before the post",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].policy.addresses_holding_limit_or_more": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of addresses whose balance is at least the limit",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].policy.largest_output_equals_limit": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of those addresses whose largest unspent output is exactly the limit",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].policy.addresses_with_extra_outputs": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of those addresses that also hold other, smaller unspent outputs",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].policy.largest_balance_btc": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "BTC, largest confirmed balance of any published address",
+  "label_any": [
+   "BTC"
+  ]
+ },
+ "entities[].policy.extra_output_groups[].addresses": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of addresses with exactly this pattern of other unspent outputs",
+  "label_any": [
+   "address"
+  ]
+ },
+ "entities[].policy.extra_output_groups[].other_outputs_sats": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "satoshis, total of the other unspent outputs of an address in this group",
+  "label_any": [
+   "sat"
+  ]
+ },
+ "entities[].policy.extra_output_groups[].other_outputs_count": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of other unspent outputs of an address in this group",
+  "label_any": [
+   "output"
+  ]
+ },
+ "entities[].addresses[].limit_check.largest_output_sats": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "satoshis, largest unspent output of the address",
+  "label_any": [
+   "sat"
+  ]
+ },
+ "entities[].addresses[].limit_check.other_outputs_sats": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "satoshis, sum of its other unspent outputs",
+  "label_any": [
+   "sat"
+  ]
+ },
+ "entities[].addresses[].limit_check.other_outputs_count": {
+  "scope": "El Salvador addresses only: the reported pattern is that each address holds up to the limit. We read every output each address has ever received (confirmed chain; count and sum equal the operator's funded totals) and, for each address holding at least the limit, its unspent outputs from both Esplora operators (must be identical). No pass/fail verdict is assigned to small extra outputs; the group is small, described and not generalised",
+  "unit": "count of other unspent outputs",
+  "label_any": [
+   "output"
   ]
  }
 }
