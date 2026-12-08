@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:38:30Z",
+ "generated_at": "2026-12-08T08:39:41Z",
  "coverage": {
   "blocks": [
    0,
@@ -12,9 +12,9 @@
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 979244,
-  "hash": "000000000000000000011fc7ef89bd585443ee7d7bd0e0442825f2b185f50e05",
-  "read_at": "2026-12-08T05:38:31Z",
+  "height": 979258,
+  "hash": "000000000000000000004c9d7e0f5b285e2d941864d421a19a6b40a9a5d6f8f9",
+  "read_at": "2026-12-08T08:39:43Z",
   "source": "mempool.space"
  },
  "methods": {
