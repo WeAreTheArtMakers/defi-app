@@ -1,11 +1,11 @@
 {
  "method": "Every coin created before the August 2017 fork exists on both chains with the same outpoint and the same key. For each coin our watch recorded as moved on BTC (watch/state.json events), ask two Bitcoin Cash Fulcrum servers run by different operators `blockchain.utxo.get_info(txid, vout)`: an answer = unspent on BCH (with its value), null = spent on BCH. A status is recorded only when both servers agree; the chain is confirmed to be BCH by the hash of block 478559 (the first block after the fork). Read-only; writes forks/bch_status.json. usage: python3 forks/bch_check.py",
- "generated_at": "2026-12-08T11:41:39+00:00",
+ "generated_at": "2026-12-08T14:42:57+00:00",
  "servers": [
-  "bch.loping.net",
-  "fulcrum.criptolayer.net"
+  "bch.soul-dev.com",
+  "electroncash.dk"
  ],
- "bch_tip_height": 980827,
+ "bch_tip_height": 980845,
  "coins": 373,
  "agreed": 373,
  "bch_unspent": 373,
