@@ -218,6 +218,9 @@
   "weight_factor_nonwitness": 4,
   "vsize_divisor": 4,
   "assumed_commitment_bytes": 32,
-  "printed_slh_dsa_bytes_opcode_post": 7872
+  "printed_slh_dsa_bytes_opcode_post": 7872,
+  "mempool_report_block": 892385,
+  "prior_pont_input_wu_const": 235,
+  "small_utxo_sats": 1000
  }
 }

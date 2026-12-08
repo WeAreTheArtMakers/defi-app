@@ -21,7 +21,10 @@
   "weight_factor_nonwitness": 4,
   "vsize_divisor": 4,
   "assumed_commitment_bytes": 32,
-  "printed_slh_dsa_bytes_opcode_post": 7872
+  "printed_slh_dsa_bytes_opcode_post": 7872,
+  "mempool_report_block": 892385,
+  "prior_pont_input_wu_const": 235,
+  "small_utxo_sats": 1000
  },
  "constants.block_weight_wu": {
   "scope": "consensus block weight limit, weight units (BIP-141)",
@@ -75,6 +78,21 @@
  },
  "constants.block_interval_seconds": {
   "scope": "average block interval",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.mempool_report_block": {
+  "scope": "block height of the UTXO snapshot in the mempool.space UTXO Set Report",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.prior_pont_input_wu_const": {
+  "scope": "Pont et al. per-input weight assumption, WU (as read by the independent auditor)",
+  "unit": "number as stated",
+  "label_note": "a reviewed constant from the cited source, not our measurement"
+ },
+ "constants.small_utxo_sats": {
+  "scope": "dust threshold used by the mempool.space report: UTXOs holding fewer satoshis than this",
   "unit": "number as stated",
   "label_note": "a reviewed constant from the cited source, not our measurement"
  },
@@ -782,6 +800,482 @@
   "unit": "virtual bytes of one legacy P2PK input with a typical signature",
   "label_any": [
    "vB|vbyte"
+  ]
+ },
+ "e.counts_total_all_types": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of all UTXOs of all script types at the count date",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.modelled_utxos": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of UTXOs of the six modelled script types",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.counts_by_type.p2pk": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of p2pk UTXOs",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.per_type.p2pk.typical[].input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of one p2pk input with a typical signature",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.per_type.p2pk.typical[].one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2pk UTXOs (one_tx_per_utxo)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.per_type.p2pk.typical[].packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2pk UTXOs (packed_to_400k_wu_lower_bound)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.counts_by_type.p2pkh": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of p2pkh UTXOs",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.per_type.p2pkh.typical[].input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of one p2pkh input with a typical signature",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.per_type.p2pkh.typical[].one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2pkh UTXOs (one_tx_per_utxo)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.per_type.p2pkh.typical[].packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2pkh UTXOs (packed_to_400k_wu_lower_bound)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.counts_by_type.p2wpkh": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of p2wpkh UTXOs",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.per_type.p2wpkh.typical[].input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of one p2wpkh input with a typical signature",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.per_type.p2wpkh.typical[].one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2wpkh UTXOs (one_tx_per_utxo)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.per_type.p2wpkh.typical[].packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2wpkh UTXOs (packed_to_400k_wu_lower_bound)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.counts_by_type.p2sh": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of p2sh UTXOs",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.per_type.p2sh.typical[].input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of one p2sh input with a typical signature",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.per_type.p2sh.typical[].one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2sh UTXOs (one_tx_per_utxo)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.per_type.p2sh.typical[].packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2sh UTXOs (packed_to_400k_wu_lower_bound)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.counts_by_type.p2wsh": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of p2wsh UTXOs",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.per_type.p2wsh.typical[].input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of one p2wsh input with a typical signature",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.per_type.p2wsh.typical[].one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2wsh UTXOs (one_tx_per_utxo)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.per_type.p2wsh.typical[].packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2wsh UTXOs (packed_to_400k_wu_lower_bound)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.counts_by_type.p2tr": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "count of p2tr UTXOs",
+  "label_any": [
+   "UTXO|output"
+  ]
+ },
+ "e.per_type.p2tr.typical[].input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of one p2tr input with a typical signature",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.per_type.p2tr.typical[].one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2tr UTXOs (one_tx_per_utxo)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.per_type.p2tr.typical[].packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks for all p2tr UTXOs (packed_to_400k_wu_lower_bound)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks of 4,000,000 WU for all modelled UTXOs",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.one_tx_per_utxo.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 100% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.one_tx_per_utxo.days_by_block_space_share.25%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 25% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.one_tx_per_utxo.days_by_block_space_share.10%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 10% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks of 4,000,000 WU for all modelled UTXOs",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.packed_to_400k_wu_lower_bound.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 100% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.packed_to_400k_wu_lower_bound.days_by_block_space_share.25%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 25% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_p2wpkh.packed_to_400k_wu_lower_bound.days_by_block_space_share.10%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 10% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks of 4,000,000 WU for all modelled UTXOs",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.one_tx_per_utxo.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 100% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.one_tx_per_utxo.days_by_block_space_share.25%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 25% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.one_tx_per_utxo.days_by_block_space_share.10%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 10% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.packed_to_400k_wu_lower_bound.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks of 4,000,000 WU for all modelled UTXOs",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.packed_to_400k_wu_lower_bound.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 100% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.packed_to_400k_wu_lower_bound.days_by_block_space_share.25%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 25% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.totals_by_signature_length.typical.p2sh_as_2of3_multisig_illustrative.packed_to_400k_wu_lower_bound.days_by_block_space_share.10%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 10% of block space",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.pont_same_utxo_count.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "full blocks under Pont et al.'s 235 WU per-input assumption applied to the same UTXO count",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.pont_same_utxo_count.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 100% of block space under that assumption",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.pont_same_utxo_count.days_by_block_space_share.25%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 25% of block space under that assumption",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.pont_same_utxo_count.days_by_block_space_share.10%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "days at 10% of block space under that assumption",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.sensitivity_p2pkh_uncompressed.p2sh_as_p2wpkh.one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "SENSITIVITY: full blocks if every unspent P2PKH output had an uncompressed key (share not measured)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.sensitivity_p2pkh_uncompressed.p2sh_as_p2wpkh.one_tx_per_utxo.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "SENSITIVITY: days at 100% of block space, uncompressed P2PKH keys",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.sensitivity_p2pkh_uncompressed.p2sh_as_2of3_multisig_illustrative.one_tx_per_utxo.full_blocks": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "SENSITIVITY: full blocks if every unspent P2PKH output had an uncompressed key (share not measured)",
+  "label_any": [
+   "block"
+  ]
+ },
+ "e.sensitivity_p2pkh_uncompressed.p2sh_as_2of3_multisig_illustrative.one_tx_per_utxo.days_by_block_space_share.100%": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "SENSITIVITY: days at 100% of block space, uncompressed P2PKH keys",
+  "label_any": [
+   "day"
+  ]
+ },
+ "e.sensitivity_p2pkh_uncompressed.p2pkh_input_weight_wu": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "weight units of an uncompressed-key P2PKH input",
+  "label_any": [
+   "WU"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.ours_total": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "our total UTXO count at the snapshot date",
+  "label_any": [
+   "UTXO"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.mempool_report_total": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "the report's total UTXO count",
+  "label_any": [
+   "UTXO"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.total_diff_pct": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "percent difference of our total from the report's",
+  "label_any": [
+   "%|percent|differ"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.shares_pct.p2tr": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "our share of p2tr among all UTXOs at the snapshot date, percent",
+  "label_any": [
+   "%|percent|share"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.mempool_report_shares_pct_published.p2tr": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "the report's published share of p2tr UTXOs, percent",
+  "label_any": [
+   "%|percent|share|report"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.shares_pct.p2pkh": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "our share of p2pkh among all UTXOs at the snapshot date, percent",
+  "label_any": [
+   "%|percent|share"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.mempool_report_shares_pct_published.p2pkh": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "the report's published share of p2pkh UTXOs, percent",
+  "label_any": [
+   "%|percent|share|report"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.shares_pct.p2wpkh": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "our share of p2wpkh among all UTXOs at the snapshot date, percent",
+  "label_any": [
+   "%|percent|share"
+  ]
+ },
+ "e.cross_check_vs_mempool_space_report.mempool_report_shares_pct_published.p2wpkh": {
+  "scope": "cross-check at the snapshot date 2025-04-14: our method against the mempool.space UTXO Set Report (block 892385); differences in date cut-off and the report's p2ms labelling are expected",
+  "unit": "the report's published share of p2wpkh UTXOs, percent",
+  "label_any": [
+   "%|percent|share|report"
+  ]
+ },
+ "e.snapshot_utxo_set_shares_published_by_mempool_space_report_at_892385.utxos_under_1000_sats_pct": {
+  "scope": "as published in the mempool.space UTXO Set Report for the snapshot at block 892385 (2025-04-14); not applied to today's counts",
+  "unit": "percent of all UTXOs holding under 1,000 sats at the snapshot",
+  "label_any": [
+   "%|percent"
+  ]
+ },
+ "e.snapshot_utxo_set_shares_published_by_mempool_space_report_at_892385.p2tr_utxos_under_1000_sats_pct": {
+  "scope": "as published in the mempool.space UTXO Set Report for the snapshot at block 892385 (2025-04-14); not applied to today's counts",
+  "unit": "percent of p2tr UTXOs holding under 1,000 sats at the snapshot",
+  "label_any": [
+   "%|percent"
+  ]
+ },
+ "e.snapshot_utxo_set_shares_published_by_mempool_space_report_at_892385.inscription_related_utxos_pct_of_set": {
+  "scope": "as published in the mempool.space UTXO Set Report for the snapshot at block 892385 (2025-04-14); not applied to today's counts",
+  "unit": "percent of all UTXOs the report calls inscription-related",
+  "label_any": [
+   "%|percent"
+  ]
+ },
+ "e.snapshot_utxo_set_shares_published_by_mempool_space_report_at_892385.inscription_related_p2tr_pct_of_inscription_related": {
+  "scope": "as published in the mempool.space UTXO Set Report for the snapshot at block 892385 (2025-04-14); not applied to today's counts",
+  "unit": "percent of inscription-related UTXOs that are p2tr",
+  "label_any": [
+   "%|percent"
+  ]
+ },
+ "derived.r4_types_modelled": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "script types modelled in Result 4 (P2PK, P2PKH, P2WPKH, P2SH, P2WSH, P2TR)",
+  "label_any": [
+   "type"
+  ]
+ },
+ "derived.r4_types_under_30_validation_txs": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "of those types, how many met fewer than 30 transactions in the validation sample (P2SH counts as small only if both modelled spend shapes did)",
+  "label_any": [
+   "type"
+  ]
+ },
+ "derived.p2pk_ledger_accounted": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "ledger P2PK outputs accounted for: spendable + nonstandard + unverified + unspendable",
+  "label_any": [
+   "output|UTXO"
+  ]
+ },
+ "derived.p2pk_outside_ledger_remainder": {
+  "scope": "MODEL on observed UTXO counts: every unspent output of the six modelled script types on the whole chain at the count date (counts from mainnet-observer by b10c: cumulative outputs minus inputs by script type); UTXO counts are not owners; dust included; key availability unknown; typical signature lengths; one P2MR (BIP-360 draft) output per transaction; full 4,000,000 WU blocks, no other traffic; not a forecast",
+  "unit": "whole-chain P2PK count minus the ledger-accounted outputs; its cause (most likely P2PK created after block 277,999) is not verified",
+  "label_any": [
+   "output|UTXO|remain"
   ]
  }
 }

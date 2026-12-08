@@ -543,12 +543,1328 @@
   "nonstandard_outputs": 434,
   "ours_vb_per_output_one_tx": 167.0,
   "p2pk_btc": 1695656.58365752,
+  "p2pk_ledger_accounted": 37093,
+  "p2pk_outside_ledger_remainder": 7536,
   "pont_vb_per_utxo": 58.8,
+  "r4_types_modelled": 6,
+  "r4_types_under_30_validation_txs": 4,
   "unspendable_btc": 150.0,
   "unverified_btc": 100.0,
   "watch_spends_btc": 18650.0
  },
- "generated_at": "2026-12-08T20:21:31Z",
+ "e": {
+  "assumptions": [
+   "classical ECDSA/Schnorr spends into one P2MR (BIP-360 draft) output each; typical signature lengths from model.py",
+   "P2SH and P2WSH spend shapes are unknown from counts alone: P2SH is shown as P2SH-P2WPKH and, separately, as an ILLUSTRATIVE 2-of-3 legacy multisig (not an upper bound); P2WSH is an illustrative 2-of-3 multisig; P2PKH uses compressed keys in every headline case and the uncompressed-key effect is a separate sensitivity; the multisig types have small validation samples",
+   "P2TR counted as key-path spends; script-path spends and the large number of inscription dust outputs make this uncertain",
+   "blocks at 4,000,000 WU, no other traffic, 144 blocks/day; packed variant is a block-space lower bound that ignores who owns the inputs"
+  ],
+  "count_source": "mainnet.observer daily CSVs (cumulative outputs minus inputs by script type; formula of its utxo-set-delta-by-type chart); see sources_e.json",
+  "counts_by_type": {
+   "p2a": 0,
+   "p2ms": 2568808,
+   "p2pk": 44629,
+   "p2pkh": 42967391,
+   "p2sh": 11103156,
+   "p2tr": 52125937,
+   "p2wpkh": 49595716,
+   "p2wsh": 2855807,
+   "unknown": 338182
+  },
+  "counts_date": "2026-12-07",
+  "counts_total_all_types": 161599626,
+  "cross_check_vs_mempool_space_report": {
+   "mempool_report_shares_pct_published": {
+    "p2ms": 1.46,
+    "p2pk": 0.03,
+    "p2pkh": 28.8,
+    "p2tr": 34.2,
+    "p2wpkh": 26.5
+   },
+   "mempool_report_total": 173190861,
+   "note": "mempool.space labels some sub-37-byte scripts as p2ms by mistake (the report says it will be re-run); a gap in p2ms is expected. Date cut-offs (UTC day vs block 892385) explain the small remainder.",
+   "ours_total": 173228988,
+   "shares_pct": {
+    "p2a": 0.0,
+    "p2ms": 1.23,
+    "p2pk": 0.03,
+    "p2pkh": 28.79,
+    "p2sh": 7.79,
+    "p2tr": 34.35,
+    "p2wpkh": 26.62,
+    "p2wsh": 1.05,
+    "unknown": 0.14
+   },
+   "snapshot_date": "2025-04-14",
+   "total_diff_pct": 0.02
+  },
+  "label": "MODEL (not observation) built on observed UTXO counts by script type",
+  "modelled_types": [
+   "p2pk",
+   "p2pkh",
+   "p2wpkh",
+   "p2sh",
+   "p2wsh",
+   "p2tr"
+  ],
+  "modelled_utxos": 158692636,
+  "not_a_forecast": "These figures are a model of block-space need under stated assumptions. They are not a forecast of whether, when or by whom coins would be migrated.",
+  "not_modelled": {
+   "p2a": 0,
+   "p2ms": 2568808,
+   "unknown": 338182
+  },
+  "p2pk_reconciliation": "44,629 P2PK UTXOs is every unspent P2PK output on the whole chain by script type (mainnet.observer counts); 36,654 is the spendable slice of the WATAM ledger (created in blocks 0-277,999, 2009-2013) used in scenario a, so the two differ by scope, not by error.",
+  "per_type": {
+   "p2pk": {
+    "max": [
+     {
+      "input_weight_wu": 460,
+      "max_inputs_per_tx": 869,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 0.5,
+        "100%": 0.1,
+        "25%": 0.2
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 0.1,
+        "10": 0.7,
+        "50": 3.7
+       },
+       "full_blocks": 7.5,
+       "txs": 44629,
+       "vbytes": 7497672,
+       "weight_wu": 29990688
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 0.4,
+        "100%": 0.0,
+        "25%": 0.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 0.1,
+        "10": 0.5,
+        "50": 2.6
+       },
+       "full_blocks": 5.1,
+       "txs": 52,
+       "vbytes": 5135195,
+       "weight_wu": 20540780
+      },
+      "variant": "P2PK"
+     }
+    ],
+    "min": [
+     {
+      "input_weight_wu": 452,
+      "max_inputs_per_tx": 884,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 0.5,
+        "100%": 0.1,
+        "25%": 0.2
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 0.1,
+        "10": 0.7,
+        "50": 3.7
+       },
+       "full_blocks": 7.4,
+       "txs": 44629,
+       "vbytes": 7408414,
+       "weight_wu": 29633656
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 0.4,
+        "100%": 0.0,
+        "25%": 0.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 0.1,
+        "10": 0.5,
+        "50": 2.5
+       },
+       "full_blocks": 5.0,
+       "txs": 51,
+       "vbytes": 5045882,
+       "weight_wu": 20183528
+      },
+      "variant": "P2PK"
+     }
+    ],
+    "typical": [
+     {
+      "input_weight_wu": 456,
+      "max_inputs_per_tx": 876,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 0.5,
+        "100%": 0.1,
+        "25%": 0.2
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 0.1,
+        "10": 0.7,
+        "50": 3.7
+       },
+       "full_blocks": 7.5,
+       "txs": 44629,
+       "vbytes": 7453043,
+       "weight_wu": 29812172
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 0.4,
+        "100%": 0.0,
+        "25%": 0.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 0.1,
+        "10": 0.5,
+        "50": 2.5
+       },
+       "full_blocks": 5.1,
+       "txs": 51,
+       "vbytes": 5090511,
+       "weight_wu": 20362044
+      },
+      "variant": "P2PK"
+     }
+    ]
+   },
+   "p2pkh": {
+    "max": [
+     {
+      "input_weight_wu": 596,
+      "max_inputs_per_tx": 670,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 602.7,
+        "100%": 60.3,
+        "25%": 241.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 86.8,
+        "10": 867.9,
+        "50": 4339.7
+       },
+       "full_blocks": 8679.4,
+       "txs": 42967391,
+       "vbytes": 8679412982,
+       "weight_wu": 34717651928
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 444.8,
+        "100%": 44.5,
+        "25%": 177.9
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 64.1,
+        "10": 640.6,
+        "50": 3202.8
+       },
+       "full_blocks": 6405.7,
+       "txs": 64131,
+       "vbytes": 6405668464,
+       "weight_wu": 25622673856
+      },
+      "variant": "P2PKH compressed key"
+     },
+     {
+      "input_weight_wu": 724,
+      "max_inputs_per_tx": 552,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 698.2,
+        "100%": 69.8,
+        "25%": 279.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 100.5,
+        "10": 1005.4,
+        "50": 5027.2
+       },
+       "full_blocks": 10054.4,
+       "txs": 42967391,
+       "vbytes": 10054369494,
+       "weight_wu": 40217477976
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 540.4,
+        "100%": 54.0,
+        "25%": 216.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 77.8,
+        "10": 778.1,
+        "50": 3890.7
+       },
+       "full_blocks": 7781.4,
+       "txs": 77840,
+       "vbytes": 7781378971,
+       "weight_wu": 31125515884
+      },
+      "variant": "P2PKH uncompressed key"
+     }
+    ],
+    "min": [
+     {
+      "input_weight_wu": 588,
+      "max_inputs_per_tx": 679,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 596.8,
+        "100%": 59.7,
+        "25%": 238.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 85.9,
+        "10": 859.3,
+        "50": 4296.7
+       },
+       "full_blocks": 8593.5,
+       "txs": 42967391,
+       "vbytes": 8593478200,
+       "weight_wu": 34373912800
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 438.9,
+        "100%": 43.9,
+        "25%": 175.5
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 63.2,
+        "10": 632.0,
+        "50": 3159.8
+       },
+       "full_blocks": 6319.7,
+       "txs": 63281,
+       "vbytes": 6319686932,
+       "weight_wu": 25278747728
+      },
+      "variant": "P2PKH compressed key"
+     },
+     {
+      "input_weight_wu": 716,
+      "max_inputs_per_tx": 558,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 692.3,
+        "100%": 69.2,
+        "25%": 276.9
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 99.7,
+        "10": 996.8,
+        "50": 4984.2
+       },
+       "full_blocks": 9968.4,
+       "txs": 42967391,
+       "vbytes": 9968434712,
+       "weight_wu": 39873738848
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 534.4,
+        "100%": 53.4,
+        "25%": 213.8
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 77.0,
+        "10": 769.5,
+        "50": 3847.7
+       },
+       "full_blocks": 7695.4,
+       "txs": 77003,
+       "vbytes": 7695398154,
+       "weight_wu": 30781592616
+      },
+      "variant": "P2PKH uncompressed key"
+     }
+    ],
+    "typical": [
+     {
+      "input_weight_wu": 592,
+      "max_inputs_per_tx": 675,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 599.8,
+        "100%": 60.0,
+        "25%": 239.9
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 86.4,
+        "10": 863.6,
+        "50": 4318.2
+       },
+       "full_blocks": 8636.4,
+       "txs": 42967391,
+       "vbytes": 8636445591,
+       "weight_wu": 34545782364
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 441.9,
+        "100%": 44.2,
+        "25%": 176.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 63.6,
+        "10": 636.3,
+        "50": 3181.3
+       },
+       "full_blocks": 6362.7,
+       "txs": 63656,
+       "vbytes": 6362674948,
+       "weight_wu": 25450699792
+      },
+      "variant": "P2PKH compressed key"
+     },
+     {
+      "input_weight_wu": 720,
+      "max_inputs_per_tx": 555,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 695.2,
+        "100%": 69.5,
+        "25%": 278.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 100.1,
+        "10": 1001.1,
+        "50": 5005.7
+       },
+       "full_blocks": 10011.4,
+       "txs": 42967391,
+       "vbytes": 10011402103,
+       "weight_wu": 40045608412
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 537.4,
+        "100%": 53.7,
+        "25%": 215.0
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 77.4,
+        "10": 773.8,
+        "50": 3869.2
+       },
+       "full_blocks": 7738.4,
+       "txs": 77419,
+       "vbytes": 7738388425,
+       "weight_wu": 30953553700
+      },
+      "variant": "P2PKH uncompressed key"
+     }
+    ]
+   },
+   "p2sh": {
+    "max": [
+     {
+      "input_weight_wu": 365,
+      "max_inputs_per_tx": 1095,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 111.6,
+        "100%": 11.2,
+        "25%": 44.6
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 16.1,
+        "10": 160.7,
+        "50": 803.6
+       },
+       "full_blocks": 1607.2,
+       "txs": 11103156,
+       "vbytes": 1607181831,
+       "weight_wu": 6428727324
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 70.4,
+        "100%": 7.0,
+        "25%": 28.2
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 10.1,
+        "10": 101.4,
+        "50": 506.9
+       },
+       "full_blocks": 1013.7,
+       "txs": 10140,
+       "vbytes": 1013725755,
+       "weight_wu": 4054903020
+      },
+      "variant": "P2SH-P2WPKH"
+     },
+     {
+      "input_weight_wu": 1196,
+      "max_inputs_per_tx": 334,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 271.4,
+        "100%": 27.1,
+        "25%": 108.6
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 39.1,
+        "10": 390.8,
+        "50": 1954.2
+       },
+       "full_blocks": 3908.3,
+       "txs": 11103156,
+       "vbytes": 3908310912,
+       "weight_wu": 15633243648
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 230.7,
+        "100%": 23.1,
+        "25%": 92.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 33.2,
+        "10": 332.2,
+        "50": 1660.8
+       },
+       "full_blocks": 3321.7,
+       "txs": 33243,
+       "vbytes": 3321672009,
+       "weight_wu": 13286688036
+      },
+      "variant": "P2SH 2-of-3 legacy multisig (illustrative)"
+     }
+    ],
+    "min": [
+     {
+      "input_weight_wu": 363,
+      "max_inputs_per_tx": 1101,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 111.2,
+        "100%": 11.1,
+        "25%": 44.5
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 16.0,
+        "10": 160.2,
+        "50": 800.8
+       },
+       "full_blocks": 1601.6,
+       "txs": 11103156,
+       "vbytes": 1601630253,
+       "weight_wu": 6406521012
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 70.0,
+        "100%": 7.0,
+        "25%": 28.0
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 10.1,
+        "10": 100.8,
+        "50": 504.1
+       },
+       "full_blocks": 1008.2,
+       "txs": 10085,
+       "vbytes": 1008171125,
+       "weight_wu": 4032684498
+      },
+      "variant": "P2SH-P2WPKH"
+     },
+     {
+      "input_weight_wu": 1172,
+      "max_inputs_per_tx": 341,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 266.8,
+        "100%": 26.7,
+        "25%": 106.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 38.4,
+        "10": 384.2,
+        "50": 1920.8
+       },
+       "full_blocks": 3841.7,
+       "txs": 11103156,
+       "vbytes": 3841691976,
+       "weight_wu": 15366767904
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 226.0,
+        "100%": 22.6,
+        "25%": 90.4
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 32.6,
+        "10": 325.5,
+        "50": 1627.5
+       },
+       "full_blocks": 3255.0,
+       "txs": 32561,
+       "vbytes": 3255015561,
+       "weight_wu": 13020062244
+      },
+      "variant": "P2SH 2-of-3 legacy multisig (illustrative)"
+     }
+    ],
+    "typical": [
+     {
+      "input_weight_wu": 364,
+      "max_inputs_per_tx": 1098,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 111.4,
+        "100%": 11.1,
+        "25%": 44.6
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 16.0,
+        "10": 160.4,
+        "50": 802.2
+       },
+       "full_blocks": 1604.4,
+       "txs": 11103156,
+       "vbytes": 1604406042,
+       "weight_wu": 6417624168
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 70.2,
+        "100%": 7.0,
+        "25%": 28.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 10.1,
+        "10": 101.1,
+        "50": 505.5
+       },
+       "full_blocks": 1010.9,
+       "txs": 10113,
+       "vbytes": 1010948466,
+       "weight_wu": 4043793862
+      },
+      "variant": "P2SH-P2WPKH"
+     },
+     {
+      "input_weight_wu": 1188,
+      "max_inputs_per_tx": 336,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 269.9,
+        "100%": 27.0,
+        "25%": 107.9
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 38.9,
+        "10": 388.6,
+        "50": 1943.1
+       },
+       "full_blocks": 3886.1,
+       "txs": 11103156,
+       "vbytes": 3886104600,
+       "weight_wu": 15544418400
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 229.1,
+        "100%": 22.9,
+        "25%": 91.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 33.0,
+        "10": 329.9,
+        "50": 1649.7
+       },
+       "full_blocks": 3299.5,
+       "txs": 33046,
+       "vbytes": 3299454860,
+       "weight_wu": 13197819440
+      },
+      "variant": "P2SH 2-of-3 legacy multisig (illustrative)"
+     }
+    ]
+   },
+   "p2tr": {
+    "max": [
+     {
+      "input_weight_wu": 231,
+      "max_inputs_per_tx": 1730,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 402.7,
+        "100%": 40.3,
+        "25%": 161.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 58.0,
+        "10": 579.9,
+        "50": 2899.5
+       },
+       "full_blocks": 5799.0,
+       "txs": 52125937,
+       "vbytes": 5799010492,
+       "weight_wu": 23196041965
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 209.2,
+        "100%": 20.9,
+        "25%": 83.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 30.1,
+        "10": 301.2,
+        "50": 1506.0
+       },
+       "full_blocks": 3011.9,
+       "txs": 30131,
+       "vbytes": 3011945133,
+       "weight_wu": 12047780529
+      },
+      "variant": "P2TR key path"
+     }
+    ],
+    "min": [
+     {
+      "input_weight_wu": 230,
+      "max_inputs_per_tx": 1738,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 401.8,
+        "100%": 40.2,
+        "25%": 160.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 57.9,
+        "10": 578.6,
+        "50": 2893.0
+       },
+       "full_blocks": 5786.0,
+       "txs": 52125937,
+       "vbytes": 5785979007,
+       "weight_wu": 23143916028
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 208.3,
+        "100%": 20.8,
+        "25%": 83.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 30.0,
+        "10": 299.9,
+        "50": 1499.5
+       },
+       "full_blocks": 2998.9,
+       "txs": 29992,
+       "vbytes": 2998905934,
+       "weight_wu": 11995623734
+      },
+      "variant": "P2TR key path"
+     }
+    ],
+    "typical": [
+     {
+      "input_weight_wu": 230,
+      "max_inputs_per_tx": 1738,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 401.8,
+        "100%": 40.2,
+        "25%": 160.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 57.9,
+        "10": 578.6,
+        "50": 2893.0
+       },
+       "full_blocks": 5786.0,
+       "txs": 52125937,
+       "vbytes": 5785979007,
+       "weight_wu": 23143916028
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 208.3,
+        "100%": 20.8,
+        "25%": 83.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 30.0,
+        "10": 299.9,
+        "50": 1499.5
+       },
+       "full_blocks": 2998.9,
+       "txs": 29992,
+       "vbytes": 2998905934,
+       "weight_wu": 11995623734
+      },
+      "variant": "P2TR key path"
+     }
+    ]
+   },
+   "p2wpkh": {
+    "max": [
+     {
+      "input_weight_wu": 273,
+      "max_inputs_per_tx": 1464,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 419.3,
+        "100%": 41.9,
+        "25%": 167.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 60.4,
+        "10": 603.8,
+        "50": 3019.1
+       },
+       "full_blocks": 6038.3,
+       "txs": 49595716,
+       "vbytes": 6038278423,
+       "weight_wu": 24153113692
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 235.2,
+        "100%": 23.5,
+        "25%": 94.1
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 33.9,
+        "10": 338.7,
+        "50": 1693.4
+       },
+       "full_blocks": 3386.8,
+       "txs": 33877,
+       "vbytes": 3386787791,
+       "weight_wu": 13547151162
+      },
+      "variant": "P2WPKH"
+     }
+    ],
+    "min": [
+     {
+      "input_weight_wu": 271,
+      "max_inputs_per_tx": 1475,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 417.6,
+        "100%": 41.8,
+        "25%": 167.0
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 60.1,
+        "10": 601.3,
+        "50": 3006.7
+       },
+       "full_blocks": 6013.5,
+       "txs": 49595716,
+       "vbytes": 6013480565,
+       "weight_wu": 24053922260
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 233.5,
+        "100%": 23.3,
+        "25%": 93.4
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 33.6,
+        "10": 336.2,
+        "50": 1681.0
+       },
+       "full_blocks": 3362.0,
+       "txs": 33625,
+       "vbytes": 3361975947,
+       "weight_wu": 13447903786
+      },
+      "variant": "P2WPKH"
+     }
+    ],
+    "typical": [
+     {
+      "input_weight_wu": 272,
+      "max_inputs_per_tx": 1469,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 418.5,
+        "100%": 41.8,
+        "25%": 167.4
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 60.3,
+        "10": 602.6,
+        "50": 3012.9
+       },
+       "full_blocks": 6025.9,
+       "txs": 49595716,
+       "vbytes": 6025879494,
+       "weight_wu": 24103517976
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 234.3,
+        "100%": 23.4,
+        "25%": 93.7
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 33.7,
+        "10": 337.4,
+        "50": 1687.2
+       },
+       "full_blocks": 3374.4,
+       "txs": 33762,
+       "vbytes": 3374382479,
+       "weight_wu": 13497529916
+      },
+      "variant": "P2WPKH"
+     }
+    ]
+   },
+   "p2wsh": {
+    "max": [
+     {
+      "input_weight_wu": 420,
+      "max_inputs_per_tx": 951,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 31.4,
+        "100%": 3.1,
+        "25%": 12.6
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 4.5,
+        "10": 45.3,
+        "50": 226.3
+       },
+       "full_blocks": 452.6,
+       "txs": 2855807,
+       "vbytes": 452645410,
+       "weight_wu": 1810581638
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 20.8,
+        "100%": 2.1,
+        "25%": 8.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 3.0,
+        "10": 30.0,
+        "50": 150.0
+       },
+       "full_blocks": 300.0,
+       "txs": 3003,
+       "vbytes": 300026402,
+       "weight_wu": 1200105606
+      },
+      "variant": "P2WSH 2-of-3 multisig (illustrative)"
+     }
+    ],
+    "min": [
+     {
+      "input_weight_wu": 416,
+      "max_inputs_per_tx": 961,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 31.2,
+        "100%": 3.1,
+        "25%": 12.5
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 4.5,
+        "10": 45.0,
+        "50": 224.9
+       },
+       "full_blocks": 449.8,
+       "txs": 2855807,
+       "vbytes": 449789603,
+       "weight_wu": 1799158410
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 20.6,
+        "100%": 2.1,
+        "25%": 8.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 3.0,
+        "10": 29.7,
+        "50": 148.6
+       },
+       "full_blocks": 297.2,
+       "txs": 2972,
+       "vbytes": 297168874,
+       "weight_wu": 1188675496
+      },
+      "variant": "P2WSH 2-of-3 multisig (illustrative)"
+     }
+    ],
+    "typical": [
+     {
+      "input_weight_wu": 418,
+      "max_inputs_per_tx": 956,
+      "one_tx_per_utxo": {
+       "days_by_block_space_share": {
+        "10%": 31.3,
+        "100%": 3.1,
+        "25%": 12.5
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 4.5,
+        "10": 45.1,
+        "50": 225.6
+       },
+       "full_blocks": 451.2,
+       "txs": 2855807,
+       "vbytes": 451217506,
+       "weight_wu": 1804870024
+      },
+      "packed_to_400k_wu_lower_bound": {
+       "days_by_block_space_share": {
+        "10%": 20.7,
+        "100%": 2.1,
+        "25%": 8.3
+       },
+       "fees_btc_by_feerate_sat_per_vb": {
+        "1": 3.0,
+        "10": 29.9,
+        "50": 149.3
+       },
+       "full_blocks": 298.6,
+       "txs": 2988,
+       "vbytes": 298597664,
+       "weight_wu": 1194390654
+      },
+      "variant": "P2WSH 2-of-3 multisig (illustrative)"
+     }
+    ]
+   }
+  },
+  "pont_same_utxo_count": {
+   "days_by_block_space_share": {
+    "10%": 647.4,
+    "100%": 64.7,
+    "25%": 259.0
+   },
+   "fees_btc_by_feerate_sat_per_vb": {
+    "1": 93.2,
+    "10": 932.3,
+    "50": 4661.6
+   },
+   "full_blocks": 9323.2,
+   "note": "Pont et al. per-input assumption (235 WU, one tx, single output, zero per-tx overhead) applied to the same modelled UTXO count",
+   "vbytes": 9323192365,
+   "weight_wu": 37292769460
+  },
+  "scope": "all UTXOs of the modelled script types at the count date; UTXO counts are not owners; unknown key availability; dust and uneconomic UTXOs included; bare multisig (p2ms), unknown and p2a counts shown but not modelled",
+  "sensitivity_p2pkh_uncompressed": {
+   "label": "SENSITIVITY: every unspent P2PKH output assumed to have an uncompressed key (the share of uncompressed keys among unspent P2PKH outputs is NOT measured)",
+   "p2pkh_input_weight_wu": 720,
+   "p2sh_as_2of3_multisig_illustrative": {
+    "one_tx_per_utxo": {
+     "days_by_block_space_share": {
+      "10%": 1817.2,
+      "100%": 181.7,
+      "25%": 726.9
+     },
+     "fees_btc_by_feerate_sat_per_vb": {
+      "1": 261.7,
+      "10": 2616.8,
+      "50": 13084.0
+     },
+     "full_blocks": 26168.0,
+     "txs": 158692636,
+     "vbytes": 26168035753,
+     "weight_wu": 104672143012
+    },
+    "packed_to_400k_wu_lower_bound": {
+     "days_by_block_space_share": {
+      "10%": 1230.2,
+      "100%": 123.0,
+      "25%": 492.1
+     },
+     "fees_btc_by_feerate_sat_per_vb": {
+      "1": 177.1,
+      "10": 1771.5,
+      "50": 8857.4
+     },
+     "full_blocks": 17714.8,
+     "txs": 177258,
+     "vbytes": 17714819872,
+     "weight_wu": 70859279488
+    }
+   },
+   "p2sh_as_p2wpkh": {
+    "one_tx_per_utxo": {
+     "days_by_block_space_share": {
+      "10%": 1658.8,
+      "100%": 165.9,
+      "25%": 663.5
+     },
+     "fees_btc_by_feerate_sat_per_vb": {
+      "1": 238.9,
+      "10": 2388.6,
+      "50": 11943.2
+     },
+     "full_blocks": 23886.3,
+     "txs": 158692636,
+     "vbytes": 23886337195,
+     "weight_wu": 95545348780
+    },
+    "packed_to_400k_wu_lower_bound": {
+     "days_by_block_space_share": {
+      "10%": 1071.3,
+      "100%": 107.1,
+      "25%": 428.5
+     },
+     "fees_btc_by_feerate_sat_per_vb": {
+      "1": 154.3,
+      "10": 1542.6,
+      "50": 7713.2
+     },
+     "full_blocks": 15426.3,
+     "txs": 154325,
+     "vbytes": 15426313478,
+     "weight_wu": 61705253910
+    }
+   }
+  },
+  "snapshot_utxo_set_shares_published_by_mempool_space_report_at_892385": {
+   "inscription_related_p2tr_pct_of_inscription_related": 72.86,
+   "inscription_related_utxos_pct_of_set": 29.6,
+   "note": "published for 2025-04-14 only; not applied to today's counts",
+   "p2pk_value_pct": 8.7,
+   "p2tr_utxos_under_1000_sats_pct": 86,
+   "p2tr_value_pct": 0.75,
+   "utxos_under_1000_sats_pct": 49.1
+  },
+  "totals_by_signature_length": {
+   "max": {
+    "p2sh_as_2of3_multisig_illustrative": {
+     "one_tx_per_utxo": {
+      "days_by_block_space_share": {
+       "10%": 1728.1,
+       "100%": 172.8,
+       "25%": 691.3
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 248.9,
+       "10": 2488.5,
+       "50": 12442.6
+      },
+      "full_blocks": 24885.2,
+      "txs": 158692636,
+      "vbytes": 24885155890,
+      "weight_wu": 99540623559
+     },
+     "packed_to_400k_wu_lower_bound": {
+      "days_by_block_space_share": {
+       "10%": 1141.1,
+       "100%": 114.1,
+       "25%": 456.4
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 164.3,
+       "10": 1643.1,
+       "50": 8215.6
+      },
+      "full_blocks": 16431.2,
+      "txs": 164437,
+      "vbytes": 16431234993,
+      "weight_wu": 65724939969
+     }
+    },
+    "p2sh_as_p2wpkh": {
+     "one_tx_per_utxo": {
+      "days_by_block_space_share": {
+       "10%": 1568.3,
+       "100%": 156.8,
+       "25%": 627.3
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 225.8,
+       "10": 2258.4,
+       "50": 11292.0
+      },
+      "full_blocks": 22584.0,
+      "txs": 158692636,
+      "vbytes": 22584026809,
+      "weight_wu": 90336107235
+     },
+     "packed_to_400k_wu_lower_bound": {
+      "days_by_block_space_share": {
+       "10%": 980.8,
+       "100%": 98.1,
+       "25%": 392.3
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 141.2,
+       "10": 1412.3,
+       "50": 7061.6
+      },
+      "full_blocks": 14123.3,
+      "txs": 141334,
+      "vbytes": 14123288739,
+      "weight_wu": 56493154953
+     }
+    }
+   },
+   "min": {
+    "p2sh_as_2of3_multisig_illustrative": {
+     "one_tx_per_utxo": {
+      "days_by_block_space_share": {
+       "10%": 1714.7,
+       "100%": 171.5,
+       "25%": 685.9
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 246.9,
+       "10": 2469.2,
+       "50": 12345.9
+      },
+      "full_blocks": 24691.8,
+      "txs": 158692636,
+      "vbytes": 24691827765,
+      "weight_wu": 98767311058
+     },
+     "packed_to_400k_wu_lower_bound": {
+      "days_by_block_space_share": {
+       "10%": 1127.6,
+       "100%": 112.8,
+       "25%": 451.0
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 162.4,
+       "10": 1623.8,
+       "50": 8118.9
+      },
+      "full_blocks": 16237.8,
+      "txs": 162482,
+      "vbytes": 16237799129,
+      "weight_wu": 64951196516
+     }
+    },
+    "p2sh_as_p2wpkh": {
+     "one_tx_per_utxo": {
+      "days_by_block_space_share": {
+       "10%": 1559.2,
+       "100%": 155.9,
+       "25%": 623.7
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 224.5,
+       "10": 2245.2,
+       "50": 11225.9
+      },
+      "full_blocks": 22451.8,
+      "txs": 158692636,
+      "vbytes": 22451766042,
+      "weight_wu": 89807064166
+     },
+     "packed_to_400k_wu_lower_bound": {
+      "days_by_block_space_share": {
+       "10%": 971.6,
+       "100%": 97.2,
+       "25%": 388.6
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 139.9,
+       "10": 1399.1,
+       "50": 6995.5
+      },
+      "full_blocks": 13991.0,
+      "txs": 140006,
+      "vbytes": 13990954693,
+      "weight_wu": 55963818770
+     }
+    }
+   },
+   "typical": {
+    "p2sh_as_2of3_multisig_illustrative": {
+     "one_tx_per_utxo": {
+      "days_by_block_space_share": {
+       "10%": 1721.7,
+       "100%": 172.2,
+       "25%": 688.7
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 247.9,
+       "10": 2479.3,
+       "50": 12396.5
+      },
+      "full_blocks": 24793.1,
+      "txs": 158692636,
+      "vbytes": 24793079241,
+      "weight_wu": 99172316964
+     },
+     "packed_to_400k_wu_lower_bound": {
+      "days_by_block_space_share": {
+       "10%": 1134.7,
+       "100%": 113.5,
+       "25%": 453.9
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 163.4,
+       "10": 1633.9,
+       "50": 8169.6
+      },
+      "full_blocks": 16339.1,
+      "txs": 163495,
+      "vbytes": 16339106395,
+      "weight_wu": 65356425580
+     }
+    },
+    "p2sh_as_p2wpkh": {
+     "one_tx_per_utxo": {
+      "days_by_block_space_share": {
+       "10%": 1563.3,
+       "100%": 156.3,
+       "25%": 625.3
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 225.1,
+       "10": 2251.1,
+       "50": 11255.7
+      },
+      "full_blocks": 22511.4,
+      "txs": 158692636,
+      "vbytes": 22511380683,
+      "weight_wu": 90045522732
+     },
+     "packed_to_400k_wu_lower_bound": {
+      "days_by_block_space_share": {
+       "10%": 975.7,
+       "100%": 97.6,
+       "25%": 390.3
+      },
+      "fees_btc_by_feerate_sat_per_vb": {
+       "1": 140.5,
+       "10": 1405.1,
+       "50": 7025.3
+      },
+      "full_blocks": 14050.6,
+      "txs": 140562,
+      "vbytes": 14050600001,
+      "weight_wu": 56202400002
+     }
+    }
+   }
+  }
+ },
+ "generated_at": "2026-12-08T20:38:09Z",
  "label": "MODEL results and a validation of the model; scenario numbers are not observations",
  "method": "pq-migration-model/1.0",
  "module": "watam-pq-migration/1",
