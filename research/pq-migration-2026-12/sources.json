@@ -1,0 +1,223 @@
+{
+ "retrieved": "2026-12-08",
+ "note": "Each number was read by the researcher in the primary document (HTML text of the blog posts via curl; PDFs decoded with fips_extract.py, stdlib only). sha256 = hash of the retrieved bytes AT FETCH TIME. The Blockstream pages are dynamic (not byte-stable): their hash does not reproduce (an independent re-fetch gave a different hash for the searching-for-shrincs-parameters page); only the exact quoted strings below were verified present on 2026-12-08. FIPS PDFs, BIP text hashes are for static files.",
+ "documents": {
+  "bip360": {
+   "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+   "raw": "https://raw.githubusercontent.com/bitcoin/bips/master/bip-0360.mediawiki",
+   "status": "Draft, version 0.12.1",
+   "sha256": "d010d3ec60bc04a049960b62939433a75301c57d88c9e77ecc9a48f4fd0cafcd"
+  },
+  "blockstream_searching_shrincs": {
+   "url": "https://blog.blockstream.com/searching-for-shrincs-parameters",
+   "published": "2026-08-06",
+   "sha256": "6ebbea5e6400fc063f78a2913501c097bada4fd99e011b7f138a872164874e7d",
+   "sha256_meaning": "page hash at fetch time (page is dynamic); not claimed reproducible"
+  },
+  "blockstream_op_checkshrincs": {
+   "url": "https://blog.blockstream.com/op_checkshrincs-a-hash-based-signature-opcode-for-post-quantum-bitcoin",
+   "published": "2026-05-12",
+   "author": "Jonas Nick, Blockstream Research",
+   "sha256": "ad2b3fa2527df1b79c8454368a788c2f8d013a203b74ca0c5d6108084ca582fa",
+   "sha256_meaning": "page hash at fetch time (page is dynamic); not claimed reproducible"
+  },
+  "fips204": {
+   "url": "https://csrc.nist.gov/pubs/fips/204/final",
+   "pdf": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf",
+   "sha256": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b"
+  },
+  "fips205": {
+   "url": "https://csrc.nist.gov/pubs/fips/205/final",
+   "pdf": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.205.pdf",
+   "sha256": "8ef34228276f3386d23cb0da8c14592b8cfb0db3358016bba64df7a004f8d13d"
+  },
+  "bip342": {
+   "url": "https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki",
+   "raw": "https://raw.githubusercontent.com/bitcoin/bips/master/bip-0342.mediawiki",
+   "sha256": "29641340adec741b695be99ae3dc6e2fd025ea6566f9d6c2544ed5d47db4d822",
+   "section": "Specification, 'Stack element size limit'",
+   "quote": "The existing limit of maximum 520 bytes per stack element remains, both in the initial stack and in push opcodes."
+  }
+ },
+ "sizes": {
+  "schnorr_sig": {
+   "bytes": 64,
+   "doc": "blockstream_searching_shrincs",
+   "section": "What This Means for Post-Quantum Bitcoin",
+   "quote": "(64 bytes)",
+   "also": "BIP-340"
+  },
+  "slh_dsa_128s_sig": {
+   "bytes": 7856,
+   "doc": "fips205",
+   "section": "Table 2 (SLH-DSA parameter sets), row SLH-DSA-SHA2-128s, column sig bytes; also blockstream_searching_shrincs Requirements and Constraints: 'SLH-DSA-SHA2-128s signature (7,856 bytes)'"
+  },
+  "slh_dsa_128s_pk": {
+   "bytes": 32,
+   "doc": "fips205",
+   "section": "Table 2, row SLH-DSA-SHA2-128s, column pk bytes"
+  },
+  "shrincs_stateful_first": {
+   "bytes": 324,
+   "doc": "blockstream_searching_shrincs",
+   "section": "Introduction / Stateful Part",
+   "quote": "signatures start at 324 bytes and grow by roughly 16 bytes with each additional signature"
+  },
+  "shrincs_stateful_growth_per_extra_signature": {
+   "bytes": 16,
+   "doc": "blockstream_searching_shrincs",
+   "section": "Stateful Part",
+   "quote": "each subsequent signature is 16 bytes bigger"
+  },
+  "shrincs_compact": {
+   "bytes": 580,
+   "doc": "blockstream_op_checkshrincs",
+   "section": "SHRINCS",
+   "quote": "SHRINCS compact path (580-byte signatures): up to 3 TPS if every signature uses the compact path."
+  },
+  "shrincs_stateless_c1": {
+   "bytes": 5776,
+   "doc": "blockstream_searching_shrincs",
+   "section": "Results table, row 'Signature size, B', candidate C1",
+   "label": "candidate C1 of the parameter search (stateless hash-based), NOT the SHRINCS fallback"
+  },
+  "shrincs_optimized": {
+   "bytes": 3896,
+   "doc": "blockstream_op_checkshrincs",
+   "section": "Optimizing the Fallback Path",
+   "quote": "yields another ~13%, to 3,896 bytes (0.69 TPS)",
+   "label": "end of the opcode post's 'Optimizing the Fallback Path' optimization chain applied to SLH-DSA-style stateless signatures (2^40 budget); NOT the SHRINCS fallback"
+  },
+  "ml_dsa_44_sig": {
+   "bytes": 2420,
+   "doc": "fips204",
+   "section": "Table 2 (Sizes in bytes of keys and signatures of ML-DSA), page 16, row ML-DSA-44"
+  },
+  "ml_dsa_44_pk": {
+   "bytes": 1312,
+   "doc": "fips204",
+   "section": "Table 2, row ML-DSA-44, Public Key"
+  },
+  "ml_dsa_65_sig": {
+   "bytes": 3309,
+   "doc": "fips204",
+   "section": "Table 2, row ML-DSA-65"
+  },
+  "ml_dsa_65_pk": {
+   "bytes": 1952,
+   "doc": "fips204",
+   "section": "Table 2, row ML-DSA-65"
+  },
+  "shrincs_fallback_2_32": {
+   "bytes": 4336,
+   "doc": "blockstream_op_checkshrincs",
+   "section": "A Toy Proposal (also: Lightning channel updates)",
+   "quote": "signatures are ~580 bytes from a primary device, ~3,000 bytes from a backup device, and ~4,336 bytes from the fallback",
+   "budget": "2^32 signing budget for the stateless fallback (same section)"
+  }
+ },
+ "published_throughput_figures": {
+  "shape": {
+   "value": "2.27 inputs, 2.64 outputs",
+   "doc": "blockstream_op_checkshrincs",
+   "section": "Standard Candidates",
+   "quote": "All TPS numbers in this post assume an average Bitcoin transaction with 2.27 inputs and 2.64 outputs (the 90-day average on 2026-03-30, per transactionfee.info), packed into the current block size limit."
+  },
+  "schnorr": {
+   "tps": 6.5,
+   "quote": "Bitcoin could support 6.5 transactions per second at current average transaction shapes"
+  },
+  "slh_dsa": {
+   "tps": 0.36,
+   "sig_bytes_printed": 7872,
+   "note": "opcode post prints 7,872 B for SLH-DSA; searching post and FIPS 205 give 7,856 B for 128s (16 B difference unexplained here; not resolved)"
+  },
+  "ml_dsa_level3": {
+   "tps": "about half a transaction per second",
+   "quote": "Throughput collapses to about half a transaction per second (at NIST security level 3)"
+  },
+  "shrincs_compact": {
+   "tps": 3,
+   "quote": "up to 3 TPS if every signature uses the compact path"
+  },
+  "fallback_ladder": {
+   "5792": 0.48,
+   "5060": 0.54,
+   "4496": 0.6,
+   "3896": 0.69
+  }
+ },
+ "unresolved": {
+  "p2mr_leaf_pk_for_shrincs": "public key/commitment size of SHRINCS not read in the sources; 32 B assumed and labelled ASSUMPTION"
+ },
+ "prior_work": [
+  {
+   "title": "Downtime Required for Bitcoin Quantum-Safety",
+   "authors": "Pont, Kearney, Moyler, Perez-Delgado",
+   "url": "https://arxiv.org/abs/2410.16965",
+   "submitted": "2024-10-22",
+   "html_sha256_at_fetch": "314e71fda3e560cdd86c210f0949ccba32cc5b5e66b2a3575ff68ab70ccaac04",
+   "numbers": "186,676,874 UTXOs (June 2024), 17,020 UTXO upgrades per block, entire block used for the upgrade, one block per 10 minutes; per-input assumption (as read by the independent Auditor, relayed): segwit-style input of 235 WU (42 B non-witness x4 + 67 B witness), one tx holding all inputs, single output, zero per-tx overhead, non-tight lower bound (4,000,000/235 = 17,020 inputs per block): 1,828 hours (76 days) lower bound; Table 1: 25% bandwidth 304.66 days, 50% 152.33, 75% 101.55, 100% 76.16 (ECDSA-based UTXOs)",
+   "quote": "we arrive at 1,828 hours (76 days)",
+   "scope": "entire UTXO set, not P2PK only",
+   "figures": {
+    "utxos": 186676874,
+    "upgrades_per_block": 17020,
+    "days_lower_bound": 76.16,
+    "days_at_25pct_bandwidth": 304.66,
+    "input_wu": 235,
+    "nonwitness_bytes": 42,
+    "witness_bytes": 67
+   }
+  },
+  {
+   "title": "Protecting Quantum Procrastinators with Signature Lifting",
+   "authors": "Sattath, Wyborski",
+   "url": "https://arxiv.org/abs/2303.06754",
+   "submitted": "2023-03-12 (v1), revised 2024-07-23 (v2)",
+   "html_sha256_at_fetch": "60a01e38292cc381ed45f3b96344373d5689cce05fdce3a8152ede21c5645823",
+   "numbers": "about 85 million UTXOs, 1 MB blocks, 10-minute delay: 'migrating every single [UTXO] to a post-quantum address would require about five months'",
+   "scope": "entire UTXO set (2022-era count)",
+   "figures": {
+    "utxos_million": 85,
+    "block_mb": 1,
+    "block_interval_minutes": 10
+   }
+  },
+  {
+   "title": "Chaincode Labs sizes up the quantum threat to Bitcoin (Forklog article about the Chaincode Labs report, May 2025)",
+   "url": "https://forklog.com/en/chaincode-labs-sizes-up-the-quantum-threat-to-bitcoin/",
+   "date": "2025-06-11",
+   "numbers": "'migrating all UTXOs to quantum-resistant addresses would take 76 to 568 days' depending on available block space",
+   "status": "SECONDHAND: the original report (chaincode.com/bitcoin-post-quantum.pdf) was downloaded but not read; only the article was read",
+   "figures": {
+    "days_low": 76,
+    "days_high": 568
+   }
+  }
+ ],
+ "constants": {
+  "block_weight_wu": 4000000,
+  "block_interval_seconds": 600,
+  "blocks_per_day": 144,
+  "tapscript_stack_element_limit_bytes": 520,
+  "standard_tx_weight_limit_wu": 400000,
+  "ledger_first_block": 0,
+  "ledger_last_block": 277999,
+  "p2mr_depth1_witness_bytes": 135,
+  "p2tr_keypath_witness_bytes": 66,
+  "blockstream_avg_inputs": 2.27,
+  "blockstream_avg_outputs": 2.64,
+  "share_full_pct": 100,
+  "share_quarter_pct": 25,
+  "share_tenth_pct": 10,
+  "feerate_low_sat_vb": 1,
+  "feerate_mid_sat_vb": 10,
+  "feerate_high_sat_vb": 50,
+  "small_sample_threshold": 30,
+  "weight_factor_nonwitness": 4,
+  "vsize_divisor": 4,
+  "assumed_commitment_bytes": 32,
+  "printed_slh_dsa_bytes_opcode_post": 7872
+ }
+}

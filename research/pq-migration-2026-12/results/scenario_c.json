@@ -1,0 +1,100 @@
+{
+ "label": "MODEL cross-check vs Blockstream published figures",
+ "method": "fractional average shape: weight = 42 + 2.27*(164 + witness) + 2.64*172; witness = count + length prefix + signature [+ public key]",
+ "note": "Layouts are inferred by reproduction: the posts state only the 2.27/2.64 shape, not the witness layout.",
+ "rows": [
+  {
+   "figure": "Schnorr key path",
+   "key": "schnorr_key_path",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 6.5,
+   "sig_bytes": 64,
+   "tolerance_used": 0.05,
+   "tps_blockstream_assumptions_sig_in_witness": 6.548,
+   "tps_our_p2mr_layout": 5.675
+  },
+  {
+   "figure": "SLH-DSA 2^64 budget (7,872 B as printed in the opcode post)",
+   "key": "slh-dsa_264_budget",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 0.36,
+   "sig_bytes": 7872,
+   "tolerance_used": 0.005,
+   "tps_blockstream_assumptions_sig_in_witness": 0.356,
+   "tps_our_p2mr_layout": 0.353
+  },
+  {
+   "figure": "SLH-DSA budget 2^40 (5,792 B)",
+   "key": "slh-dsa_budget_240",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 0.48,
+   "sig_bytes": 5792,
+   "tolerance_used": 0.005,
+   "tps_blockstream_assumptions_sig_in_witness": 0.475,
+   "tps_our_p2mr_layout": 0.47
+  },
+  {
+   "figure": "SPHINCS+ drop-in optimizations (5,060 B)",
+   "key": "sphincsplus_drop-in_optimizations",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 0.54,
+   "sig_bytes": 5060,
+   "tolerance_used": 0.005,
+   "tps_blockstream_assumptions_sig_in_witness": 0.539,
+   "tps_our_p2mr_layout": 0.532
+  },
+  {
+   "figure": "further optimization (4,496 B)",
+   "key": "further_optimization",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 0.6,
+   "sig_bytes": 4496,
+   "tolerance_used": 0.005,
+   "tps_blockstream_assumptions_sig_in_witness": 0.602,
+   "tps_our_p2mr_layout": 0.593
+  },
+  {
+   "figure": "optimized stateless SLH-DSA-style chain end (3,896 B)",
+   "key": "optimized_stateless_slh-dsa-style_chain_end",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 0.69,
+   "sig_bytes": 3896,
+   "tolerance_used": 0.005,
+   "tps_blockstream_assumptions_sig_in_witness": 0.686,
+   "tps_our_p2mr_layout": 0.675
+  },
+  {
+   "figure": "SHRINCS compact path (580 B)",
+   "key": "shrincs_compact_path",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 0,
+   "published_tps": 3.0,
+   "sig_bytes": 580,
+   "tolerance_used": 0.05,
+   "tps_blockstream_assumptions_sig_in_witness": 3.039,
+   "tps_our_p2mr_layout": 2.836
+  },
+  {
+   "figure": "ML-DSA level 3 (ML-DSA-65: 3,309 B sig)",
+   "key": "ml-dsa_level_3",
+   "matches_within_published_rounding": true,
+   "pk_bytes_in_witness_if_any": 1952,
+   "published_tps": 0.5,
+   "sig_bytes": 3309,
+   "tolerance_used": 0.05,
+   "tps_blockstream_assumptions_sig_in_witness": 0.52,
+   "tps_our_p2mr_layout": 0.516
+  }
+ ],
+ "tx_shape": {
+  "avg_inputs": 2.27,
+  "avg_outputs": 2.64,
+  "source": "op_checkshrincs post, Standard Candidates"
+ }
+}
