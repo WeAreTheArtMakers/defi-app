@@ -57,7 +57,7 @@
 <tr><td>First detected deviation (&gt; 2%)</td><td class="num">20 Nov 19:00–19:15</td></tr>
 <tr><td>First quarter ≥ 5%</td><td class="num">20 Nov 21:00</td></tr>
 <tr><td>Episode ≥ 5% (48 of its 53 quarters; longest continuous runs 5 h 30 min and 5 h)</td><td class="num">20 Nov 21:00 → 21 Nov 10:15 (13 h 15 min)</td></tr>
-<tr><td>Maximum divergence: single trade / 15-min VWAP</td><td class="num">−70.7% at 08:00:43 / −64.2% at 08:15</td></tr>
+<tr><td>Maximum divergence: single trade / 15-min VWAP</td><td class="num">−70.7% at 08:00:43 / −64.1% at 08:15 <em>(−64.148% unrounded, shown to one decimal; Corrected 8 Dec 2026.)</em></td></tr>
 <tr><td>Initial recovery (first quarter back under 5% after the low)</td><td class="num">21 Nov 10:15</td></tr>
 <tr><td>Sustained normalisation (within 2% for two hours, 15-min OHLC)</td><td class="num">21 Nov 15:45 (20 h 45 min after the first deviation)</td></tr>
       </tbody></table></div>
@@ -70,7 +70,7 @@
         <li><b>21 Nov 09:45–10:15</b> — CAD prices snap back toward the USD-equivalent level; under 5% from 10:15, within 2% for two hours from <b>15:45</b>.</li>
       </ul>
       <h2 id="pairs">Every Kraken CAD market, and the USD markets beside them</h2>
-      <p>Reference = median trade 20 Nov 18:00–19:00 UTC, except XDC/CAD: it had no trade in that hour, so its reference is the median of the first 20 trades of the window (from 19:04 UTC), a price from the first minutes of the event. <em>(Corrected 7 Dec 2026.)</em> Lowest executed trade in the window. "Below 90%" = trades under 90% of the reference.</p>
+      <p>Reference = median trade 20 Nov 18:00–19:00 UTC, except XDC/CAD: it had no trade in that hour, so its reference is the median of the first 20 trades of the window (from 19:04 UTC), a price from the first minutes of the event. <em>(Corrected 7 Dec 2026.)</em> Lowest executed trade in the window. "Below 90%" = trades under 90% of the reference. The BTC/CAD reference hour contains the first execution cluster (18:27:02, 8.3333 BTC, 52 fills), which is also counted among the 29 event clusters. The BTC/CAD reference is 84,200 with all 393 trades and still 84,200 without that cluster (341 trades); the median of only the 146 trades before 18:27:02 is 84,332.5, 0.16% higher. The method is unchanged. <em>(Corrected 8 Dec 2026.)</em></p>
       <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table class="tbl"><thead><tr><th>Market</th><th>Kraken pair</th><th class="num">Reference</th><th class="num">Low</th><th class="num">Low at (UTC)</th><th class="num">Deviation</th><th class="num">Trades</th><th class="num">Below 90%</th></tr></thead><tbody>
 <tr><td>BTC/CAD</td><td><code>XXBTZCAD</code></td><td class="num">84,200.00</td><td class="num">24,250.00</td><td class="num"><span class="ts">11/21 08:00:43</span></td><td class="num">-71.2%</td><td class="num">24,564</td><td class="num">20,841</td></tr>
 <tr><td>USD/CAD</td><td><code>ZUSDZCAD</code></td><td class="num">1.4303</td><td class="num">0.30001</td><td class="num"><span class="ts">11/21 08:12:15</span></td><td class="num">-79.0%</td><td class="num">41,193</td><td class="num">29,844</td></tr>
