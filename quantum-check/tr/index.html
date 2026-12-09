@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quantum Exposure Check: Bitcoin veya Ethereum adresinizin açık anahtarı zincirde mi? | WATAM Intelligence</title>
+<meta name="description" content="Ücretsiz, tarayıcınızda: bir Bitcoin veya Ethereum adresinin açık anahtarını zincirde zaten gösterip göstermediğini, bunun kuantum riski için ne anlama geldiğini ve ne yapılacağını görün. Kayıt yok; adres WATAM'a hiç ulaşmaz.">
+<link rel="canonical" href="https://defi.wearetheartmakers.com/quantum-check/tr/">
+<link rel="alternate" hreflang="en" href="https://defi.wearetheartmakers.com/quantum-check/">
+<link rel="alternate" hreflang="tr" href="https://defi.wearetheartmakers.com/quantum-check/tr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="WATAM DeFi Intelligence">
+<meta property="og:url" content="https://defi.wearetheartmakers.com/quantum-check/tr/">
+<meta property="og:title" content="Kuantum korkusu mu? Kontrol edin, panik yapmayın. Adresinizin açık anahtarı zincirde mi?">
+<meta property="og:description" content="Ücretsiz, tarayıcınızda: bir Bitcoin veya Ethereum adresinin açık anahtarını zincirde zaten gösterip göstermediğini, bunun kuantum riski için ne anlama geldiğini ve ne yapılacağını görün. Kayıt yok; adres WATAM'a hiç ulaşmaz.">
+<meta property="og:image" content="https://defi.wearetheartmakers.com/quantum-check/og-quantum-check.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://defi.wearetheartmakers.com/quantum-check/og-quantum-check.png">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Quantum Exposure Check", "url": "https://defi.wearetheartmakers.com/quantum-check/tr/", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": "tr", "publisher": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "description": "Ücretsiz, tarayıcınızda: bir Bitcoin veya Ethereum adresinin açık anahtarını zincirde zaten gösterip göstermediğini, bunun kuantum riski için ne anlama geldiğini ve ne yapılacağını görün. Kayıt yok; adres WATAM'a hiç ulaşmaz."}</script>
+<style>
+.qc{--qa:#38d3f0;--qb:#5b8cff;--qw:#f2b45e;--qok:#4fd18b}
+.qc-hero{background:radial-gradient(1200px 500px at 80% -10%,rgba(91,140,255,.18),transparent 60%),#0b0d12;color:#e8ebf2;border-bottom:1px solid #1a1e29}
+.qc-hero .wrap{padding-top:56px;padding-bottom:48px}
+.qc-k{color:var(--qw);font-weight:700;letter-spacing:.16em;font-size:13px;text-transform:uppercase;margin:0 0 14px}
+.qc-hero h1{font:800 clamp(36px,6.2vw,76px)/1 var(--display);letter-spacing:-.02em;margin:0 0 16px;max-width:16ch;color:#fff}
+.qc-hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--qa),var(--qb));-webkit-background-clip:text;background-clip:text;color:transparent}
+.qc-sub{font-size:clamp(17px,1.6vw,20px);color:#b5bccb;max-width:60ch;margin:0 0 26px}
+.qc-box{max-width:860px;border:1px solid #2b3142;border-radius:18px;padding:18px;background:rgba(18,21,29,.85)}
+.qc-form{display:flex;gap:10px;flex-wrap:wrap}
+.qc-in{flex:1 1 420px;min-width:0;min-height:56px;font:600 17px ui-monospace,SFMono-Regular,Menlo,monospace;padding:12px 16px;border-radius:12px;border:1px solid #2b3142;background:#0b0d12;color:#fff}
+.qc-in:focus{outline:2px solid var(--qa);outline-offset:2px}
+.qc-go{min-height:56px;padding:0 26px;border-radius:12px;border:0;background:var(--qa);color:#04121a;font:800 17px var(--display);cursor:pointer}
+.qc-go[disabled]{opacity:.6;cursor:wait}
+.qc-ex{margin:10px 0 0;font-size:13.5px;color:#8b93a6}.qc-ex button{font:inherit;background:none;border:0;color:var(--qa);cursor:pointer;padding:0;text-decoration:underline}
+.qc-priv{margin:10px 0 0;font-size:12.5px;color:#8b93a6}
+.qc-res{margin-top:16px}
+.qc-card{border-radius:14px;padding:18px;border:1px solid #2b3142;background:#0f131b}
+.qc-card.warn{border-color:rgba(242,180,94,.65)}.qc-card.ok{border-color:rgba(79,209,139,.55)}.qc-card.info{border-color:rgba(91,140,255,.55)}
+.qc-card h3{margin:0 0 6px;font-size:22px;color:#fff}.qc-card .tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin:0 0 8px}
+.qc-card.warn .tag{color:var(--qw)}.qc-card.ok .tag{color:var(--qok)}.qc-card.info .tag{color:var(--qb)}
+.qc-card p{margin:0 0 8px;color:#c5cbd8;font-size:15.5px}.qc-card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0;font-size:14.5px}
+.qc-card dt{color:#8b93a6}.qc-card dd{margin:0;color:#e8ebf2;word-break:break-all}
+.qc-card .do{border-top:1px solid #222838;margin-top:10px;padding-top:10px}
+.qc-sec{padding:60px 0;border-bottom:1px solid var(--line-soft)}.qc-sec.alt{background:var(--bg-2)}.qc-sec h2{margin-top:0}
+.qc-grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.qc-grid{grid-template-columns:repeat(3,1fr)}}
+.qc-c{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--surface)}.qc-c h3{margin:0 0 8px}.qc-c p{margin:0 0 8px;color:var(--ink-2);font-size:15.5px}
+.qc-biz{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.qc-biz{grid-template-columns:1.2fr .8fr}}
+.qc-offer{border:2px solid rgba(56,211,240,.55);border-radius:16px;padding:22px;background:var(--surface)}
+.qc-offer .pr{display:flex;align-items:baseline;gap:10px;margin:6px 0 12px}.qc-offer .pr s{color:var(--ink-3)}.qc-offer .pr strong{font:800 44px/1 var(--display);color:var(--qw)}
+main.qc{padding-top:0;margin-top:0}.qc-hero{margin:0}
+@media(max-width:560px){.qc-card dl{grid-template-columns:1fr;gap:0 0}.qc-card dd{margin:0 0 6px}.qc-go{flex:1 1 100%}}
+.qc-faq details{border-top:1px solid var(--line);padding:14px 0}.qc-faq summary{cursor:pointer;font-weight:600}.qc-faq p{color:var(--ink-2);margin:10px 0 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="top"><div class="in"><a class="brand" href="/" aria-label="WATAM DeFi Intelligence"><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg1)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg></a><nav class="main dk" aria-label="Main"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/" aria-current="page">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav><details class="menu"><summary>Menu</summary><nav class="main" aria-label="Menu"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/" aria-current="page">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav></details><a class="btn primary signin" href="https://app.wearetheartmakers.com/login">Sign in</a></div></header>
+<main id="main" class="qc" lang="tr">
+  <section class="qc-hero" aria-labelledby="qc-h">
+    <div class="wrap">
+      <p style="margin:0 0 10px"><a href="../" hreflang="en" lang="en" style="color:#8fd8ee">English</a></p>
+      <p class="qc-k">Ücretsiz · Bitcoin &amp; Ethereum · tarayıcınızda</p>
+      <h1 id="qc-h">Kuantum korkusu mu? <em>Kontrol edin, panik yapmayın.</em></h1>
+      <p class="qc-sub">Bir kripto anahtarına kuantum saldırısı için açık anahtarın bilinmesi gerekir. Bir adres yapıştırın; iki saniyede o anahtarın zincirde zaten görünüp görünmediğini ve ne yapılacağını görün.</p>
+      <div class="qc-box">
+        <form id="qcForm" class="qc-form" autocomplete="off">
+          <label for="qcIn" class="visually-hidden" style="position:absolute;left:-9999px">Bitcoin veya Ethereum adresi</label>
+          <input id="qcIn" class="qc-in" spellcheck="false" placeholder="bc1q…, 1…, 3…, bc1p… veya 0x…" inputmode="text">
+          <button id="qcGo" class="qc-go" type="submit">Kontrol et</button>
+        </form>
+        <p class="qc-ex">Herkese açık bir adres deneyin: <button type="button" data-ex="12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX">1. blok ödül anahtarı (12c6DS…)</button> · <button type="button" data-ex="34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo">büyük, herkese açık bir Bitcoin çoklu imzası (34xp4…)</button> · <button type="button" data-ex="0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045">vitalik.eth</button></p>
+        <div id="qcRes" class="qc-res" aria-live="polite"></div>
+        <p class="qc-priv">Adresiniz tarayıcınızdan doğrudan mempool.space'e (Bitcoin) veya publicnode.com'a (Ethereum) gider. WATAM onu hiç almaz; yalnızca bir kontrol yapıldığını sayarız. Özel anahtarınızı veya kurtarma cümlenizi asla yapıştırmayın.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="qc-sec" aria-labelledby="why-h">
+    <div class="wrap">
+      <h2 id="why-h">"Açıkta" ne demek? Üç durum</h2>
+      <div class="qc-grid">
+        <article class="qc-c"><h3>Anahtar gizli</h3><p>Çoğu Bitcoin adresi (1…, 3…, bc1q…) harcama yapana kadar anahtarın yalnızca özetini (hash) gösterir. Bir kuantum saldırganının anahtarı, harcamanız ile onaylanması arasındaki dakikalar içinde kırması gerekir; bu çok daha zor bir iştir.</p></article>
+        <article class="qc-c"><h3>Anahtar zincirde</h3><p>Daha önce harcama yapmış bir adres, her Taproot (bc1p…) çıktısı ve işlem göndermiş her Ethereum hesabı. Yeterince büyük bir kuantum bilgisayar var olursa, orada bırakılan coinler acele edilmeden hedef alınabilir.</p></article>
+        <article class="qc-c"><h3>Hiç adres yok</h3><p>2009–2010 madencilik ödüllerinin çoğunda kullanılan pay-to-public-key çıktıları anahtarın kendisini çıktıya koyar ve adresleri yoktur; bu yüzden mempool.space gibi Esplora tabanlı gezginler onları bir adresin altında listelemez. Güncel tartışmanın konusu olan coinler bunlardır ve yukarıdaki kontrol onları WATAM P2PK Ledger üzerinden bulur.</p></article>
+      </div>
+      <div class="qc-c" style="margin-top:18px;border-color:rgba(242,180,94,.55)"><h3>WATAM P2PK Ledger</h3><p>Her erken dönem Bitcoin bloğunu okuduk ve her pay-to-public-key çıktısını, anahtarının sahip olacağı adrese göre; değeri ve hareket edip etmediğiyle birlikte dizinledik. Yukarıya eski tür (1…) bir adres yapıştırırsanız kontrol bu coinleri de kapsar.</p><p id="qcLedger" style="color:var(--ink)">Ledger yükleniyor…</p><p class="small" style="margin:10px 0 0;max-width:760px;color:#f1d6a8">Düzeltme, 7 Aralık 2026: harcanmamış rakamlar artık 4 Aralık 2026'dan sonra bulunan harcamaları da düşüyor; bunların her biri Movement Watch tarafından blok blok doğrulandı. O zamana kadar, Aralık 2026 dalgasında harcanmış 197 çıktı (9.850 BTC) hâlâ harcanmamış sayılıyordu; çünkü ledger'ın harcanma durumu en son 4 Aralık 2026'da okunmuştu.</p><p class="small" style="color:var(--ink-3)">Kaynak: mempool.space (Esplora API), blockchain.info ile çapraz kontrol edilir; WATAM'ın kendi düğümü değildir. <a href="/bitcoin-observatory/data/evidence.json">Kanıt (JSON)</a> · <a href="/bitcoin-observatory/">Bitcoin Cryptographic Observatory</a> (sayfa İngilizcedir).</p></div>
+      <p class="small" style="margin-top:16px;color:var(--ink-3)">secp256k1'i (Bitcoin ve Ethereum anahtarlarının arkasındaki eğri) kırabilecek bir kuantum bilgisayarın var olduğu kamuya açık olarak bilinmiyor. NIST'in geçiş rehberi (IR 8547) ECDSA'yı 2030'dan sonra kullanımdan kaldırır, 2035'ten sonra yasaklar. Bu sayfa zincirde ne olduğunu söyler; yatırım veya güvenlik tavsiyesi değildir.</p>
+    </div>
+  </section>
+
+  <section class="qc-sec alt" aria-labelledby="biz-h">
+    <div class="wrap qc-biz">
+      <div>
+        <h2 id="biz-h">Protokoller, hazineler ve token ekipleri için: kullanıcılarınız soruyor</h2>
+        <p class="intro">Bir token için soru tek bir cüzdan değildir. Yükseltebilen, basabilen, durdurabilen veya fiyat kaynağını başka yere yönlendirebilen her anahtar, her yolun kaç anahtar gerektirdiği, kullanıcıların zincir üzerinde ne kadar uyarı aldığı ve arzın ne kadarının gerçek çıkış derinliğine kıyasla açıkta duran, hareketsiz adreslerde durduğudur.</p>
+        <p>Bunu zincirden, sabitlenmiş bir blokta haritalıyoruz; topluluğunuzun, borç vereninizin veya borsanızın yeniden kontrol edebileceği tek bir kanıt dosyasıyla. 17 Ethereum tokeni için ücretsiz deneyin: <a href="/cyber-week/#find">Key Check</a> (sayfa İngilizcedir) her birinin kaç kontrol yolu olduğunu ve kaçının zincir üzerinde uyarısız çalıştığını gösterir.</p>
+        <p class="small"><a href="/research/key-exposure-index/">Yöntem: Key Exposure Index</a> · <a href="/cyber-week/sample-AAVE-key-risk-report.pdf">Örnek rapor: AAVE (PDF)</a> (İngilizce)</p>
+      </div>
+      <aside class="qc-offer" aria-labelledby="of-h">
+        <h3 id="of-h" style="margin:0">Key Risk &amp; Quantum Readiness Report</h3>
+        <div class="pr" data-cw><s>$750</s><strong>$149</strong></div>
+        <p class="small" data-cw style="margin:0 0 12px;color:var(--ink-3)">Cyber Week fiyatı 18 Aralık 2026, 23:59 İstanbul saatine kadar.</p>
+        <p style="color:var(--ink-2);font-size:15px">Tek token, 2 iş günü içinde PDF + kanıt dosyası, USDC veya USDT ile ödeme, görüşme yok.</p>
+        <a class="btn primary" href="/cyber-week/#find">Token'ınızı bulun</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="qc-sec" aria-labelledby="faq-h">
+    <div class="wrap qc-faq">
+      <h2 id="faq-h">Sorular</h2>
+      <details><summary>Kuantum bilgisayarlar yüzünden satmalı mıyım?</summary><p>Bu sayfa yatırım tavsiyesi vermez. Gösterdiği şey daha dar ve doğrulanabilir: bir anahtarın zaten açık olup olmadığı. Uzun vadeli coinleri hiç harcama yapmamış yeni bir adrese taşımak, fiyatlar hakkında bir görüş gerektirmeyen ucuz bir adımdır.</p></details>
+      <details><summary>Hiç harcama yapmamış bir Taproot adresi neden açıkta görünüyor?</summary><p>Taproot çıktıları, anahtarın özetini değil (ayarlanmış) açık anahtarın kendisini içerir. Bu tasarımının bir parçasıdır ve Bitcoin kuantum sonrası önerilerinin yeni çıktı türlerini tartışmasının nedenlerinden biridir.</p></details>
+      <details><summary>Neredeyse her Ethereum hesabı neden "açıkta"?</summary><p>Her Ethereum işlemi, açık anahtarın geri çıkarılabildiği bir imza taşır. Ethereum'un yolu, hesapların imza şemasını değiştirebilmesine izin vermek (hesap soyutlaması); o zamana kadar, imzacıları değiştirilebilen akıllı hesaplar büyük varlıklar için pratik seçenektir.</p></details>
+      <details><summary>Adresimi saklıyor musunuz?</summary><p>Hayır. Kontrol tarayıcınızda çalışır ve herkese açık veri kaynaklarına doğrudan sorar. Çerezsiz sayacımız yalnızca bir Bitcoin veya Ethereum kontrolü yapıldığını kaydeder, adresi asla.</p></details>
+    </div>
+  </section>
+<style>.xr{padding:40px 0 48px;border-top:1px solid var(--line-soft,#232838)}.xr h2{margin:0 0 14px;font-size:22px}.xr .g{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.xr a.c{display:block;border:1px solid var(--line,#2b3142);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink,inherit);background:var(--bg-2,transparent);transition:border-color .15s}.xr a.c:hover,.xr a.c:focus-visible{border-color:#38d3f0}.xr .t{font-size:11px;font-weight:800;letter-spacing:.12em;color:#38d3f0}.xr b{display:block;margin:4px 0;font-size:16px}.xr span.l{color:var(--ink-2,#8b93a6);font-size:14px;line-height:1.4}</style><section class="xr" aria-label="Keşfetmeye devam edin"><div class="wrap"><h2>Keşfetmeye devam edin</h2><div class="g"><a class="c" href="/research/binance-pq-migration-2026-12/"><span class="t">NEW</span><b>Binance'in soğuk cüzdan göçü</b><span class="l">Binance soğuk cüzdanlarını yeni adreslere taşıyacağını açıkladı. Zincir ne gösteriyor, tek bir blokta. (İngilizce)</span></a><a class="c" href="/research/treasury-quantum-2026-12/"><span class="t">NEW</span><b>Yayınlanan Bitcoin rezervleri</b><span class="l">Twenty One Capital ve El Salvador rezerv adreslerini yayınlıyor. Anahtarlar hâlâ gizli mi? (İngilizce)</span></a><a class="c" href="/research/liquidation-cascade-2026-12-04/"><span class="t">NEW</span><b>Araştırma: 4 Aralık likidasyon dalgası</b><span class="l">Dalga sırasında borsa emir defterleri ve zincir üstü havuzlar ne tuttu (İngilizce).</span></a><a class="c" href="/research/exchange-reserve-exposure-2026-12/tr/"><span class="t">NEW</span><b>Borsa rezervleri: kuantum açığı</b><span class="l">Borsalardaki Bitcoin'in ne kadarının açık anahtarı zincirde? 51 borsa, her adres.</span></a><a class="c" href="/research/p2pk-wave-2026-12/tr/"><span class="t">DATA</span><b>Araştırma: Aralık 2026 dalgası</b><span class="l">Aralık 2026’da yüzlerce 2009–2010 coini taşındı. Nereye gittiler?</span></a><a class="c" href="/research/p2pk-wave-2026-12/forensics/tr/"><span class="t">DATA</span><b>Zincirler Arası Adli Analiz</b><span class="l">2009–2010 coinlerini kim, neyle taşıdı? Anahtarlar, imzalar, çatal kopyaları.</span></a><a class="c" href="/bitcoin-observatory/"><span class="t">LIVE</span><b>Bitcoin Observatory</b><span class="l">2009'dan bu yana tüm erken dönem coinler, canlı ve blok blok.</span></a><a class="c" href="https://t.me/watam_intelligenceBot?start=trial" rel="noopener"><span class="t">TRY</span><b>Hareket alarmı, 7 gün ücretsiz</b><span class="l">Bir sonraki erken dönem coin hareketi, gerçekleştiği blokta Telegram'ınızda.</span></a><a class="c" href="/quantum-readiness/"><span class="t">USD 490</span><b>Kuantum Hazırlık Değerlendirmesi</b><span class="l">Tüm hazineniz: açık anahtarlar, imzacılar, önce neyin taşınacağı. 490 USD.</span></a><a class="c" href="/press/tr/"><span class="t">PRESS</span><b>Basın bültenleri</b><span class="l">Sade dilde aylık bültenler, grafikler ve medya kiti.</span></a></div></div></section>
+</main>
+<script>
+(function(){
+  var f=document.getElementById("qcForm"), inp=document.getElementById("qcIn"), out=document.getElementById("qcRes"), go=document.getElementById("qcGo");
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+  function n(x,d){return Number(x).toLocaleString("tr-TR",{maximumFractionDigits:d})}
+  function card(cls,tag,h,body){out.innerHTML='<div class="qc-card '+cls+'" role="status"><span class="tag">'+tag+'</span><h3>'+h+'</h3>'+body+'</div>'}
+  var DO_BTC='<div class="do"><p><b>Sakin kalarak ne yapmalı:</b> uzun vadeli tuttuğunuz coinleri hiç harcama yapmamış yeni bir adrese (modern bir cüzdanın yeni alma adresi) gönderin ve adresleri yeniden kullanmayın. Hiç açığa çıkmamış bir anahtar, siz harcayana kadar bir özetle (hash) korunur.</p></div>';
+  var B2B='<p style="font-size:14px;margin-top:8px">Bir şirket, fon veya DAO için adres mi kontrol ediyorsunuz? <a href="/quantum-readiness/">Quantum Exposure Assessment en fazla 25 Bitcoin ve Ethereum adresini okur ve kanıt dosyası verir (490 USD; sayfa İngilizcedir)</a>. Bir protokol ya da token mı işletiyorsunuz? <a href="/cyber-week/#find">Kontrol yollarından hangilerinin tek ECDSA anahtarıyla çalıştığını ücretsiz görün (sayfa İngilizcedir)</a>.</p>';
+  function btcType(a){if(/^bc1p/.test(a))return["Taproot (P2TR)","tr"];if(/^bc1q/.test(a))return a.length>50?["SegWit betiği (P2WSH)","sh"]:["SegWit (P2WPKH)","pk"];if(a[0]==="1")return["Eski tür (P2PKH)","pk"];return["Betik özeti (P2SH)","sh"]}
+  async function btc(a){
+    var lp=a[0]==="1"?ledger(a):Promise.resolve(null);
+    var r=await fetch("https://mempool.space/api/address/"+a,{credentials:"omit",referrerPolicy:"no-referrer"});
+    if(!r.ok)throw new Error("mempool.space şu yanıtı verdi: "+r.status);
+    var d=await r.json(), c=d.chain_stats, m=d.mempool_stats, L=await lp;
+    var bal=(c.funded_txo_sum-c.spent_txo_sum+m.funded_txo_sum-m.spent_txo_sum)/1e8, rec=c.funded_txo_count+m.funded_txo_count, sp=c.spent_txo_count+m.spent_txo_count;
+    var t=btcType(a), dl='<dl><dt>Adres</dt><dd>'+esc(a)+'</dd><dt>Tür</dt><dd>'+t[0]+'</dd><dt>Adresin altında listelenen bakiye</dt><dd>'+n(bal,8)+' BTC</dd><dt>Alınan / harcanan çıktılar</dt><dd>'+n(rec,0)+' / '+n(sp,0)+'</dd></dl>';
+    var src='<p style="font-size:12.5px;color:#8b93a6">mempool.space\'ten canlı okundu: '+new Date().toISOString().slice(0,16).replace("T"," ")+' UTC.</p>';
+    if(L&&L.rows.length){
+      var u=L.rows.filter(function(x){return x[4]==="unspent"}), ub=(L.uns!=null?L.uns:u.reduce(function(s,x){return s+x[3]},0))/1e8, first=L.rows.reduce(function(m,x){return x[0]<m[0]?x:m},L.rows[0]);
+      if(L.n!=null&&L.n>L.rows.length){L.rows.total=L.n}
+      var lst='<ul style="margin:6px 0 8px;padding-left:18px;font-size:14px;color:#c5cbd8">'+L.rows.slice(0,8).map(function(x){return '<li>Blok '+n(x[0],0)+(x[7]?' madencilik ödülü':'')+': '+n(x[3]/1e8,8)+' BTC, '+(x[4]==="unspent"?'<b>harcanmamış</b>':(x[4]==='spent'?'harcanmış':x[4])+(x[5]?', blok '+n(x[5],0):''))+' <a href="https://mempool.space/tx/'+x[1]+'" rel="noopener" style="font-size:12px">tx</a></li>'}).join("")+(L.rows.length>8?'<li>… ve '+(L.rows.length-8)+' tane daha</li>':'')+'</ul>';
+      return card(ub>0?"warn":"info","Açık anahtar "+n(first[0],0)+". bloktan beri zincirde","WATAM P2PK Ledger'da bulundu: mempool.space'in bu adresin altında listelemediği coinler.",dl+'<p>Bu anahtar ayrıca <b>'+(L.n||L.rows.length).toLocaleString("tr-TR")+' pay-to-public-key çıktısı</b> aldı: açık anahtarın kendisini zincire koyan '+(L.rows.length>1?'çıktılar':'bir çıktı')+'; mempool.space gibi Esplora tabanlı gezginler bunları bu adresin altında listelemez. '+(ub>0?(L.rows.length>1?'<b>'+n(ub,8)+' BTC</b>, '+(u.length>1?u.length+' tanesinde':'bir tanesinde'):'<b>'+n(ub,8)+' BTC</b>')+' hâlâ harcanmamış (bu adresin kendi bakiyesinin parçası değildir).':(L.rows.length>1?'Hepsi':'Bu çıktı')+' harcanmış.')+'</p>'+lst+'<p style="font-size:12.5px;color:#8b93a6">WATAM P2PK Ledger, 0 ile '+n(L.s.coverage.blocks[1],0)+' arası bloklar ('+L.s.coverage.last_block_time.slice(0,10)+' tarihine kadar), harcanma durumu '+L.s.generated_at.slice(0,10)+' tarihinde okundu. <a href="/bitcoin-observatory/#lookup">Anahtarı Observatory\'de çözün</a> (sayfa İngilizcedir).</p>'+DO_BTC+src);
+    }
+    if(!rec) return card("info","Kullanılmamış","Burada hiç coin alınmamış.",dl+'<p>Zincirde hiçbir şey yok, dolayısıyla açığa çıkan bir şey de yok.</p>'+src);
+    if(t[1]==="tr") return card(bal>0?"warn":"info","Açık anahtar zincirde","Taproot, anahtarını her çıktıda gösterir.",dl+'<p>Bir Taproot çıktısı (ayarlanmış) açık anahtarın kendisini içerir; bu yüzden buradaki coinlerin anahtarı, adres hiç harcama yapmış olsun ya da olmasın, geldikleri andan itibaren zincirdedir. Bu Taproot\'un tasarım özelliğidir, sahibin hatası değildir.</p>'+DO_BTC+src);
+    if(sp>0) return card(bal>0?"warn":"info","Açık anahtar zincirde",bal>0?"Bu adres daha önce harcama yaptı ve hâlâ coin tutuyor.":"Bu adres daha önce harcama yaptı; şu an boş.",dl+'<p>Bir adresten harcama yapmak açık anahtarını yayımlar'+(t[1]==="sh"?' (betik adresinde: betik, her imzacının anahtarıyla birlikte)':'')+'. '+(bal>0?'Burada hâlâ duran '+n(bal,8)+' BTC, zaten açık olan bir anahtarın arkasında: gelecekteki bir kuantum saldırganının, siz harcayana kadar beklemeden hedef alabileceği türden bir coin.':'Şu an burada hiçbir şey tutulmuyor; buraya bir daha göndermeyin.')+'</p>'+DO_BTC+src);
+    return card("ok","Anahtar açığa çıkmamış","Açık anahtar hâlâ bir özetin (hash) arkasında gizli.",dl+'<p>Bu adres coin aldı ama hiç harcama yapmadı; bu yüzden açık anahtarı zincirde görünmedi. Anahtar yalnızca siz harcadığınızda açığa çıkar; o zaman tüm bakiyeyi aynı işlemde yeni bir adrese taşıyın (modern cüzdanlar bunu para üstü adresleriyle yapar). Bir sınır: aynı anahtar başka bir yerde kullanıldıysa (pay-to-public-key çıktısı, başka bir adres türü veya imzalanmış bir mesaj), zaten açıktır ve bu, bu adresten görünmez.</p>'+src);
+  }
+  var SUM=null; function summ(){return SUM||(SUM=fetch("/bitcoin-observatory/data/evidence.json").then(function(r){return r.ok?r.json():null}).catch(function(){return null}))}
+  async function ledger(a){var s=await summ(); if(!s)return null; var r=await fetch("/bitcoin-observatory/data/idx/a-"+a.slice(1,3).replace(/[A-Z]/g,function(c){return "_"+c.toLowerCase()})+".json"); var sh=r.ok?await r.json():{}; var e=sh[a]; if(!e)return {s:s,rows:[]}; if(Array.isArray(e))return {s:s,rows:e}; return {s:s,rows:e.rows,n:e.n,un:e.unspent_n,uns:e.unspent_sats}}
+  summ().then(function(s){var el=document.getElementById("qcLedger"); if(!s||!el)return;
+    el.innerHTML='<b>'+n(s.unspent.sats/1e8,0)+' BTC</b>, <b>'+n(s.unspent.keys,0)+'</b> anahtar üzerinde <b>'+n(s.unspent.outputs,0)+'</b> harcanmamış pay-to-public-key çıktısında; 0 ile '+n(s.coverage.blocks[1],0)+' arası bloklar (3 Ocak 2009 – '+s.coverage.last_block_time.slice(0,10)+'), genesis çıktısı hariç. Harcanma durumu '+s.generated_at.slice(0,10)+' tarihinde okundu. <a href="/bitcoin-observatory/">Bitcoin Cryptographic Observatory\'yi açın</a> (sayfa İngilizcedir).'});
+  async function rpc(m,p){var r=await fetch("https://ethereum-rpc.publicnode.com",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:m,params:p}),credentials:"omit",referrerPolicy:"no-referrer"});var j=await r.json();if(j.error)throw new Error(j.error.message);return j.result}
+  async function eth(a){
+    var x=await Promise.all([rpc("eth_getCode",[a,"latest"]),rpc("eth_getTransactionCount",[a,"latest"]),rpc("eth_getBalance",[a,"latest"])]);
+    var code=x[0], nonce=parseInt(x[1],16), bal=parseInt(x[2],16)/1e18;
+    var dl='<dl><dt>Adres</dt><dd>'+esc(a)+'</dd><dt>Tür</dt><dd>KIND</dd><dt>ETH bakiyesi</dt><dd>'+n(bal,6)+' ETH (tokenlar sayılmaz)</dd><dt>Gönderilen işlemler</dt><dd>'+n(nonce,0)+'</dd></dl>';
+    var src='<p style="font-size:12.5px;color:#8b93a6">Herkese açık bir Ethereum düğümünden (publicnode.com) canlı okundu: '+new Date().toISOString().slice(0,16).replace("T"," ")+' UTC.</p>';
+    var DO='<div class="do"><p><b>Sakin kalarak ne yapmalı:</b> acil bir şey yok: Ethereum anahtarlarını kırabilecek bir kuantum bilgisayarın var olduğu bilinmiyor. Ethereum\'un planı, hesapların yeni imza şemalarına geçebilmesine izin vermek; o zamana kadar büyük ve uzun vadeli varlıkları, imzacılarını değiştirebileceğiniz bir akıllı hesapta (örneğin çoklu imza) tutmak daha iyidir.</p></div>';
+    if(code&&code!=="0x"&&code.toLowerCase().indexOf("0xef0100")===0) return card("warn","Açık anahtar zincirde","EIP-7702 yetkilendirmesi olan bir hesap.",dl.replace("KIND","EIP-7702 yetkilendirmesi olan hesap (EOA)")+'<p>Yetkilendirme ayarlamak imzalı bir onaydır; bu yüzden bu hesabın açık anahtarı zincirdedir. Yetki verilen kod anahtarın yerini almaz: hesabı hâlâ anahtar kontrol eder.</p>'+DO+B2B+src);
+    if(code&&code!=="0x") return card("info","Akıllı kontrat","Kendi anahtarı yok: önemli olan imzacıları.",dl.replace("KIND","akıllı kontrat (örneğin bir Safe çoklu imzası veya bir protokol kontratı)")+'<p>Bir kontratın özel anahtarı yoktur. Onu kimin taşıyabileceği veya değiştirebileceği arkasındaki anahtarlara, çoklu imzada imzacılarına bağlıdır. Her imzacının adresini burada kontrol edin; bir protokol için her yönetici, yükseltme ve oracle yolunu haritalayın.</p>'+B2B+src);
+    if(nonce>0) return card(bal>0?"warn":"info","Açık anahtar zincirde","Bu hesap işlem göndermiş.",dl.replace("KIND","dış sahipli hesap (tek ECDSA anahtarı)")+'<p>Her Ethereum işlemi, açık anahtarın geri çıkarılabildiği bir imza taşır; bu yüzden bu hesabın anahtarı, neredeyse her etkin Ethereum hesabında olduğu gibi, açıktır. Ethereum\'da Bitcoin\'in aksine yeni bir adres yalnızca ilk işlemine kadar işe yarar.</p>'+DO+B2B+src);
+    return card("ok","Anahtar bir işlemle açığa çıkmamış","Bu hesap hiç işlem göndermemiş.",dl.replace("KIND","dış sahipli hesap (tek ECDSA anahtarı)")+'<p>Hiçbir işlem açık anahtarını açığa çıkarmadı. Zincir dışında atılan imzalar (girişler, permit\'ler, imzalı mesajlar) da onu açığa çıkarabilir ve burada görünmez.</p>'+src);
+  }
+  async function run(q){
+    q=(q||"").trim(); if(!q)return;
+    var isEth=/^0x[0-9a-fA-F]{40}$/.test(q), b=q.toLowerCase(), isBtc=/^bc1[02-9ac-hj-np-z]{11,71}$/.test(b)||/^[13][1-9A-HJ-NP-Za-km-z]{25,34}$/.test(q);
+    if(!isEth&&!isBtc){card("info","Tanınmadı","Bir Bitcoin veya Ethereum adresi yapıştırın.",'<p>Bitcoin: 1, 3, bc1q veya bc1p ile başlar. Ethereum: 0x ve ardından 40 onaltılık karakter. Özel anahtarınızı veya kurtarma cümlenizi hiçbir yere yapıştırmayın.</p>');return}
+    go.disabled=true; out.innerHTML='<p style="color:#8b93a6">Zincir okunuyor…</p>';
+    try{ if(isEth) await eth(q); else await btc(/^bc1/.test(b)?b:q); if(window.watamHit)window.watamHit("preview",isEth?"ETH":"BTC",true) }
+    catch(e){card("info","Okunamadı","Herkese açık veri kaynağı yanıt vermedi.",'<p>'+esc(e.message||e)+'. Bir dakika sonra tekrar deneyin.</p>')}
+    go.disabled=false;
+  }
+  f.addEventListener("submit",function(e){e.preventDefault();run(inp.value)});
+  document.querySelectorAll("[data-ex]").forEach(function(x){x.addEventListener("click",function(){inp.value=x.dataset.ex;run(x.dataset.ex)})});
+})();
+</script>
+<script>(function(){var end=Date.parse("2026-12-19T00:00:00+03:00");if(Date.now()>=end){document.querySelectorAll("[data-cw]").forEach(function(e){e.remove()})}})();</script>
+<script src="/assets/hit.js" defer></script>
+<footer class="sitefoot"><div class="in"><div><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg><p>WATAM Intelligence measures public market data and publishes verifiable aggregates.</p><p>Independent analytics; not affiliated with the projects or exchanges listed. Token and network names are trademarks of their owners. Informational, not investment advice.</p></div><ul><li><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a></li><li><a href="https://app.wearetheartmakers.com/tr-atlas">Türkiye Stress Atlas</a></li><li></li><li><a href="https://app.wearetheartmakers.com/platform">Data platform</a></li><li><a href="/tokens/">Token catalog</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="mailto:admin@wearetheartmakers.com">Contact: admin@wearetheartmakers.com</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/legal/">Legal</a></li></ul><div class="legal"><span>© 2026 WATAM Intelligence</span><span>Not investment advice</span></div></div></footer>
+</body>
+</html>
