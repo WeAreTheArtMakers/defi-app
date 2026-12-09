@@ -44,26 +44,41 @@
         <li>It sets <strong>no cookies</strong> and uses no local storage for tracking.</li>
         <li>It uses <strong>no third-party analytics, advertising or tracking scripts</strong> and no social-media plug-ins. The only
           measurement is our own visit counter, described below.</li>
-        <li>It loads <strong>no third-party resources</strong>: fonts, images, the video and its captions are served from this
-          site itself.</li>
-        <li>It has <strong>no forms</strong>. Contact is by email only.</li>
+        <li>It loads <strong>no third-party fonts, images or scripts</strong>: fonts, images, the video and its captions are
+          served from this site itself. Three features contact other services, and only when you use them: the Quantum Check
+          (see below), the request forms (Cloudflare Turnstile, loaded from challenges.cloudflare.com to check that you are
+          not a bot) and the demo video on a page that offers it (it loads from youtube-nocookie.com only after you click
+          play).</li>
+        <li>It has <strong>no contact form</strong>; contact is by email. The inputs on the site work as follows. The token
+          search on the Cyber Week page runs in your browser. The Quantum Check on the Quantum Check page processes the address
+          you type in your browser and sends it directly from your browser to public blockchain data services to look it up:
+          mempool.space (Bitcoin) and ethereum-rpc.publicnode.com (Ethereum), which receive your IP address and the address. It
+          also requests a small data file from this site whose name comes from the first characters of the address; GitHub
+          handles that request as described under Hosting. The address is not sent to us and never to our visit counter. The
+          lookup box on the Bitcoin Observatory page is answered from data files served from this site. Where enabled, the
+          report and Live Pro request forms on token and Live Pro pages send what you enter to our application at
+          app.wearetheartmakers.com.</li>
       </ul>
 
       <h2>Visit counter</h2>
       <p>Some pages of this website load a small script of ours (<code>assets/hit.js</code>) that counts visits. For each event (a page view,
-        a click on a product, sample or Telegram link, or starting a video) it sends one request to our own server at
-        app.wearetheartmakers.com. The script does nothing if your browser sends Do Not Track or Global Privacy Control. It uses no
+        a click on a product, sample, Telegram or on-site offer link, starting a video, searching a token symbol on the Cyber Week
+        page, or finishing a Key Check or Observatory preview) it sends one request to our own server at
+        app.wearetheartmakers.com. The address you type into the Quantum Check is never sent to the counter. The script does nothing if your browser sends Do Not Track or Global Privacy Control. It uses no
         cookies and no local storage.</p>
       <p>We store: the date and time, the page path, the event name, the host name of the referring site, the campaign source in the
         link (the <code>src</code> or <code>utm_source</code> value, if any), a token symbol where the event concerns one, a flag
-        that marks likely bots, and an anonymous daily visitor token. The token is a keyed hash of your IP address and browser user
-        agent. The key is random, is held only in the server's memory and is replaced every day, so a token cannot be turned back
-        into an address and cannot be linked to the same visitor on another day. We do not store your IP address, your user agent
+        that marks likely bots, and a pseudonymous daily visitor token. The token is a keyed hash of your IP address and browser user
+        agent. The key is random, is held only in the server's memory and is replaced every day, so the stored token cannot be turned back
+        into an address from the files, and a token cannot be linked to the same visitor on another day. Within one day it lets us
+        count one browser once. We do not store your IP address, your user agent
         or the full address (URL) of the page in these records.</p>
       <p>The records are kept in the analytics files of the WATAM backend and are used only to see which pages are read and which
         links are used. We do not use them for advertising or profiling and we do not share them with anyone. Legal basis: our
-        legitimate interest in understanding how the website is used (Art. 6(1)(f) GDPR). Our servers handle your IP address
-        technically while answering the request, as every web server does.</p>
+        legitimate interest in understanding how the website is used (Art. 6(1)(f) GDPR). The request reaches our server through
+        Cloudflare (Cloudflare Tunnel), which, like our own server, handles your IP address and the requested address technically
+        while answering it. Failed requests may appear, with the requested address and without cookies, in short-lived technical
+        logs. Counter records are deleted automatically after <strong>180 days</strong>.</p>
 
       <h2>Hosting</h2>
       <p>The website is a static site hosted on GitHub Pages by GitHub, Inc. (United States). When you open a page, GitHub
@@ -109,14 +124,16 @@
       <h2>How long we keep it</h2>
       <p>Enquiry emails are kept for up to <strong>two years</strong> after our last contact, unless a contract follows. In
         that case, correspondence is kept as long as the contract requires and for the retention periods set by commercial
-        and tax law.</p>
+        and tax law. Visit counter records are deleted automatically after <strong>180 days</strong>.</p>
 
       <h2>Who receives it</h2>
       <p>We do not sell or rent personal data. Data is only processed by the providers named above, or disclosed where we
-        are legally required to.</p>
+        are legally required to. For the visit counter, Cloudflare, Inc. carries the request to our server as described above. Only
+        when you use them do the Quantum Check (mempool.space and ethereum-rpc.publicnode.com), the request forms (Cloudflare
+        Turnstile) and the video (YouTube) receive your IP address.</p>
 
       <h2>International transfers</h2>
-      <p>GitHub and our email provider may process data outside Türkiye and the European Economic Area. Such transfers are
+      <p>GitHub, Cloudflare and our email provider may process data outside Türkiye and the European Economic Area. Such transfers are
         subject to the GDPR and to Article 9 of Law No. 6698; you can ask us which safeguard a transfer relies on.</p>
 
       <h2>Your rights</h2>
