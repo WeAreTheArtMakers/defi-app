@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:51:21Z",
+ "generated_at": "2026-12-09T19:00:34Z",
  "coverage": {
   "blocks": [
    0,
@@ -7,14 +7,26 @@
   ],
   "last_block_hash": "000000000000000213eb4a93c7843e27a0923b18e89940038cf3f30ec2ec01fa",
   "last_block_time": "2014-01-01T00:30:26Z",
+  "block_sources": {
+   "covered_blocks": 278000,
+   "read_from_watam_node": 273280,
+   "read_from_public_explorers": 4720,
+   "by_source": {
+    "mempool.space": 3720,
+    "raw:mempool.bitcoin-21.org": 798,
+    "raw:mempool.emzy.de": 202,
+    "raw:watam-node": 273280
+   }
+  },
   "full_blocks": 278000,
   "first_page_blocks": 0,
   "first_page_note": null
  },
+ "spent_status_electrum_read": "2026-12-04",
  "chain_tip_at_export": {
-  "height": 979445,
-  "hash": "00000000000000000000537a0c2895401f0c21d307b635a672885c96c6de1318",
-  "read_at": "2026-12-09T16:51:23Z",
+  "height": 979457,
+  "hash": "00000000000000000000ebe8f11f8d61b5efc5a49c5fb3fc3f02ff05a188da2e",
+  "read_at": "2026-12-09T19:00:35Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -22,7 +34,7 @@
   "time_machine": "time-machine/1.0",
   "cai": "cai/1.1"
  },
- "source": "blocks: WATAM-run Bitcoin Core node (raw blocks parsed and checked locally: header hash, proof of work, prev-hash link, merkle root); blocks 0-3,719 first read through mempool.space and re-checked; current spent/unspent status: public Electrum servers (ElectrumX/Fulcrum), counted only when two independent servers agree; spot checks against blockchain.info",
+ "source": "blocks 0-277,999: each parsed and verified locally by WATAM code (header hash, proof of work, prev-hash link, merkle root); 273,280 read from a Bitcoin Core node run by WATAM for this purpose (since removed), the first 4,720 read from public explorers (mempool.space and others) and re-checked; spent/unspent status as of 2026-12-04: public Electrum servers (ElectrumX/Fulcrum), counted only when two independent servers agree (spends found since then are added block by block by Movement Watch); spot checks against blockchain.info",
  "module": "watam-btc-observatory/1",
  "scan_progress": {
   "published_to_block": 277999,
