@@ -31,7 +31,7 @@
       <h1>Privacy notice</h1>
       <p class="meta">Last updated 9 December 2026</p>
       <p class="lead">This notice explains what personal data is processed when you visit this website or write to us about
-        WATAM DeFi Intelligence. It covers this website and email enquiries only. If you buy a plan or use the software,
+        WATAM DeFi Intelligence. It covers this website, email enquiries and the request forms described below. If you buy a plan or use the software,
         your organisation's agreement and data processing agreement apply to that.</p>
 
       <h2>Who is responsible</h2>
@@ -50,7 +50,7 @@
           to check that you are not a bot) loads as soon as the page opens, if the form is switched on, and your browser first asks
           our application whether the form is available. The demo video on a page that offers it loads from youtube-nocookie.com
           only after you click play.</li>
-        <li>It has <strong>no contact form</strong>; contact is by email. The inputs on the site work as follows. The token
+        <li>It has <strong>no general contact form</strong>; contact is by email. The only forms on this website that send what you type to us are the request forms described under "Request forms" below. Our application at app.wearetheartmakers.com has further forms: the partner application (described below), the checkout (its consent text also refers to this notice; a purchase is further governed by the agreement that applies to it) and the Türkiye Liquidity Index subscription and question forms (described under "Türkiye Liquidity Index forms"). The inputs on the site work as follows. The token
           search on the Cyber Week page runs in your browser. The Quantum Check on the Quantum Check page processes the address
           you type in your browser and sends it directly from your browser to public blockchain data services to look it up:
           mempool.space (Bitcoin) and ethereum-rpc.publicnode.com (Ethereum), which receive your IP address and the address. For Bitcoin
@@ -58,7 +58,7 @@
           characters of the address; GitHub
           handles that request as described under Hosting. The address is not sent to us and never to our visit counter. The
           lookup box on the Bitcoin Observatory page is answered from data files served from this site. Where enabled, the
-          report and Live Pro request forms on token and Live Pro pages send what you enter to our application at
+          report, Live Pro and venue record request forms on token, Live Pro and Türkiye Index pages send what you enter to our application at
           app.wearetheartmakers.com.</li>
       </ul>
 
@@ -123,16 +123,83 @@
           below.</li>
       </ul>
 
+      <h2>Request forms</h2>
+      <p>Three request forms send what you enter to our application at app.wearetheartmakers.com. Each is switched on or off on
+        our side, so it may not appear on a page. Each shows its own consent text with a link to this notice, and you must tick
+        the box before you can send it. Each also has a hidden extra field that people do not see: a bot that fills it is given the usual
+        reply and nothing is stored or sent.</p>
+      <ul>
+        <li><strong>Free-report request form</strong> (token pages). Fields: work email (required), company (optional) and the
+          consent box. The form also sends the token and network of the page and the address of that page, so we know which report
+          you asked for. Public mailbox addresses are accepted and only flagged.</li>
+        <li><strong>Live Pro request form</strong> (the Live Pro page). Fields: work email (required), and optionally name, company,
+          your role (token team, exchange or listing desk, fund, other), the tokens to watch (free text) and a message.</li>
+        <li><strong>Venue record request form</strong> (the Türkiye Liquidity Index and Türkiye Stress Atlas pages of our
+          application, in English or Turkish). Fields: email (required), organisation (required), the venue you choose, and
+          optionally your role and a message. The form also records the language of the page and which page it was sent from.</li>
+      </ul>
+      <p><strong>What we store.</strong> The application stores each request in its database: the fields above, the time, and the exact consent text
+        you saw with the time you gave it. For the free-report and Live Pro forms it also stores a flag for whether the email is a public
+        mailbox address. For all three it stores a keyed hash of your IP address (for an IPv6 address, of its /64 network), used only to
+        limit abuse of the form; the IP address itself is not stored in the request. For the free-report form, a report link
+        is created and linked to your request, and the link keeps a count of views and the times of the first and last view. It does
+        not store anything about the viewer.</p>
+      <p><strong>Cloudflare Turnstile.</strong> Where the form is switched on for the public internet, the check described above is used.
+        The application sends the check result token and your IP address to Cloudflare to verify it, and refuses the request if the
+        check fails.</p>
+      <p><strong>Who is told.</strong></p>
+      <ul>
+        <li><strong>Free-report form:</strong> we email the report link to the address you entered, from admin@wearetheartmakers.com, with a blind copy to our
+          own mailbox. The consent text says we may contact you once about the report; the form does not subscribe you to a newsletter. The email carries an
+          unsubscribe address. Our notice to the operator names the token and whether the address is a public mailbox, never the full address; when the report link is opened, the notice also contains the domain part of your address (the part after the @). If the first send fails temporarily, the email is queued and retried for up to 24 hours; a copy that
+          could not be sent keeps no message body and only a masked recipient (its subject line, which names the token, stays) and is deleted after 7 days.</li>
+        <li><strong>Live Pro form:</strong> we email the full details you entered to our own mailbox, and send a short notice that
+          leaves out the email address through our notification channel. The application sends no email to the address you
+          entered; a person at WATAM replies, as the page says, within one business day. The consent text says we may email you about your request.</li>
+        <li><strong>Venue form:</strong> the application sends no email to you. Our notice of a new request, sent through our
+          notification channel, contains the venue, your organisation and your email address, and we then send the venue
+          record by hand.</li>
+      </ul>
+      <ul>
+        <li><strong>Purpose:</strong> answering your request. We do not use these details for advertising or profiling.</li>
+        <li><strong>Legal basis:</strong> your consent, which you give on the form and can withdraw at any time by writing to us, and steps taken at
+          your request before entering into a contract (Art. 6(1)(a) and (b) GDPR).</li>
+        <li><strong>Retention:</strong> free-report requests and Live Pro requests are deleted automatically
+          <strong>180 days</strong> after they arrive (the clean-up runs when a new request arrives or when we open the list of requests, so
+          deletion can come slightly later than that day). Report links created from the free-report form lose their
+          recipient address after the same 180 days; the link itself, which holds no personal data, stays. <strong>Venue record requests
+          are currently not deleted automatically</strong>: there is no automatic deletion for them yet. We delete them by hand when you
+          ask; this is not an automated function. The emails and notices we send ourselves about a request (the Live Pro details email, the blind copy of the
+          free-report email and the venue request notice) are not removed by this clean-up. The emails stay in our mailbox until we delete them by hand; there is no automatic deletion time for them. Notices sent through our notification channel are kept by the service that receives them. Copies inside our encrypted backups
+          are not removed by these deletions and are kept as long as those backups are kept. Before each backup is uploaded, a working copy of our application's
+          data is staged unencrypted on our own server; it is removed once every upload of that night has succeeded. If an upload fails it is kept so the upload can be retried, and a later backup run removes it once it is older than 36 hours. Backups run once a day, so normally it is gone within about two and a half days; if the backup job does not run, it stays longer.</li>
+        <li><strong>Erasure on request:</strong> write to <a href="mailto:admin@wearetheartmakers.com">admin@wearetheartmakers.com</a>
+          from the address you used. For the free-report form we can delete every request stored with that address and withdraw every report link sent to it, and its page then says it was withdrawn.</li>
+      </ul>
+
+      <h2>Türkiye Liquidity Index forms</h2>
+      <p>The Türkiye Liquidity Index pages of our application carry two more forms, where switched on.</p>
+      <ul>
+        <li><strong>Monthly subscription.</strong> Fields: email (required), language (Turkish or English), a consent box, and a separate optional box for WATAM
+          research and product updates, which is off unless you tick it. If you arrived through a partner's link, the partner's referral code is also stored. We store the address, language, status
+          (pending, confirmed or unsubscribed), the consent text and time (and the optional box's text and time), and a keyed hash of your IP address used to limit abuse.
+          We first send a confirmation email and add you to the monthly list only when you confirm. Every email carries a one-click unsubscribe link and an unsubscribe header.
+          The partner whose link you used sees only counts, never your address. Unsubscribing stops the emails; the stored record, marked as unsubscribed, is not deleted
+          automatically. There is no automatic deletion for these records yet; we delete them by hand when you ask.</li>
+        <li><strong>Ask the data.</strong> You type a question (up to 300 characters) about one edition of the index. The application does not save the question or add it to
+          a table. It answers from that edition's numbers; where a language model is configured, the question and those numbers are passed to it to word the answer, and that service may be external.</li>
+      </ul>
+
       <h2>How long we keep it</h2>
       <p>Enquiry emails are kept for up to <strong>two years</strong> after our last contact, unless a contract follows. In
         that case, correspondence is kept as long as the contract requires and for the retention periods set by commercial
-        and tax law. Visit counter records are deleted automatically after <strong>180 days</strong>. Copies inside our encrypted backups are not removed by this deletion and are kept as long as those backups are kept.</p>
+        and tax law. Visit counter records are deleted automatically after <strong>180 days</strong>. Free-report and Live Pro requests are deleted automatically after <strong>180 days</strong>; venue record requests and Türkiye Liquidity Index subscriptions are not yet deleted automatically (see "Request forms" and "Türkiye Liquidity Index forms"). Copies inside our encrypted backups are not removed by this deletion and are kept as long as those backups are kept.</p>
 
       <h2>Who receives it</h2>
-      <p>We do not sell or rent personal data. Data is only processed by the providers named above, or disclosed where we
+      <p>We do not sell or rent personal data. Data is only processed by the providers named on this page (including our email service provider and the messaging service that receives our notification webhook), or disclosed where we
         are legally required to. For the visit counter, Cloudflare, Inc. carries the request to our server as described above. The Quantum Check (mempool.space and ethereum-rpc.publicnode.com, only when you submit an address) and the video (YouTube,
         only after you click play) receive your IP address when you use them; Cloudflare (Turnstile) receives it when you open a
-        page with a request form.</p>
+        page with a request form. What you enter in a request form is processed by us and by our email service provider, and by the notification channel we use to tell ourselves about a request.</p>
 
       <h2>International transfers</h2>
       <p>GitHub, Cloudflare and our email provider may process data outside Türkiye and the European Economic Area. Such transfers are
