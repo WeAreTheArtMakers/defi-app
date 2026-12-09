@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:48:08Z",
+ "generated_at": "2026-12-09T04:33:11Z",
  "coverage": {
   "blocks": [
    0,
@@ -12,9 +12,9 @@
   "first_page_note": null
  },
  "chain_tip_at_export": {
-  "height": 979359,
-  "hash": "000000000000000000018272666ddfd6cc8f85f61e6edb9345d9685b2c6c50aa",
-  "read_at": "2026-12-09T02:48:09Z",
+  "height": 979364,
+  "hash": "000000000000000000010d8f563b29870b3cef197a85539d3d5f6f0f65551262",
+  "read_at": "2026-12-09T04:33:12Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -33,16 +33,16 @@
  },
  "status_counts": {
   "spent": {
-   "outputs": 864814,
-   "sats": 2999708634899106
+   "outputs": 864817,
+   "sats": 2999723634899106
   },
   "unspendable": {
    "outputs": 3,
    "sats": 15000000000
   },
   "unspent": {
-   "outputs": 37080,
-   "sats": 169525658386179
+   "outputs": 37077,
+   "sats": 169510658386179
   },
   "unverified": {
    "outputs": 2,
@@ -55,9 +55,9 @@
   "note": "spent (two Electrum servers agree they are not in the UTXO set) after 31 Dec 2013; spending transaction not resolved; left out of the Time Machine and the CAI; included in nothing unspent"
  },
  "unspent": {
-  "outputs": 37080,
-  "sats": 169525658386179,
-  "keys": 36904,
+  "outputs": 37077,
+  "sats": 169510658386179,
+  "keys": 36901,
   "by_key_format": {
    "compressed": {
     "outputs": 2941,
@@ -72,8 +72,8 @@
     "sats": 20427
    },
    "uncompressed": {
-    "outputs": 33701,
-    "sats": 168963223112083
+    "outputs": 33698,
+    "sats": 168948223112083
    }
   }
  },
@@ -196,9 +196,9 @@
   "by_year": [
    {
     "year": 2009,
-    "watam_unspent_sats": 106596553000000,
+    "watam_unspent_sats": 106581553000000,
     "reference_unspent_sats": 106911553000000,
-    "ratio": 0.997054,
+    "ratio": 0.996913,
     "year_fully_in_coverage": true
    },
    {
