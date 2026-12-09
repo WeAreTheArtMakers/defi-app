@@ -497,14 +497,14 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
           <p class="count">12 tokens · 5 available · 7 on hold</p>
           <p class="when">History depth is shown on each token page.</p>
         </li>
-        <li class="net" data-s="available">
+        <li class="net collecting" data-s="collecting">
           <div class="net-h">
-            <svg viewBox="0 0 44 44" aria-hidden="true"><path class="mk-shape" d="M22 3l16.5 9.5v19L22 41 5.5 31.5v-19z" stroke="var(--blue)"/><text class="mk-txt" x="22" y="26" text-anchor="middle" fill="var(--ink)">BNB</text></svg>
+            <svg viewBox="0 0 44 44" aria-hidden="true"><path class="mk-shape" d="M22 3l16.5 9.5v19L22 41 5.5 31.5v-19z" stroke="var(--blue)" stroke-dasharray="4 3"/><text class="mk-txt" x="22" y="26" text-anchor="middle" fill="var(--ink)">BNB</text></svg>
             <div class="nm"><h3>BNB Smart Chain</h3><span class="fam">EVM, chain id 56</span></div>
-            <span class="badge ok">Available</span>
+            <span class="badge col">Collecting</span>
           </div>
           <ul class="venues" aria-label="Venues"><li>PancakeSwap v2</li><li>PancakeSwap v3</li><li>Uniswap v3</li><li class="per">PancakeSwap Infinity, per pool (verified hooked pools included)</li><li class="per">Uniswap v4, per pool</li></ul>
-          <p class="count">45 tokens · 18 available · 27 stale</p>
+          <p class="count">45 tokens · 0 available · 45 stale</p>
           <p class="when">Collected forward only: windows starting more than 8 days back are refused.</p>
         </li>
         <li class="net" data-s="available">
@@ -542,11 +542,11 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
             <span class="badge ok">Available</span>
           </div>
           <ul class="venues" aria-label="Venues"><li>STON.fi v1</li><li>STON.fi v2</li><li>DeDust (volatile pools)</li></ul>
-          <p class="count">10 tokens · 10 available</p>
+          <p class="count">10 tokens · 9 available · 1 collecting</p>
           <p>Two independent providers must agree on every window. Pinned pools only; no anomaly findings yet.</p>
         </li>
       </ul>
-      <p class="fine">Status of the catalog on 08 Dec 2026; each token's live status, history length and proof counts are in the <a href="https://app.wearetheartmakers.com/catalog">token catalog</a>. Dashed venues are verified pool by pool: only pools with an accepted verification record are counted. Venue and network names identify the contracts we decode; they do not imply a partnership or endorsement.</p>
+      <p class="fine">Status of the catalog on 09 Dec 2026; each token's live status, history length and proof counts are in the <a href="https://app.wearetheartmakers.com/catalog">token catalog</a>. Dashed venues are verified pool by pool: only pools with an accepted verification record are counted. Venue and network names identify the contracts we decode; they do not imply a partnership or endorsement.</p>
       <!-- networks:end -->
     </div>
   </section>
@@ -716,7 +716,7 @@ b.addEventListener("click",function(){var p=a.classList.toggle("paused");b.setAt
     { id:"arb", label:"Arbitrum One", kind:"chain", x:.68, y:.30 },
     { id:"op", label:"OP Mainnet", kind:"chain", x:.80, y:.32 },
     { id:"base", label:"Base", kind:"chain", x:.61, y:.42 },
-    { id:"bnb", label:"BNB Smart Chain", kind:"chain", x:.89, y:.37 },
+    { id:"bnb", label:"BNB Smart Chain", kind:"chain", x:.89, y:.37, collecting:true },
     { id:"avax", label:"Avalanche C-Chain", kind:"chain", x:.80, y:.44 },
     { id:"monad", label:"Monad", kind:"chain", x:.70, y:.42 },
     { id:"sol", label:"Solana", kind:"chain", x:.43, y:.27 },
