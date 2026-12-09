@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quantum Exposure Check: is your Bitcoin or Ethereum address's public key on chain? | WATAM Intelligence</title>
-<meta name="description" content="Free, in your browser: check whether a Bitcoin or Ethereum address has already revealed its public key on chain, what that means for quantum risk, and what to do. No sign-up; the address never reaches WATAM.">
+<meta name="description" content="Free, in your browser: check whether a Bitcoin or Ethereum address has already revealed its public key on chain, what that means for quantum risk, and what to do. No sign-up; the full address is never sent to WATAM.">
 <link rel="canonical" href="https://defi.wearetheartmakers.com/quantum-check/">
+<link rel="alternate" hreflang="en" href="https://defi.wearetheartmakers.com/quantum-check/">
+<link rel="alternate" hreflang="tr" href="https://defi.wearetheartmakers.com/quantum-check/tr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WATAM DeFi Intelligence">
 <meta property="og:url" content="https://defi.wearetheartmakers.com/quantum-check/">
 <meta property="og:title" content="Quantum fear? Check, don't panic. Is your address's public key on chain?">
-<meta property="og:description" content="Free, in your browser: check whether a Bitcoin or Ethereum address has already revealed its public key on chain, what that means for quantum risk, and what to do. No sign-up; the address never reaches WATAM.">
+<meta property="og:description" content="Free, in your browser: check whether a Bitcoin or Ethereum address has already revealed its public key on chain, what that means for quantum risk, and what to do. No sign-up; the full address is never sent to WATAM.">
 <meta property="og:image" content="https://defi.wearetheartmakers.com/quantum-check/og-quantum-check.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://defi.wearetheartmakers.com/quantum-check/og-quantum-check.png">
@@ -18,7 +20,7 @@
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Quantum Exposure Check", "url": "https://defi.wearetheartmakers.com/quantum-check/", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "description": "Free, in your browser: check whether a Bitcoin or Ethereum address has already revealed its public key on chain, what that means for quantum risk, and what to do. No sign-up; the address never reaches WATAM."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Quantum Exposure Check", "url": "https://defi.wearetheartmakers.com/quantum-check/", "applicationCategory": "SecurityApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "WATAM Intelligence", "url": "https://defi.wearetheartmakers.com/"}, "description": "Free, in your browser: check whether a Bitcoin or Ethereum address has already revealed its public key on chain, what that means for quantum risk, and what to do. No sign-up; the full address is never sent to WATAM."}</script>
 <style>
 .qc{--qa:#38d3f0;--qb:#5b8cff;--qw:#f2b45e;--qok:#4fd18b}
 .qc-hero{background:radial-gradient(1200px 500px at 80% -10%,rgba(91,140,255,.18),transparent 60%),#0b0d12;color:#e8ebf2;border-bottom:1px solid #1a1e29}
@@ -60,6 +62,7 @@ main.qc{padding-top:0;margin-top:0}.qc-hero{margin:0}
 <main id="main" class="qc">
   <section class="qc-hero" aria-labelledby="qc-h">
     <div class="wrap">
+      <p style="margin:0 0 10px"><a href="tr/" hreflang="tr" lang="tr" style="color:#8fd8ee">Türkçe</a></p>
       <p class="qc-k">Free · Bitcoin &amp; Ethereum · in your browser</p>
       <h1 id="qc-h">Quantum fear? <em>Check, don't panic.</em></h1>
       <p class="qc-sub">A quantum attack on a crypto key needs its public key. Paste an address and see, in two seconds, whether that key is already on chain, and what to do about it.</p>
@@ -71,7 +74,7 @@ main.qc{padding-top:0;margin-top:0}.qc-hero{margin:0}
         </form>
         <p class="qc-ex">Try a public address: <button type="button" data-ex="12c6DSiU4Rq3P4ZxziKxzrL5LmMBrzjrJX">the block 1 reward key (12c6DS…)</button> · <button type="button" data-ex="34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo">a large public Bitcoin multisig (34xp4…)</button> · <button type="button" data-ex="0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045">vitalik.eth</button></p>
         <div id="qcRes" class="qc-res" aria-live="polite"></div>
-        <p class="qc-priv">Your address goes from your browser straight to mempool.space (Bitcoin) or publicnode.com (Ethereum). WATAM never receives it; we only count that a check was made. Never paste a private key or seed phrase.</p>
+        <p class="qc-priv">Your address goes from your browser straight to mempool.space (Bitcoin) or publicnode.com (Ethereum). WATAM never receives the full address: for addresses starting with 1 the page fetches a small data file from this site, named after two characters of the address. We only count that a check was made. Never paste a private key or seed phrase.</p>
       </div>
     </div>
   </section>
@@ -139,7 +142,7 @@ main.qc{padding-top:0;margin-top:0}.qc-hero{margin:0}
       var u=L.rows.filter(function(x){return x[4]==="unspent"}), ub=(L.uns!=null?L.uns:u.reduce(function(s,x){return s+x[3]},0))/1e8, first=L.rows.reduce(function(m,x){return x[0]<m[0]?x:m},L.rows[0]);
       if(L.n!=null&&L.n>L.rows.length){L.rows.total=L.n}
       var lst='<ul style="margin:6px 0 8px;padding-left:18px;font-size:14px;color:#c5cbd8">'+L.rows.slice(0,8).map(function(x){return '<li>Block '+n(x[0],0)+(x[7]?' mining reward':'')+': '+n(x[3]/1e8,8)+' BTC, '+(x[4]==="unspent"?'<b>unspent</b>':x[4]+(x[5]?' in block '+n(x[5],0):''))+' <a href="https://mempool.space/tx/'+x[1]+'" rel="noopener" style="font-size:12px">tx</a></li>'}).join("")+(L.rows.length>8?'<li>… and '+(L.rows.length-8)+' more</li>':'')+'</ul>';
-      return card(ub>0?"warn":"info","Public key on chain since block "+n(first[0],0),"Found in the WATAM P2PK Ledger: coins mempool.space does not list under this address.",dl+'<p>This key also received <b>'+(L.n||L.rows.length).toLocaleString("en-US")+' pay-to-public-key output'+((L.n||L.rows.length)>1?'s':'')+'</b>: '+(L.rows.length>1?'outputs that put':'an output that puts')+' the public key itself on chain, which Esplora-based explorers such as mempool.space do not list under this address. '+(ub>0?(L.rows.length>1?'<b>'+n(ub,8)+' BTC</b> in '+(u.length>1?u.length+' of them is':'one of them is'):'Its <b>'+n(ub,8)+' BTC</b> is')+' still unspent (not part of this address\'s own balance).':(L.rows.length>1?'All of them have':'It has')+' been spent.')+'</p>'+lst+'<p style="font-size:12.5px;color:#8b93a6">WATAM P2PK Ledger, blocks 0 to '+n(L.s.coverage.blocks[1],0)+' (to '+L.s.coverage.last_block_time.slice(0,10)+'), spent status as read on '+L.s.generated_at.slice(0,10)+'. <a href="/bitcoin-observatory/#lookup">Resolve the key in the Observatory</a>.</p>'+DO_BTC+src);
+      return card(ub>0?"warn":"info","Public key on chain since block "+n(first[0],0),"Found in the WATAM P2PK Ledger: coins mempool.space does not list under this address.",dl+'<p>This key also received <b>'+(L.n||L.rows.length).toLocaleString("en-US")+' pay-to-public-key output'+((L.n||L.rows.length)>1?'s':'')+'</b>: '+(L.rows.length>1?'outputs that put':'an output that puts')+' the public key itself on chain, which Esplora-based explorers such as mempool.space do not list under this address. '+(ub>0?(L.rows.length>1?'<b>'+n(ub,8)+' BTC</b> in '+(u.length>1?u.length+' of them is':'one of them is'):'Its <b>'+n(ub,8)+' BTC</b> is')+' still unspent (not part of this address\'s own balance).':(L.rows.length>1?'All of them have':'It has')+' been spent.')+'</p>'+lst+'<p style="font-size:12.5px;color:#8b93a6">WATAM P2PK Ledger, blocks 0 to '+n(L.s.coverage.blocks[1],0)+' (to '+L.s.coverage.last_block_time.slice(0,10)+'), spent status: two Electrum servers on '+L.s.spent_status_electrum_read+', plus spends found since by Movement Watch; exported '+L.s.generated_at.slice(0,10)+'. <a href="/bitcoin-observatory/#lookup">Resolve the key in the Observatory</a>.</p>'+DO_BTC+src);
     }
     if(!rec) return card("info","Unused","No coins have ever been received here.",dl+'<p>Nothing on chain, so nothing is exposed.</p>'+src);
     if(t[1]==="tr") return card(bal>0?"warn":"info","Public key on chain","Taproot shows its key in every output.",dl+'<p>A Taproot output contains the (tweaked) public key itself, so coins here have their key on chain from the moment they arrive, whether or not the address ever spent. This is a design property of Taproot, not a mistake by the owner.</p>'+DO_BTC+src);
@@ -147,9 +150,9 @@ main.qc{padding-top:0;margin-top:0}.qc-hero{margin:0}
     return card("ok","Key not revealed","The public key is still hidden behind a hash.",dl+'<p>This address has received coins but never spent, so its public key has not appeared on chain. It is revealed only when you spend; then move the whole balance to a fresh address in that same transaction (modern wallets do this with change addresses). One limit: if the same key was ever used elsewhere (a pay-to-public-key output, another address type or a signed message), it is public anyway, and that is not visible from this address.</p>'+src);
   }
   var SUM=null; function summ(){return SUM||(SUM=fetch("/bitcoin-observatory/data/evidence.json").then(function(r){return r.ok?r.json():null}).catch(function(){return null}))}
-  async function ledger(a){var s=await summ(); if(!s)return null; var r=await fetch("/bitcoin-observatory/data/idx/a-"+a.slice(1,3).replace(/[A-Z]/g,function(c){return "_"+c.toLowerCase()})+".json"); var sh=r.ok?await r.json():{}; var e=sh[a]; if(!e)return {s:s,rows:[]}; if(Array.isArray(e))return {s:s,rows:e}; return {s:s,rows:e.rows,n:e.n,un:e.unspent_n,uns:e.unspent_sats}}
-  summ().then(function(s){var el=document.getElementById("qcLedger"); if(!s||!el)return;
-    el.innerHTML='<b>'+n(s.unspent.sats/1e8,0)+' BTC</b> in <b>'+n(s.unspent.outputs,0)+'</b> unspent pay-to-public-key outputs across <b>'+n(s.unspent.keys,0)+'</b> keys, in blocks 0 to '+n(s.coverage.blocks[1],0)+' (3 Jan 2009 to '+s.coverage.last_block_time.slice(0,10)+'), the genesis output excluded. Spent status read on '+s.generated_at.slice(0,10)+'. <a href="/bitcoin-observatory/">Open the Bitcoin Cryptographic Observatory</a>.'});
+  async function ledger(a){var s=await summ(); if(!s||!s.spent_status_electrum_read)return null; var r=await fetch("/bitcoin-observatory/data/idx/a-"+a.slice(1,3).replace(/[A-Z]/g,function(c){return "_"+c.toLowerCase()})+".json"); var sh=r.ok?await r.json():{}; var e=sh[a]; if(!e)return {s:s,rows:[]}; if(Array.isArray(e))return {s:s,rows:e}; return {s:s,rows:e.rows,n:e.n,un:e.unspent_n,uns:e.unspent_sats}}
+  summ().then(function(s){var el=document.getElementById("qcLedger"); if(!s||!el||!s.spent_status_electrum_read)return;
+    el.innerHTML='<b>'+n(s.unspent.sats/1e8,0)+' BTC</b> in <b>'+n(s.unspent.outputs,0)+'</b> unspent pay-to-public-key outputs across <b>'+n(s.unspent.keys,0)+'</b> keys, in blocks 0 to '+n(s.coverage.blocks[1],0)+' (3 Jan 2009 to '+s.coverage.last_block_time.slice(0,10)+'), the genesis output excluded. Spent status: two Electrum servers on '+s.spent_status_electrum_read+', plus spends found since by Movement Watch; exported '+s.generated_at.slice(0,10)+'. <a href="/bitcoin-observatory/">Open the Bitcoin Cryptographic Observatory</a>.'});
   async function rpc(m,p){var r=await fetch("https://ethereum-rpc.publicnode.com",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:m,params:p}),credentials:"omit",referrerPolicy:"no-referrer"});var j=await r.json();if(j.error)throw new Error(j.error.message);return j.result}
   async function eth(a){
     var x=await Promise.all([rpc("eth_getCode",[a,"latest"]),rpc("eth_getTransactionCount",[a,"latest"]),rpc("eth_getBalance",[a,"latest"])]);
