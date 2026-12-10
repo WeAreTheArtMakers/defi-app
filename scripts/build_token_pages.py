@@ -5,7 +5,8 @@ Standard library only. Reads https://app.wearetheartmakers.com/api/public/catalo
 
   tokens/index.html                       list of every catalog entry, grouped by network
   tokens/<network>/<address>/index.html   one page per entry (TON "0:…" addresses use "0-…" in the path)
-  sitemap.xml                             home, method, pricing / terms / privacy / legal and the indexable token pages
+  sitemap.xml                             home, method, pricing / terms / privacy / legal, the pages linked from llms.txt
+                                          (research, observatory, free tools; no noindex) and the indexable token pages
   llms-full.txt                           long-form summary for LLM tools, with the indexable token list
 
 Only fields of our own public catalog are used. Third-party-derived fields (for example the TON
@@ -607,6 +608,29 @@ def git_lastmod(path: Path) -> str | None:
     return iso_z(out) if out else None
 
 
+LLMS_PAGE_RE = re.compile(r"\]\((" + re.escape(SITE) + r"/[^)\s#?]*/)\)")
+NOINDEX_RE = re.compile(r"<meta\s+name=\"robots\"\s+content=\"[^\"]*noindex", re.I)
+
+
+def curated_pages(out: Path) -> list[str]:
+    """Hand-written pages linked from llms.txt (the curated public index): research notes, the observatory, free tools,
+    campaigns. Only a link ending in "/" whose index.html exists and carries no robots noindex is listed; tokens/ and app/
+    are left out (tokens come from the catalog below). Pages made for one recipient and not linked there stay unlisted."""
+    p = out / "llms.txt"
+    if not p.is_file():
+        return []
+    pages: list[str] = []
+    for m in LLMS_PAGE_RE.finditer(p.read_text(encoding="utf-8")):
+        url = m.group(1)
+        rel = url[len(SITE):].strip("/")
+        if not rel or rel.split("/")[0] in ("tokens", "app") or url in pages:
+            continue
+        f = out / rel / "index.html"
+        if f.is_file() and not NOINDEX_RE.search(f.read_text(encoding="utf-8")):
+            pages.append(url)
+    return pages
+
+
 def sitemap(catalog: dict, entries: list[dict], out: Path) -> str:
     urls = []
     home_mod = git_lastmod(out / "index.html")
@@ -614,6 +638,11 @@ def sitemap(catalog: dict, entries: list[dict], out: Path) -> str:
     urls.append((f"{SITE}/tokens/", iso_z(catalog["generated_at"])))
     for url in STATIC_PAGES:
         urls.append((url, git_lastmod(out / url[len(SITE):].strip("/") / "index.html")))
+    listed = {u for u, _ in urls}
+    for url in curated_pages(out):
+        if url not in listed:
+            listed.add(url)
+            urls.append((url, git_lastmod(out / url[len(SITE):].strip("/") / "index.html")))
     for e in sorted(entries, key=lambda x: page_path(x)):
         if indexable(e, catalog):
             urls.append((SITE + page_path(e), iso_z(e.get("covered_until")) or iso_z(catalog["generated_at"])))
