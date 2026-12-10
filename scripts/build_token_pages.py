@@ -47,8 +47,8 @@ STATIC_PAGES = (METHOD_URL, *CASE_STUDY_URLS, PRICING_URL, TERMS_URL, PRIVACY_UR
 REPO_URL = "https://github.com/WeAreTheArtMakers/defi-intelligence"
 EMAIL = "admin@wearetheartmakers.com"
 INDEPENDENCE = "Independent analytics; not affiliated with the projects or exchanges listed."
-STATUS_LABEL = {"available": "Available", "collecting": "Collecting", "stale": "Stale"}
-STATUS_BADGE = {"available": "ok", "collecting": "col", "stale": "stale"}
+STATUS_LABEL = {"available": "Available", "collecting": "Collecting", "on_hold": "On hold", "stale": "Stale"}
+STATUS_BADGE = {"available": "ok", "collecting": "col", "on_hold": "stale", "stale": "stale"}
 VM_LABEL = {"evm": "EVM", "svm": "SVM", "tvm": "TVM"}
 ADDRESS_LABEL = {"evm": "Contract address", "svm": "Mint address", "tvm": "Jetton master address"}
 ORG = {
@@ -310,6 +310,8 @@ def status_text(entry: dict, catalog: dict) -> str:
         return f"{since}{ready}"
     if st == "stale":
         return f"no fresh coverage for more than {catalog.get('stale_after_hours', 28)} hours; last covered {fmt_dt(entry.get('covered_until'))}"
+    if st == "on_hold":
+        return "held by the latest data-quality audit until it passes again"
     return esc(str(st))
 
 
@@ -492,16 +494,16 @@ def network_order(catalog: dict) -> list[dict]:
 
 
 def sort_key(entry: dict):
-    order = {"available": 0, "collecting": 1, "stale": 2}
+    order = {"available": 0, "collecting": 1, "on_hold": 2, "stale": 3}
     return (order.get(entry.get("status"), 9), (entry.get("symbol") or "~").lower(), entry["address"].lower())
 
 
 def index_page(catalog: dict, entries: list[dict]) -> str:
-    counts = {s: sum(1 for e in entries if e.get("status") == s) for s in ("available", "collecting", "stale")}
+    counts = {s: sum(1 for e in entries if e.get("status") == s) for s in ("available", "collecting", "on_hold", "stale")}
     nets = [n for n in network_order(catalog) if any(e["network"] == n["key"] for e in entries)]
     summary = (
         f"{len(entries)} tokens on {len(nets)} networks: {counts['available']} available, "
-        f"{counts['collecting']} collecting, {counts['stale']} stale."
+        f"{counts['collecting']} collecting, " + (f"{counts['on_hold']} on hold, " if counts["on_hold"] else "") + f"{counts['stale']} stale."
     )
     body = [
         '<p class="crumbs"><a href="/">Home</a> / Tokens</p>\n',
@@ -510,7 +512,8 @@ def index_page(catalog: dict, entries: list[dict]) -> str:
         f'TON every {catalog.get("ton_refresh_every_hours", 3)} h, Solana every {catalog.get("solana_refresh_every_hours", 1)} h · '
         f'machine-readable: <a href="{CATALOG_URL}">public catalog API (JSON)</a></p>\n',
         f'<p class="intro">{esc(summary)} Swaps are decoded directly from the chain; a token is <b>available</b> once it has at least '
-        f'{catalog.get("min_history_hours", 72)} hours of verified history, <b>collecting</b> before that, and <b>stale</b> when coverage has not been refreshed '
+        f'{catalog.get("min_history_hours", 72)} hours of verified history, <b>collecting</b> before that, <b>on hold</b> while the latest data-quality audit does not '
+        f'pass for it, and <b>stale</b> when coverage has not been refreshed '
         f'for more than {catalog.get("stale_after_hours", 28)} hours. Every anomaly finding on the EVM networks carries an Evidence Card.</p>\n',
         '<ul class="netnav" aria-label="Networks">' + "".join(f'<li><a href="#{esc(n["key"])}">{esc(n["name"])}</a></li>' for n in nets) + "</ul>\n",
     ]
@@ -646,6 +649,7 @@ def llms_full(catalog: dict, entries: list[dict]) -> str:
         "",
         f"- available: at least {catalog.get('min_history_hours', 72)} hours of verified history",
         "- collecting: history is still being gathered; the ready date is an estimate",
+        "- on hold: held by the latest data-quality audit until it passes again",
         f"- stale: coverage not refreshed for more than {catalog.get('stale_after_hours', 28)} hours",
         "",
         "## Available tokens",
