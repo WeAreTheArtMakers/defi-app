@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://defi.wearetheartmakers.com/</loc><lastmod>2026-12-09T15:31:47Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/</loc><lastmod>2026-12-10T01:36:52Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/</loc><lastmod>2026-12-10T01:36:54Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/</loc><lastmod>2026-12-10T08:14:39Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/method/</loc><lastmod>2026-12-05T14:34:29Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/case-studies/zora-base/</loc><lastmod>2026-12-07T06:20:54Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/research/binance-14-outflow-2026-10-29/</loc><lastmod>2026-12-07T07:49:12Z</lastmod></url>
@@ -26,14 +26,12 @@
   <url><loc>https://defi.wearetheartmakers.com/tokens/avalanche/0x420fca0121dc28039145009570975747295f2329/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/avalanche/0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/avalanche/0x8729438eb15e2c8b576fcc6aecda6a148776c0f5/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x07b3d902783c3c12b077508c3b5c00113d1291d0/</loc><lastmod>2026-12-09T13:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x11030f79109269d796fd0fb956d6244e502757f7/</loc><lastmod>2026-12-09T14:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x1111111111166b7fe7bd91427724b487980afc69/</loc><lastmod>2026-12-09T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x5576d6ed9181f2225aff5282ac0ed29f755437ea/</loc><lastmod>2026-12-09T14:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x853a7c99227499dba9db8c3a02aa691afdebf841/</loc><lastmod>2026-12-09T14:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x940181a94a35a4569e4529a3cdfb74e38fd98631/</loc><lastmod>2026-12-09T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083/</loc><lastmod>2026-12-09T14:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3/</loc><lastmod>2026-12-09T14:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x07b3d902783c3c12b077508c3b5c00113d1291d0/</loc><lastmod>2026-12-10T01:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x11030f79109269d796fd0fb956d6244e502757f7/</loc><lastmod>2026-12-10T01:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x5576d6ed9181f2225aff5282ac0ed29f755437ea/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x853a7c99227499dba9db8c3a02aa691afdebf841/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083/</loc><lastmod>2026-12-10T01:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/base/0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x111111111117dc0aa78b770fa6a738034120c302/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x163f8c2467924be0ae7b5347228cabf260318753/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
@@ -46,7 +44,6 @@
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x6b3595068778dd592e39a122f4f5a5cf09c90fe2/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x6f40d4a6237c257fff2db00fa0510deeecd303eb/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x77146784315ba81904d654466968e3a7c196d1f3/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9/</loc><lastmod>2026-12-09T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0x808507121b80c02388fad14726482e061b8da827/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0xc00e94cb662c3520282e6f5717214004a7f26888/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/ethereum/0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
@@ -65,19 +62,13 @@
   <url><loc>https://defi.wearetheartmakers.com/tokens/optimism/0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/optimism/0xe0080d2f853ecddbd81a643dc10da075df26fd3f/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
   <url><loc>https://defi.wearetheartmakers.com/tokens/optimism/0xfdb794692724153d1488ccdbe0c56c252596735f/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-0d716e395b44e9f756f3bc76b268f3bafba85fd4b9b85e5599e2b37a2f9a1f3d/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-3690254dc15b2297610cda60744a45f2b710aa4234b89adb630e99d79b01bd4f/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-4a31f8d7fdafddb0e2e6fa3bb1c95672b453fbfca2a7cc6bfa274d6419cef681/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-59fdc69f3f20ebe4a513b3468dc61d194c3864a4464e3662c903648d1a52e6e0/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-5a0a05303a873a80708d967fe82736f4995b3bf581bbc18a1abe1fa8d48b5a9d/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-8ce031330d514babb91a4a87505fef3ebbf685f4cf430ded4478f5acb8ca33a8/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-ae3e6d351e576276e439e7168117fd64696fd6014cb90c77b2f2cbaacd4fcc00/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-afc49cb8786f21c87045b19ede78fc6b46c51048513f8e9a6d44060199c1bf0c/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-fe72f474373e97032441bdb873f9a6d3ad10bab08e6dbc7befa5e42b695f5400/</loc><lastmod>2026-12-10T00:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/bitcoin-observatory/</loc><lastmod>2026-12-04T22:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/</loc><lastmod>2026-12-05T10:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/tr/</loc><lastmod>2026-12-05T13:30:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/</loc><lastmod>2026-12-06T12:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/tr/</loc><lastmod>2026-12-06T12:00:00Z</lastmod></url>
-  <url><loc>https://defi.wearetheartmakers.com/quantum-readiness/</loc><lastmod>2026-12-04T22:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-0d716e395b44e9f756f3bc76b268f3bafba85fd4b9b85e5599e2b37a2f9a1f3d/</loc><lastmod>2026-12-10T05:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-3690254dc15b2297610cda60744a45f2b710aa4234b89adb630e99d79b01bd4f/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-4a31f8d7fdafddb0e2e6fa3bb1c95672b453fbfca2a7cc6bfa274d6419cef681/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-59fdc69f3f20ebe4a513b3468dc61d194c3864a4464e3662c903648d1a52e6e0/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-5a0a05303a873a80708d967fe82736f4995b3bf581bbc18a1abe1fa8d48b5a9d/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-8ce031330d514babb91a4a87505fef3ebbf685f4cf430ded4478f5acb8ca33a8/</loc><lastmod>2026-12-10T05:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-ae3e6d351e576276e439e7168117fd64696fd6014cb90c77b2f2cbaacd4fcc00/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-afc49cb8786f21c87045b19ede78fc6b46c51048513f8e9a6d44060199c1bf0c/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
+  <url><loc>https://defi.wearetheartmakers.com/tokens/ton/0-fe72f474373e97032441bdb873f9a6d3ad10bab08e6dbc7befa5e42b695f5400/</loc><lastmod>2026-12-10T02:00:00Z</lastmod></url>
 </urlset>
