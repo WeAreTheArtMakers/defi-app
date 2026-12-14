@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:07.146
+Aralık 2026'da, 2009 ve 2010 yıllarından kalma 402 Bitcoin çıktısı uyandı.
+
+00:00:08.350 --> 00:00:14.014
+Her biri bir açık anahtara bağlı 50 BTC tutuyordu ve 16 yıldan uzun süredir hareket etmemişti.
+
+00:00:15.850 --> 00:00:23.194
+3 Aralık ile 10 Aralık arasında 240 blokta harcandılar: 20.100 BTC.
+
+00:00:24.850 --> 00:00:31.738
+En yoğun gün 4 Aralık'tı: 103 çıktı, 5.150 BTC.
+
+00:00:32.940 --> 00:00:42.708
+402 harcama işleminin 366 tanesi aynı şekilde kurulmuş. Bu bir yazılım kalıbı; her coin'i tek bir tarafın taşıdığını kanıtlamaz.
+
+00:00:43.910 --> 00:00:52.814
+Her coin, açık anahtarı henüz zincirde görünmeyen bir çıktıya gitti. Son kontrolümüzde 404 hedef çıktının hiçbiri yeniden hareket etmemişti.
+
+00:00:54.010 --> 00:01:00.370
+Bir harcama saldırı değildir. Bitcoin imzalarını kırabilecek, kamuoyunca bilinen bir kuantum bilgisayar yok.
+
+00:01:01.570 --> 00:01:12.418
+Tüm erken pay-to-public-key çıktılarını blok blok izliyoruz. Her hareket, bloğu ve işlemiyle araştırma sayfamızda; bir sonraki hareket olduğunda mesaj alabilirsiniz.
+
+00:01:13.620 --> 00:01:17.196
+WATAM Intelligence. Güvenmeden önce doğrula.
+
