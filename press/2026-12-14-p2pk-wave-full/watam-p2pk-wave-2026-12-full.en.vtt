@@ -1,0 +1,29 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:07.146
+In December 2026, 402 Bitcoin outputs from 2009 and 2010 woke up.
+
+00:00:08.350 --> 00:00:14.014
+Each held 50 BTC behind a public key, and had not moved for more than 16 years.
+
+00:00:15.850 --> 00:00:23.194
+Between 3 December and 10 December, they were spent in 240 blocks: 20,100 BTC.
+
+00:00:24.850 --> 00:00:31.738
+The busiest day was 4 December: 103 outputs, 5,150 BTC.
+
+00:00:32.940 --> 00:00:42.708
+366 of the 402 spending transactions are built the same way. That is a software pattern, not proof that one party moved every coin.
+
+00:00:43.910 --> 00:00:52.814
+Every coin went to an output whose public key is not yet on chain. At our last check, none of the 404 destination outputs had moved again.
+
+00:00:54.010 --> 00:01:00.370
+A spend is not an attack. No quantum computer able to break Bitcoin signatures is publicly known.
+
+00:01:01.570 --> 00:01:12.418
+We watch every early pay-to-public-key output, block by block. Every movement is on our research page, with its block and transaction, and you can get a message when the next one moves.
+
+00:01:13.620 --> 00:01:17.196
+WATAM Intelligence. Verify before you trust.
+
