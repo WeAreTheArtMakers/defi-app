@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XVS market quality on Binance, Gate and MEXC: public order-book sample | WATAM Research</title>
+<meta name="description" content="A market-level sample of public order-book depth and spread for XVS on Binance, Gate and MEXC, one week to 2026-12-14. Not a verdict on any firm or agreement.">
+<link rel="canonical" href="https://defi.wearetheartmakers.com/research/xvs-market-quality-2026-12/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WATAM DeFi Intelligence">
+<meta property="og:url" content="https://defi.wearetheartmakers.com/research/xvs-market-quality-2026-12/">
+<meta property="og:title" content="XVS market quality on Binance, Gate and MEXC: public order-book sample | WATAM Research">
+<meta property="og:description" content="A market-level sample of public order-book depth and spread for XVS on Binance, Gate and MEXC, one week to 2026-12-14. Not a verdict on any firm or agreement.">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defi.wearetheartmakers.com/#org","name":"WATAM Intelligence","alternateName":["WATAM","We Are The Art Makers"],"url":"https://defi.wearetheartmakers.com/","email":"admin@wearetheartmakers.com","logo":"https://defi.wearetheartmakers.com/assets/favicon.svg"},{"@type":"WebPage","@id":"https://defi.wearetheartmakers.com/research/xvs-market-quality-2026-12/#page","url":"https://defi.wearetheartmakers.com/research/xvs-market-quality-2026-12/","name":"XVS public order-book depth and spread, 2026-12-07 to 2026-12-14","datePublished":"2026-12-15","publisher":{"@id":"https://defi.wearetheartmakers.com/#org"},"isPartOf":{"@type":"WebSite","name":"WATAM DeFi Intelligence","url":"https://defi.wearetheartmakers.com/"},"about":"Market-level depth and spread of the XVS token on Binance, Gate and MEXC from public order books; not a verdict on any firm."}]}</script>
+<style>
+.mm{--a:#38d3f0;--b:#5b8cff;--w:#f2b45e}
+.mm .hero{background:radial-gradient(1100px 520px at 85% -20%,rgba(91,140,255,.18),transparent 60%),var(--bg);border-bottom:1px solid var(--line-soft)}
+.mm .hero .wrap{padding-top:56px;padding-bottom:48px}
+.mm .k{color:var(--w);font-weight:700;letter-spacing:.16em;font-size:12.5px;text-transform:uppercase;margin:0 0 14px}
+.mm h1{font:800 clamp(30px,4.6vw,54px)/1.06 var(--display,inherit);letter-spacing:-.02em;margin:0 0 16px;max-width:22ch}
+.mm .sub{font-size:clamp(17px,1.6vw,20px);color:var(--ink-2);max-width:62ch;margin:0 0 18px}
+.mm .ctas{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 8px}
+.mm .sec{padding:44px 0;border-top:1px solid var(--line-soft)}
+.mm .sec.alt{background:var(--bg-2)}
+.mm h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 14px}
+.mm p,.mm li{max-width:74ch;color:var(--ink-2)}
+.mm ul.kp,.mm ol.ladder{padding-left:20px}
+.mm ul.kp li,.mm ol.ladder li{margin:0 0 10px}
+.mm ol.ladder li b,.mm ul.kp li b{color:var(--ink)}
+.mm .tag{display:inline-block;margin-left:8px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--ink-3);white-space:nowrap}
+.mm .tag.dev{border-color:var(--w);color:var(--w)}
+.mm .cant{border:1px solid var(--line);border-left:3px solid var(--w);border-radius:0 12px 12px 0;background:var(--surface);padding:6px 20px 8px;max-width:880px}
+.mm details{border-top:1px solid var(--line-soft);padding:12px 0;max-width:880px}
+.mm details summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.mm details p{margin:10px 0 0}
+.mm .fine{font-size:14px;color:var(--ink-3)}
+.mm .rep h2{margin-top:30px}.mm .rep h3{margin:24px 0 6px;font-size:19px}
+.mm .rep ul{padding-left:20px}.mm .rep li{margin:0 0 8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="top"><div class="in"><a class="brand" href="/" aria-label="WATAM DeFi Intelligence"><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg1)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg></a><nav class="main dk" aria-label="Main"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav><details class="menu"><summary>Menu</summary><nav class="main" aria-label="Menu"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav></details><a class="btn primary signin" href="https://app.wearetheartmakers.com/login">Sign in</a></div></header>
+<main id="main" class="mm" style="padding:0">
+<section class="hero"><div class="wrap">
+<p class="k">WATAM Intelligence · sample report</p>
+<h1>XVS: public order-book depth and spread, 2026-12-07 to 2026-12-14 (UTC, end exclusive)</h1>
+<p class="sub">A sample of WATAM's <a href="/market-maker-verification/">independent market-maker verification</a>: a market-level reading of public order books, not a verdict on any firm or agreement. It is a fixed one-week sample and does not update.</p>
+<p class="ctas"><a class="btn primary" href="mailto:admin@wearetheartmakers.com?subject=Independent%20market-maker%20report%20request">Request an independent report for your token</a><a class="btn" href="/market-maker-verification/">How the verification works</a></p>
+</div></section>
+<section class="sec"><div class="wrap rep">
+<p>In April 2024 a proposal on the Venus community forum asked to appoint a liquidity manager for XVS on Binance, Gate.io and MEXC (<a href="https://community.venus.io/t/appoint-skynet-trading-as-liquidity-manager-for-native-venus-tokens/4271" rel="noopener">https://community.venus.io/t/appoint-skynet-trading-as-liquidity-manager-for-native-venus-tokens/4271</a>). In July 2024 a second proposal asked for additional liquidity for the XVS/BNB pair on Binance (<a href="https://community.venus.io/t/proposal-liquidity-management-budget-increase-xvs-bnb/4482" rel="noopener">https://community.venus.io/t/proposal-liquidity-management-budget-increase-xvs-bnb/4482</a>). Neither forum post sets targets for depth or spread, or a reporting schedule.</p>
+<p>We sample public order books for XVS on these venues, so below is what they showed from 2026-12-07 to 2026-12-14. The readings are market-level: they include every participant's orders and say nothing about who provides the liquidity. We do not know whether the 2024 arrangement is still in place, and the XVS/BNB pair is not part of our sample.</p>
+<p>Disclosure: WATAM Intelligence sells market-quality data, including reports like this one. This page was drafted with AI assistance. Every figure below comes from one evidence file and passed an automated claim gate; the main figures were also recomputed independently from the raw data before publication. The evidence file is available on request.</p>
+<p><a href="mailto:admin@wearetheartmakers.com?subject=XVS%20evidence%20file%20request">Ask for the evidence file</a></p>
+<p>WATAM Intelligence read the public order books of the 10 venue pairs it tracks for XVS every 5 minutes. Public books show every participant's orders together, so these are market-level depth and spread readings: they do not identify any single market maker's orders and they are not a verdict on any agreement.</p>
+<p>Pairs shown: those on binance, gate, mexc. Every other pair is in the evidence file.</p>
+<h2>How to read it</h2>
+<ul>
+<li>A slot reaches a depth level only when BOTH the bid side and the ask side hold at least that much within the band. Empty and one-sided books count as not reaching it.</li>
+<li>Failed reads (errors, timeouts, rate limits, blocks) are left out of every share; they show up as lower coverage.</li>
+<li>Crossed books are left out as not assessable. A side whose depth is a truncated lower bound below a level is left out for that level only.</li>
+<li>Spread is the bid-ask spread in basis points of the mid price. The half-percent band is not measured.</li>
+<li>These are snapshots: liquidity between two reads is not observed.</li>
+</ul>
+<h2>binance XVSUSDT</h2>
+<p>Matched to XVS by price against the DEX reference (no listed contract). Coverage: 2,002 of the 2,016 expected slots were read (coverage 99.3%); 2,002 assessable slots.</p>
+<ul>
+<li>Two-sided quotes within ±1% of mid in 100.0% of assessable slots.</li>
+<li>Spread: median 19.5 bps, p90 28.8 bps.</li>
+<li>Depth within ±1% of mid, both sides at least: $5,000 per side in 0.1% of slots; $10,000 per side in 0.0% of slots; $25,000 per side in 0.0% of slots; $50,000 per side in 0.0% of slots; $100,000 per side in 0.0% of slots; $250,000 per side in 0.0% of slots.</li>
+<li>Median weaker side within ±1%: $2,824 (the smaller of bid and ask depth, over 2,002 slots).</li>
+<li>Depth within ±2% of mid, both sides at least: $5,000 per side in 30.9% of slots; $10,000 per side in 0.0% of slots; $25,000 per side in 0.0% of slots; $50,000 per side in 0.0% of slots; $100,000 per side in 0.0% of slots; $250,000 per side in 0.0% of slots.</li>
+<li>Median weaker side within ±2%: $4,583 (the smaller of bid and ask depth, over 2,002 slots).</li>
+</ul>
+<h2>gate XVS_USDT</h2>
+<p>Matched to XVS by a listed contract. Coverage: 2,001 of the 2,016 expected slots were read (coverage 99.3%); 2,001 assessable slots.</p>
+<ul>
+<li>Two-sided quotes within ±1% of mid in 99.95% of assessable slots.</li>
+<li>Spread: median 69.3 bps, p90 107.8 bps.</li>
+<li>Depth within ±1% of mid, both sides at least: $5,000 per side in 0.0% of slots; $10,000 per side in 0.0% of slots; $25,000 per side in 0.0% of slots; $50,000 per side in 0.0% of slots; $100,000 per side in 0.0% of slots; $250,000 per side in 0.0% of slots.</li>
+<li>Median weaker side within ±1%: $260 (the smaller of bid and ask depth, over 2,001 slots).</li>
+<li>Depth within ±2% of mid, both sides at least: $5,000 per side in 0.0% of slots; $10,000 per side in 0.0% of slots; $25,000 per side in 0.0% of slots; $50,000 per side in 0.0% of slots; $100,000 per side in 0.0% of slots; $250,000 per side in 0.0% of slots.</li>
+<li>Median weaker side within ±2%: $1,660 (the smaller of bid and ask depth, over 2,001 slots).</li>
+</ul>
+<h2>mexc XVSUSDT</h2>
+<p>Matched to XVS by a listed contract. Coverage: 1,966 of the 2,016 expected slots were read (coverage 97.5%); 1,966 assessable slots.</p>
+<ul>
+<li>Two-sided quotes within ±1% of mid in 63.2% of assessable slots.</li>
+<li>Spread: median 169.5 bps, p90 244.0 bps.</li>
+<li>Depth within ±1% of mid, both sides at least: $5,000 per side in 0.0% of slots; $10,000 per side in 0.0% of slots; $25,000 per side in 0.0% of slots; $50,000 per side in 0.0% of slots; $100,000 per side in 0.0% of slots; $250,000 per side in 0.0% of slots.</li>
+<li>Median weaker side within ±1%: $7 (the smaller of bid and ask depth, over 1,966 slots).</li>
+<li>Depth within ±2% of mid, both sides at least: $5,000 per side in 0.0% of slots; $10,000 per side in 0.0% of slots; $25,000 per side in 0.0% of slots; $50,000 per side in 0.0% of slots; $100,000 per side in 0.0% of slots; $250,000 per side in 0.0% of slots.</li>
+<li>Median weaker side within ±2%: $56 (the smaller of bid and ask depth, over 1,966 slots).</li>
+</ul>
+<h2>Method and reproduction</h2>
+<p>Source: public order-book reads by the WATAM CEX sampler, stored in ClickHouse table defi_chain.cex_depth_samples. Method mmv-kpis/0.1, task MMV-1214. Two independent query paths (SQL with server-side deduplication, and raw rows deduplicated in code) were compared on every field before the evidence file was written; they agree.</p>
+</div></section>
+</main>
+<script src="/assets/hit.js" defer></script>
+<footer class="sitefoot"><div class="in"><div><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg><p>WATAM Intelligence measures public market data and publishes verifiable aggregates.</p><p>Independent analytics; not affiliated with the projects or exchanges listed. Token and network names are trademarks of their owners. Informational, not investment advice.</p></div><ul><li><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a></li><li><a href="https://app.wearetheartmakers.com/tr-atlas">Türkiye Stress Atlas</a></li><li></li><li><a href="https://app.wearetheartmakers.com/platform">Data platform</a></li><li><a href="/tokens/">Token catalog</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="mailto:admin@wearetheartmakers.com">Contact: admin@wearetheartmakers.com</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/legal/">Legal</a></li></ul><div class="legal"><span>© 2026 WATAM Intelligence</span><span>Not investment advice</span></div></div></footer>
+</body>
+</html>

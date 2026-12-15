@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Independent market-maker verification from public order books | WATAM Intelligence</title>
+<meta name="description" content="An independent check of a token&#x27;s market quality on the exchanges named in a market-maker deal, read from public order books. Market-level depth and spread, with the limits stated. No data needed from the market maker.">
+<link rel="canonical" href="https://defi.wearetheartmakers.com/market-maker-verification/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WATAM DeFi Intelligence">
+<meta property="og:url" content="https://defi.wearetheartmakers.com/market-maker-verification/">
+<meta property="og:title" content="Independent market-maker verification from public order books | WATAM Intelligence">
+<meta property="og:description" content="An independent check of a token&#x27;s market quality on the exchanges named in a market-maker deal, read from public order books. Market-level depth and spread, with the limits stated. No data needed from the market maker.">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://defi.wearetheartmakers.com/#org","name":"WATAM Intelligence","alternateName":["WATAM","We Are The Art Makers"],"url":"https://defi.wearetheartmakers.com/","email":"admin@wearetheartmakers.com","logo":"https://defi.wearetheartmakers.com/assets/favicon.svg"},{"@type":"WebPage","@id":"https://defi.wearetheartmakers.com/market-maker-verification/#page","url":"https://defi.wearetheartmakers.com/market-maker-verification/","name":"Independent market-maker verification from public order books | WATAM Intelligence","description":"An independent check of a token's market quality on the exchanges named in a market-maker deal, read from public order books. Market-level depth and spread, with the limits stated. No data needed from the market maker.","datePublished":"2026-12-15","isPartOf":{"@type":"WebSite","name":"WATAM DeFi Intelligence","url":"https://defi.wearetheartmakers.com/"},"publisher":{"@id":"https://defi.wearetheartmakers.com/#org"},"mainEntity":{"@id":"https://defi.wearetheartmakers.com/market-maker-verification/#service"}},{"@type":"Service","@id":"https://defi.wearetheartmakers.com/market-maker-verification/#service","name":"WATAM independent market-maker verification","serviceType":"Market-quality verification from public order books","description":"An independent check of a token's market quality on the exchanges named in a market-maker deal, read from public order books. Market-level depth and spread, with the limits stated. No data needed from the market maker.","provider":{"@id":"https://defi.wearetheartmakers.com/#org"},"audience":{"@type":"BusinessAudience","name":"DAO delegates, treasury committees, token teams and DeFi risk managers"},"url":"https://defi.wearetheartmakers.com/market-maker-verification/"},{"@type":"FAQPage","@id":"https://defi.wearetheartmakers.com/market-maker-verification/#faq","mainEntity":[{"@type":"Question","name":"How can a DAO check its market maker independently?","acceptedAnswer":{"@type":"Answer","text":"Read the public order books of the token on the exchanges named in the deal, on a fixed schedule, and compute depth, spread and two-sided presence from them. WATAM does this about every 5 minutes and needs no data from the market maker. The result is a market-level reading, not a verdict on a firm."}},{"@type":"Question","name":"Can public order books show which market maker placed an order?","acceptedAnswer":{"@type":"Answer","text":"No. Public order books on the exchanges we read do not show who placed an order; they show every participant's orders together. WATAM never states that a market maker met or missed a deal on the strength of public books alone. Tying a reading to a firm needs another step: the on-chain token trail, a before-and-after comparison around a public mandate start, or, with consent, the firm's own order export."}},{"@type":"Question","name":"What is ±1% depth?","acceptedAnswer":{"@type":"Answer","text":"It is the order-book depth within 1% above and below the mid price. WATAM counts a slot only when both the bid side and the ask side hold the stated amount, and it leads with ±1% because a ±2% band counts orders far from the price the same as orders next to it. This is a WATAM method choice."}},{"@type":"Question","name":"Does WATAM need API keys or data from the market maker?","acceptedAnswer":{"@type":"Answer","text":"No. The readings come from public order books. Consent reconciliation, which would use the market maker's own order export, is in development; pilot by request."}},{"@type":"Question","name":"Can WATAM tell me whether my market maker met its agreement?","acceptedAnswer":{"@type":"Answer","text":"Not from public books alone. Agreed thresholds are often not published in the proposals we have read, so we report a depth curve at several levels, with coverage and the limits of the method. It is evidence about the market the agreement is meant to produce."}},{"@type":"Question","name":"What does the sample report show?","acceptedAnswer":{"@type":"Answer","text":"A one-week, market-level reading of XVS on Binance, Gate and MEXC: two-sided quotes, spread and depth at several levels, with coverage. It says nothing about any named firm. See the XVS sample report."}},{"@type":"Question","name":"What is consent reconciliation, and is it live?","acceptedAnswer":{"@type":"Answer","text":"With the market maker's consent, its own order export is checked against WATAM's independent snapshots, which gives the verified share of depth. It is not live: in development; pilot by request."}}]}]}</script>
+<style>
+.mm{--a:#38d3f0;--b:#5b8cff;--w:#f2b45e}
+.mm .hero{background:radial-gradient(1100px 520px at 85% -20%,rgba(91,140,255,.18),transparent 60%),var(--bg);border-bottom:1px solid var(--line-soft)}
+.mm .hero .wrap{padding-top:56px;padding-bottom:48px}
+.mm .k{color:var(--w);font-weight:700;letter-spacing:.16em;font-size:12.5px;text-transform:uppercase;margin:0 0 14px}
+.mm h1{font:800 clamp(30px,4.6vw,54px)/1.06 var(--display,inherit);letter-spacing:-.02em;margin:0 0 16px;max-width:22ch}
+.mm .sub{font-size:clamp(17px,1.6vw,20px);color:var(--ink-2);max-width:62ch;margin:0 0 18px}
+.mm .ctas{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 8px}
+.mm .sec{padding:44px 0;border-top:1px solid var(--line-soft)}
+.mm .sec.alt{background:var(--bg-2)}
+.mm h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 14px}
+.mm p,.mm li{max-width:74ch;color:var(--ink-2)}
+.mm ul.kp,.mm ol.ladder{padding-left:20px}
+.mm ul.kp li,.mm ol.ladder li{margin:0 0 10px}
+.mm ol.ladder li b,.mm ul.kp li b{color:var(--ink)}
+.mm .tag{display:inline-block;margin-left:8px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--ink-3);white-space:nowrap}
+.mm .tag.dev{border-color:var(--w);color:var(--w)}
+.mm .cant{border:1px solid var(--line);border-left:3px solid var(--w);border-radius:0 12px 12px 0;background:var(--surface);padding:6px 20px 8px;max-width:880px}
+.mm details{border-top:1px solid var(--line-soft);padding:12px 0;max-width:880px}
+.mm details summary{cursor:pointer;font-weight:600;color:var(--ink)}
+.mm details p{margin:10px 0 0}
+.mm .fine{font-size:14px;color:var(--ink-3)}
+.mm .rep h2{margin-top:30px}.mm .rep h3{margin:24px 0 6px;font-size:19px}
+.mm .rep ul{padding-left:20px}.mm .rep li{margin:0 0 8px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="top"><div class="in"><a class="brand" href="/" aria-label="WATAM DeFi Intelligence"><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg1)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg></a><nav class="main dk" aria-label="Main"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav><details class="menu"><summary>Menu</summary><nav class="main" aria-label="Menu"><a href="/tokens/">Tokens</a><a href="/method/">Method</a><a href="/pricing/">Pricing</a><a href="/live-pro/">Live Pro</a><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a><a href="https://app.wearetheartmakers.com/partners">Partners</a></nav></details><a class="btn primary signin" href="https://app.wearetheartmakers.com/login">Sign in</a></div></header>
+<main id="main" class="mm" style="padding:0">
+<section class="hero"><div class="wrap">
+<p class="k">WATAM Intelligence</p>
+<h1>Independent market-maker verification, read from public order books</h1>
+<p class="sub">An independent check of a token's market quality on the exchanges named in a market-maker (MM) deal. We read the public order books about every 5 minutes. We need no cooperation, no API keys and no data from the market maker.</p>
+<p class="ctas"><a class="btn primary" href="mailto:admin@wearetheartmakers.com?subject=Independent%20market-maker%20report%20request">Request an independent report for your token</a><a class="btn" href="/research/xvs-market-quality-2026-12/">See the XVS sample report</a></p>
+<p class="fine">Informational, not investment advice. Readings are market-level and never a verdict on a named firm.</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2>What we measure</h2>
+<p>Each reading is a slot of one token on one exchange pair, taken about every 5 minutes. A slot counts toward a depth level only when BOTH the bid side and the ask side hold at least that much within the band around the mid price.</p>
+<ul class="kp">
+<li><b>Two-sided quotes:</b> the share of assessable slots in which both bid and ask orders rest within ±1% of mid.</li>
+<li><b>Spread:</b> the median and the p90 of the bid-ask spread, in basis points (bps) of the mid price.</li>
+<li><b>Depth curve:</b> the share of slots in which both sides hold at least $5,000, $10,000, $25,000, $50,000, $100,000 and $250,000 within ±1% of mid, and the same within ±2%. Agreed thresholds are often not published in the proposals we have read, so we show the whole curve, not a pass or fail.</li>
+<li><b>Median weaker side:</b> in each slot the smaller of bid depth and ask depth; we report its median, which shows the scale behind a share of zero.</li>
+<li><b>Coverage:</b> read slots against expected slots. Failed reads (errors, timeouts, rate limits, blocks) are excluded from every share and show up as lower coverage. Crossed books are excluded as not assessable. Empty and one-sided books count as not reaching a level.</li>
+</ul>
+<p>Readings are snapshots, not a continuous record: liquidity between two reads is not observed. The half-percent band is not measured and never interpolated.</p>
+<p><b>Why ±1% leads.</b> A ±2% band counts orders placed far from the price the same as orders next to it, so we lead with ±1% and show ±2% beside it. This is WATAM's method choice, not a market standard.</p>
+</div></section>
+<section class="sec alt"><div class="wrap">
+<h2>What public order books can and cannot show</h2>
+<div class="cant">
+<p>Public order books on the exchanges we read do not show who placed an order. A public book shows every participant's orders together, so our readings are market-level: they never say which firm placed an order.</p>
+<p>WATAM never states that a market maker met or missed a deal on the strength of public books alone.</p>
+</div>
+<h3 style="margin:26px 0 8px">How a reading can be tied to a firm: the attribution ladder</h3>
+<p>Three steps, each with a different strength of proof. The first two are research studies we can run on request, not a standing product. The third is not built yet.</p>
+<ol class="ladder">
+<li><b>On-chain token trail</b> <span class="tag">on request</span><br>If the deal included a published token loan, we can follow the tokens on chain: treasury, market-maker wallet, exchange deposit. It shows where the loaned tokens went. It does not show which orders on a book belong to the firm.</li>
+<li><b>Before and after a public mandate start</b> <span class="tag">on request</span><br>We can compare depth and spread before and after a publicly announced start date with control tokens that had no change. It is statistical evidence that market quality moved around that date, not proof of who caused it.</li>
+<li><b>Consent reconciliation</b> <span class="tag dev">in development; pilot by request</span><br>With the market maker's consent, its own order export is checked against our independent snapshots. The result is the verified share of the book's depth that the firm's orders account for. This is not built yet.</li>
+</ol>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2>Who it is for</h2>
+<ul class="kp">
+<li><b>DAO delegates and treasury committees</b> that pay a market maker from the treasury and want a second source.</li>
+<li><b>Token teams</b> that want to see their own market quality, venue by venue, before and after a mandate.</li>
+<li><b>DeFi risk managers</b> who need depth and spread on the exchanges where a token trades.</li>
+</ul>
+</div></section>
+<section class="sec alt"><div class="wrap">
+<h2>Sample and coverage</h2>
+<p>A real sample: <a href="/research/xvs-market-quality-2026-12/">XVS market quality on Binance, Gate and MEXC, 2026-12-07 to 2026-12-14</a>. The exchanges are the ones named in a 2024 Venus forum proposal. The sample is market-level and says nothing about any firm.</p>
+<p>On 2026-12-14 (UTC) the WATAM sampler held public order-book reads for 70 tokens on 23 exchanges, 671 token-exchange pairs in all. The earliest stored read is from 2026-11-05. A token we do not yet read starts from the day we add it, with no earlier history. Each report states whether a pair is matched to the token by a listed contract or by price against a DEX reference.</p>
+</div></section>
+<section class="sec"><div class="wrap">
+<h2>Request a report</h2>
+<p>Tell us the token and the exchanges named in your deal. We answer with scope and timing. Pricing is on the <a href="/pricing/">pricing page</a>.</p>
+<p class="ctas"><a class="btn primary" href="mailto:admin@wearetheartmakers.com?subject=Independent%20market-maker%20report%20request">Request an independent report for your token</a><a class="btn" href="/pricing/">Pricing</a></p>
+</div></section>
+<section class="sec alt"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>How can a DAO check its market maker independently?</summary><p>Read the public order books of the token on the exchanges named in the deal, on a fixed schedule, and compute depth, spread and two-sided presence from them. WATAM does this about every 5 minutes and needs no data from the market maker. The result is a market-level reading, not a verdict on a firm.</p></details>
+<details><summary>Can public order books show which market maker placed an order?</summary><p>No. Public order books on the exchanges we read do not show who placed an order; they show every participant's orders together. WATAM never states that a market maker met or missed a deal on the strength of public books alone. Tying a reading to a firm needs another step: the on-chain token trail, a before-and-after comparison around a public mandate start, or, with consent, the firm's own order export.</p></details>
+<details><summary>What is ±1% depth?</summary><p>It is the order-book depth within 1% above and below the mid price. WATAM counts a slot only when both the bid side and the ask side hold the stated amount, and it leads with ±1% because a ±2% band counts orders far from the price the same as orders next to it. This is a WATAM method choice.</p></details>
+<details><summary>Does WATAM need API keys or data from the market maker?</summary><p>No. The readings come from public order books. Consent reconciliation, which would use the market maker's own order export, is in development; pilot by request.</p></details>
+<details><summary>Can WATAM tell me whether my market maker met its agreement?</summary><p>Not from public books alone. Agreed thresholds are often not published in the proposals we have read, so we report a depth curve at several levels, with coverage and the limits of the method. It is evidence about the market the agreement is meant to produce.</p></details>
+<details><summary>What does the sample report show?</summary><p>A one-week, market-level reading of XVS on Binance, Gate and MEXC: two-sided quotes, spread and depth at several levels, with coverage. It says nothing about any named firm. See the XVS sample report.</p></details>
+<details><summary>What is consent reconciliation, and is it live?</summary><p>With the market maker's consent, its own order export is checked against WATAM's independent snapshots, which gives the verified share of depth. It is not live: in development; pilot by request.</p></details>
+</div></section>
+</main>
+<script src="/assets/hit.js" defer></script>
+<footer class="sitefoot"><div class="in"><div><svg class="logo" viewBox="0 0 236 32" role="img" aria-label="WATAM DeFi Intelligence" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b8cff"/><stop offset="1" stop-color="#38d3f0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="#0e1525"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="url(#wg2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="9" r="2.2" fill="#38d3f0"/><rect x=".5" y=".5" width="31" height="31" rx="7.5" fill="none" stroke="currentColor" stroke-opacity=".28"/><text x="42" y="21.5" font-size="16" font-weight="650" fill="currentColor" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">WATAM <tspan fill-opacity=".72">DeFi Intelligence</tspan></text></svg><p>WATAM Intelligence measures public market data and publishes verifiable aggregates.</p><p>Independent analytics; not affiliated with the projects or exchanges listed. Token and network names are trademarks of their owners. Informational, not investment advice.</p></div><ul><li><a href="https://app.wearetheartmakers.com/tr-index">Türkiye Liquidity Index</a><a href="/bitcoin-observatory/">Observatory</a><a href="/press/">Press</a></li><li><a href="https://app.wearetheartmakers.com/tr-atlas">Türkiye Stress Atlas</a></li><li></li><li><a href="https://app.wearetheartmakers.com/platform">Data platform</a></li><li><a href="/tokens/">Token catalog</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="mailto:admin@wearetheartmakers.com">Contact: admin@wearetheartmakers.com</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/legal/">Legal</a></li></ul><div class="legal"><span>© 2026 WATAM Intelligence</span><span>Not investment advice</span></div></div></footer>
+</body>
+</html>
