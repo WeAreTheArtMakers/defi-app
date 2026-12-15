@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>WATAM Intelligence: on-chain research</title>
-  <subtitle>Reproducible on-chain research. Every page links its data.</subtitle>
+  <subtitle>Reproducible on-chain research.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://defi.wearetheartmakers.com/research/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/"/>
   <id>https://defi.wearetheartmakers.com/research/feed.xml</id>

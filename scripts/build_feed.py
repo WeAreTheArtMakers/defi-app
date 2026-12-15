@@ -54,7 +54,7 @@ def render(items: list[dict]) -> str:
     lines = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom">',
              "  <title>WATAM Intelligence: on-chain research</title>",
-             "  <subtitle>Reproducible on-chain research. Every page links its data.</subtitle>",
+             "  <subtitle>Reproducible on-chain research.</subtitle>",
              f'  <link rel="self" type="application/atom+xml" href="{FEED_URL}"/>',
              f'  <link rel="alternate" type="text/html" href="{SITE}"/>',
              f"  <id>{FEED_URL}</id>",
