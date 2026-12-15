@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>WATAM Intelligence: on-chain research</title>
+  <subtitle>Reproducible on-chain research. Every page links its data.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://defi.wearetheartmakers.com/research/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/"/>
+  <id>https://defi.wearetheartmakers.com/research/feed.xml</id>
+  <updated>2026-12-14T17:34:01Z</updated>
+  <author><name>WATAM Intelligence</name><uri>https://defi.wearetheartmakers.com/</uri></author>
+  <entry>
+    <title>The December 2026 P2PK wave: 20,100 BTC of 2009–2010 coins moved</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/"/>
+    <id>https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/</id>
+    <updated>2026-12-14T17:34:01Z</updated>
+  </entry>
+  <entry>
+    <title>Cross-Chain Forensics: who moved the 2009–2010 coins, and with what?</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/"/>
+    <id>https://defi.wearetheartmakers.com/research/p2pk-wave-2026-12/forensics/</id>
+    <updated>2026-12-10T11:03:10Z</updated>
+  </entry>
+  <entry>
+    <title>How much block space does Bitcoin's post-quantum migration need?</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/pq-migration-2026-12/"/>
+    <id>https://defi.wearetheartmakers.com/research/pq-migration-2026-12/</id>
+    <updated>2026-12-08T20:39:25Z</updated>
+    <published>2026-12-08T00:00:00Z</published>
+  </entry>
+  <entry>
+    <title>How much exchange Bitcoin already shows its public key?</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/exchange-reserve-exposure-2026-12/"/>
+    <id>https://defi.wearetheartmakers.com/research/exchange-reserve-exposure-2026-12/</id>
+    <updated>2026-12-08T18:51:49Z</updated>
+  </entry>
+  <entry>
+    <title>Binance's post-quantum cold-wallet migration, checked on chain</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/binance-pq-migration-2026-12/"/>
+    <id>https://defi.wearetheartmakers.com/research/binance-pq-migration-2026-12/</id>
+    <updated>2026-12-08T18:46:21Z</updated>
+    <published>2026-12-08T00:00:00Z</published>
+  </entry>
+  <entry>
+    <title>Published Bitcoin reserves: are the keys still hidden?</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/treasury-quantum-2026-12/"/>
+    <id>https://defi.wearetheartmakers.com/research/treasury-quantum-2026-12/</id>
+    <updated>2026-12-08T16:53:33Z</updated>
+    <published>2026-12-08T00:00:00Z</published>
+  </entry>
+  <entry>
+    <title>Key Exposure Index: who can change DeFi's core contracts, with how many keys, and how much warning</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/key-exposure-index/"/>
+    <id>https://defi.wearetheartmakers.com/research/key-exposure-index/</id>
+    <updated>2026-12-08T15:10:34Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+  </entry>
+  <entry>
+    <title>Liquidation cascade, 4 December 2026: exchange books and on-chain pools</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/liquidation-cascade-2026-12-04/"/>
+    <id>https://defi.wearetheartmakers.com/research/liquidation-cascade-2026-12-04/</id>
+    <updated>2026-12-07T23:31:41Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+  </entry>
+  <entry>
+    <title>The 29 Oct “Binance 14” outflow on DEX pools, block by block</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/binance-14-outflow-2026-10-29/"/>
+    <id>https://defi.wearetheartmakers.com/research/binance-14-outflow-2026-10-29/</id>
+    <updated>2026-12-07T07:49:12Z</updated>
+    <published>2026-10-31T00:00:00Z</published>
+  </entry>
+  <entry>
+    <title>ENA on Ethereum: market reality</title>
+    <link rel="alternate" type="text/html" href="https://defi.wearetheartmakers.com/research/market-reality-ena/"/>
+    <id>https://defi.wearetheartmakers.com/research/market-reality-ena/</id>
+    <updated>2026-12-07T06:20:54Z</updated>
+  </entry>
+</feed>
