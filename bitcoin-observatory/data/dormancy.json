@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:42:01Z",
+ "generated_at": "2026-12-16T18:54:25Z",
  "coverage": {
   "blocks": [
    0,
@@ -21,9 +21,9 @@
  },
  "spent_status_electrum_read": "2026-12-04",
  "chain_tip_at_export": {
-  "height": 980429,
-  "hash": "00000000000000000000b33c3603ecd47b5bd7e98cf642b80e4dabac8f2299b9",
-  "read_at": "2026-12-16T15:42:04Z",
+  "height": 980447,
+  "hash": "000000000000000000017a39e62a76071f1d522e50327058794dca299969c13e",
+  "read_at": "2026-12-16T18:54:26Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -42,8 +42,8 @@
   "2010": {
    "created_outputs": 70285,
    "created_sats": 378766606141554,
-   "unspent_outputs": 11401,
-   "unspent_sats": 57326863748326
+   "unspent_outputs": 11400,
+   "unspent_sats": 57321863748326
   },
   "2011": {
    "created_outputs": 116128,
@@ -84,8 +84,8 @@
    "sats": 7833435129333
   },
   "10y+": {
-   "outputs": 1233,
-   "sats": 5622900321727
+   "outputs": 1234,
+   "sats": 5627900321727
   }
  }
 }
