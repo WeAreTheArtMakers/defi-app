@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:21:40Z",
+ "generated_at": "2026-12-17T10:22:44Z",
  "coverage": {
   "blocks": [
    0,
@@ -24,9 +24,9 @@
  },
  "spent_status_electrum_read": "2026-12-04",
  "chain_tip_at_export": {
-  "height": 980525,
-  "hash": "000000000000000000019ccf9b301f0d3264b03e469d1c8f1d8123ee9ea8c9eb",
-  "read_at": "2026-12-17T07:21:41Z",
+  "height": 980537,
+  "hash": "00000000000000000001e28b06e630a0e77c88c9245a60617288463151362bbc",
+  "read_at": "2026-12-17T10:22:46Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -45,16 +45,16 @@
  },
  "status_counts": {
   "spent": {
-   "outputs": 864837,
-   "sats": 2999823634899106
+   "outputs": 864839,
+   "sats": 2999823637890882
   },
   "unspendable": {
    "outputs": 3,
    "sats": 15000000000
   },
   "unspent": {
-   "outputs": 37057,
-   "sats": 169410658386179
+   "outputs": 37055,
+   "sats": 169410655394403
   },
   "unverified": {
    "outputs": 2,
@@ -67,13 +67,13 @@
   "note": "spent (two Electrum servers agree they are not in the UTXO set) after 31 Dec 2013; spending transaction not resolved; left out of the Time Machine and the CAI; included in nothing unspent"
  },
  "unspent": {
-  "outputs": 37057,
-  "sats": 169410658386179,
-  "keys": 36881,
+  "outputs": 37055,
+  "sats": 169410655394403,
+  "keys": 36880,
   "by_key_format": {
    "compressed": {
-    "outputs": 2941,
-    "sats": 562435253665
+    "outputs": 2939,
+    "sats": 562432261889
    },
    "hybrid": {
     "outputs": 4,
@@ -236,9 +236,9 @@
    },
    {
     "year": 2013,
-    "watam_unspent_sats": 281287965531,
+    "watam_unspent_sats": 281284973755,
     "reference_unspent_sats": 271270730106,
-    "ratio": 1.036927,
+    "ratio": 1.036916,
     "year_fully_in_coverage": true
    }
   ]
@@ -304,7 +304,7 @@
   "note": "a key holding many early rewards says nothing about who controls it"
  },
  "lookup_index": {
-  "keys": 107048,
+  "keys": 107047,
   "scope": "every key with a P2PK output created in 2009-2010, and every key with an unspent P2PK output; 2011-2013 keys whose P2PK outputs are all spent are counted in the totals but not listed in the lookup",
   "rows_per_key": "all unspent outputs and the first 10 by height (at most 60); totals per key are complete",
   "txid_scope": "transactions with a P2PK output created in 2009-2010 or still unspent"
