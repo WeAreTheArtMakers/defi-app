@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:26:34Z",
+ "generated_at": "2026-12-23T08:41:32Z",
  "coverage": {
   "blocks": [
    0,
@@ -21,9 +21,9 @@
  },
  "spent_status_electrum_read": "2026-12-04",
  "chain_tip_at_export": {
-  "height": 981289,
-  "hash": "00000000000000000000acfb1777627ded7a2225c9ae672369bf9200c2e932be",
-  "read_at": "2026-12-23T08:26:36Z",
+  "height": 981290,
+  "hash": "000000000000000000002413ca9c45c830a9e07fbc81838ea7385aa32c8d01bf",
+  "read_at": "2026-12-23T08:41:33Z",
   "source": "mempool.space"
  },
  "methods": {
