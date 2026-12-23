@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:24:39Z",
+ "generated_at": "2026-12-23T08:26:34Z",
  "coverage": {
   "blocks": [
    0,
@@ -24,9 +24,9 @@
  },
  "spent_status_electrum_read": "2026-12-04",
  "chain_tip_at_export": {
-  "height": 981279,
-  "hash": "00000000000000000000fa8569830c80f5a9576937aa51423db8300709f15408",
-  "read_at": "2026-12-23T05:24:40Z",
+  "height": 981289,
+  "hash": "00000000000000000000acfb1777627ded7a2225c9ae672369bf9200c2e932be",
+  "read_at": "2026-12-23T08:26:36Z",
   "source": "mempool.space"
  },
  "methods": {
@@ -45,8 +45,8 @@
  },
  "status_counts": {
   "spent": {
-   "outputs": 864839,
-   "sats": 2999823637890882
+   "outputs": 864841,
+   "sats": 2999833637890882
   },
   "unspendable": {
    "outputs": 3,
@@ -55,15 +55,11 @@
   "unspent": {
    "outputs": 37055,
    "sats": 169410655394403
-  },
-  "unverified": {
-   "outputs": 2,
-   "sats": 10000000000
   }
  },
  "spent_date_unresolved": {
-  "outputs": 448085,
-  "sats": 849883971930165,
+  "outputs": 448084,
+  "sats": 849878971930165,
   "note": "spent (two Electrum servers agree they are not in the UTXO set) after 31 Dec 2013; spending transaction not resolved; left out of the Time Machine and the CAI; included in nothing unspent"
  },
  "unspent": {
@@ -112,22 +108,7 @@
    "reason": "BIP30: duplicate coinbase txid overwritten at block 91842"
   }
  ],
- "unverified": [
-  {
-   "txid": "4935a63c6e5e1c35509dfd28f12965250e726443bfc58152f477e23d59d2ee02",
-   "vout": 0,
-   "height": 31726,
-   "sats": 5000000000,
-   "reason": "Electrum servers disagree (electrum.bitaroo.net vs fulcrum.sethforprivacy.com)"
-  },
-  {
-   "txid": "bc9edf318244f7f32443d63c44253e3de60b6cef7b56392ff7afbf49eabb2c2e",
-   "vout": 0,
-   "height": 32423,
-   "sats": 5000000000,
-   "reason": "Electrum servers disagree (fulcrum.sethforprivacy.com vs electrum.bitaroo.net)"
-  }
- ],
+ "unverified": [],
  "verification": [
   {
    "started": "2026-12-04T18:45:27Z",
