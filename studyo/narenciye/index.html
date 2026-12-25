@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Örnek Narenciye | Design sample by WATAM Intelligence</title>
+<link rel="icon" href="/assets/favicon.svg">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffdf6;color:#23342a;font:18px/1.6 "Avenir Next",system-ui,sans-serif}
+[lang=en] .de,[lang=de] .en{display:none}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}header .w{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px;gap:16px}
+.logo{font-weight:800;font-size:21px;color:#1f6b45}.dil button{font:inherit;font-size:16px;border:2px solid #1f6b45;background:none;color:#1f6b45;padding:6px 14px;cursor:pointer}.dil button:first-child{border-radius:20px 0 0 20px}.dil button:last-child{border-radius:0 20px 20px 0;border-left:0}.dil button[aria-pressed=true]{background:#1f6b45;color:#fff}
+.hero{background:#ffe7ad}.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;padding-top:44px;padding-bottom:44px}h1{font-size:clamp(32px,5vw,50px);line-height:1.12;margin:0 0 14px}h2{font-size:30px;margin:56px 0 18px;line-height:1.2}.hero p{margin:0 0 22px;max-width:34em}
+.cta,form button{display:inline-block;background:#b8420f;color:#fff;text-decoration:none;font:700 18px "Avenir Next",system-ui,sans-serif;padding:13px 24px;border-radius:30px;border:0}
+.u{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.u div{background:#fff;border:2px solid #efe3c4;border-radius:16px;padding:18px;text-align:center}.u svg{width:104px;height:104px}.u b{display:block;font-size:20px}.u span{font-size:16px}
+.tk{overflow-x:auto}table{border-collapse:separate;border-spacing:4px;width:100%;min-width:600px;font-size:16px}th{text-align:left;font-weight:600}thead th{text-align:center}td{height:32px;border-radius:6px;background:#f3eedd}td.v{background:#f39a1f}.not{font-size:16px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#e9f3ec;border-radius:18px;padding:26px}label{display:block;font-size:16px;font-weight:600}input,select{width:100%;font:inherit;padding:11px;border:2px solid #9dbfaa;border-radius:10px;margin-top:5px;background:#fff}form p{grid-column:1/-1;margin:0}
+footer{margin-top:56px;background:#23342a;color:#fff;font-size:16px}footer .w{padding-top:22px;padding-bottom:22px}
+@media(max-width:760px){.hero .w,form{grid-template-columns:1fr}.u{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo">Örnek Narenciye</div><div class="dil"><button type="button" data-l="de" aria-pressed="true">Deutsch</button><button type="button" data-l="en" aria-pressed="false">English</button></div></div></header>
+<div class="hero"><div class="w"><div>
+<h1><span class="de">Zitrusfrüchte aus Adana, direkt vom Erzeuger</span><span class="en">Citrus from Adana, straight from the grower</span></h1>
+<p><span class="de">Orangen, Zitronen, Mandarinen und Grapefruits für Großhändler und Supermärkte. Sorte, Menge und Liefertermin fragen Sie in einem Schritt an.</span><span class="en">Oranges, lemons, mandarins and grapefruit for wholesalers and supermarkets. Ask about variety, quantity and delivery date in one step.</span></p>
+<a class="cta" href="#anfrage"><span class="de">Angebot anfragen</span><span class="en">Request a quote</span></a></div>
+<svg viewBox="0 0 460 340" role="img" aria-label="Orangenkiste, orange crate"><g stroke="#23342a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><g fill="#f39a1f"><circle cx="110" cy="150" r="54"/><circle cx="230" cy="124" r="60"/><circle cx="350" cy="150" r="54"/><circle cx="168" cy="178" r="50"/><circle cx="292" cy="178" r="50"/></g><path d="M230 64 Q250 14 312 24 Q296 74 230 64 Z" fill="#5fa85a"/><path d="M230 64 L290 38" fill="none"/><path d="M40 184 H420 L402 310 H58 Z" fill="#d79a5b"/><path d="M46 226 H414 M52 268 H408" fill="none"/></g></svg></div></div>
+<main class="w">
+<h2><span class="de">Unser Sortiment</span><span class="en">What we grow</span></h2>
+<div class="u" id="u"></div>
+<h2><span class="de">Erntekalender</span><span class="en">Harvest calendar</span></h2>
+<div class="tk"><table id="t"></table></div><p class="not"><span class="de">Beispieldaten, keine Lieferzusage.</span><span class="en">Sample data, not a supply commitment.</span></p>
+<h2 id="anfrage"><span class="de">Angebot anfragen</span><span class="en">Request a quote</span></h2>
+<form id="f"><label><span class="de">Frucht</span><span class="en">Fruit</span><select id="s"></select></label><label><span class="de">Menge in Tonnen</span><span class="en">Quantity in tonnes</span><input type="number" min="1" required></label><label><span class="de">Lieferland</span><span class="en">Delivery country</span><input required></label><label><span class="de">Gewünschter Liefermonat</span><span class="en">Delivery month</span><select id="m"></select></label><p><button><span class="de">Anfrage prüfen</span><span class="en">Check request</span></button></p><p id="c" role="status"></p></form>
+</main>
+<footer><div class="w"><span class="de">Designbeispiel von WATAM Intelligence. Die Firma ist erfunden, das Formular versendet nichts.</span><span class="en">Design sample by WATAM Intelligence. The company is fictional and the form sends nothing.</span></div></footer>
+<script>
+const F=[['Orangen','Oranges','#f39a1f',[11,12,1,2,3,4]],['Zitronen','Lemons','#f6d02f',[10,11,12,1,2]],['Mandarinen','Mandarins','#ef7d1a',[10,11,12,1]],['Grapefruits','Grapefruit','#f2a08a',[11,12,1,2,3]]];
+const A={de:['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']},S=[9,10,11,12,1,2,3,4,5,6,7,8],$=i=>document.getElementById(i);
+function ciz(l){const e=l=='en'?1:0,D=document.documentElement;D.lang=l;document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
+$('u').innerHTML=F.map(f=>`<div><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="54" r="38" fill="${f[2]}" stroke="#23342a" stroke-width="5"/><circle cx="50" cy="54" r="27" fill="#fff6d8"/>${[0,60,120].map(a=>`<path d="M50 27V81" stroke="${f[2]}" stroke-width="7" transform="rotate(${a} 50 54)"/>`).join('')}</svg><b>${f[e]}</b></div>`).join('');
+$('t').innerHTML='<thead><tr><td style="background:none"></td>'+S.map(m=>`<th scope="col">${A[l][m-1]}</th>`).join('')+'</tr></thead><tbody>'+F.map(f=>`<tr><th scope="row">${f[e]}</th>`+S.map(m=>f[3].includes(m)?`<td class="v" title="${e?'Harvest':'Ernte'}"><span style="position:absolute;clip-path:inset(50%)">${e?'harvest':'Ernte'}</span></td>`:'<td></td>').join('')+'</tr>').join('')+'</tbody>';
+const a=$('s').selectedIndex,b=$('m').selectedIndex;$('s').innerHTML=F.map(f=>`<option>${f[e]}</option>`).join('');$('m').innerHTML=S.map(m=>`<option>${A[l][m-1]}</option>`).join('');if(a>=0){$('s').selectedIndex=a;$('m').selectedIndex=b}$('c').textContent=''}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>ciz(b.dataset.l));
+$('f').onsubmit=v=>{v.preventDefault();const e=document.documentElement.lang=='en',ok=F[$('s').selectedIndex][3].includes(S[$('m').selectedIndex]);$('c').textContent=ok?(e?'This fruit is in season in that month. In a live site your request would now be sent.':'Diese Frucht hat in diesem Monat Saison. Auf einer echten Website würde Ihre Anfrage jetzt gesendet.'):(e?'This fruit is out of season in that month. Please choose a month from the harvest calendar.':'Diese Frucht hat in diesem Monat keine Saison. Bitte wählen Sie einen Monat aus dem Erntekalender.')};
+ciz(new URLSearchParams(location.search).get('l')=='en'?'en':'de');
+</script>
+</body></html>
